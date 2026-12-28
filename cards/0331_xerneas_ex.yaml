@@ -1,0 +1,48 @@
+id: 331
+name: Xerneas ex
+expansion: PROMO
+collection_no: '179'
+stage: BASIC
+category: Basic Pokémon
+hp: 210
+type: PSYCHIC
+weakness:
+- METAL
+resistance: null
+retreat: 1
+previous_stage: null
+species: null
+rule: Pokémon ex
+rule_box: Pokémon ex
+category_tag: null
+attacks:
+- id: aurora_beam
+  name: Aurora Beam
+  cost:
+  - type: PSYCHIC
+    count: 1
+  - type: COLORLESS
+    count: 1
+  effects: []
+  base_damage: 50
+  damage_text: '50'
+- id: rising_horns
+  name: Rising Horns
+  cost:
+  - type: PSYCHIC
+    count: 2
+  - type: COLORLESS
+    count: 1
+  effects:
+  - type: CONDITIONAL
+    text: If your opponent’s Active Pokémon is a Pokémon {ex}, this attack does 100
+      more damage.
+    condition:
+      type: TEXT
+      text: your opponent’s Active Pokémon is a Pokémon {ex}
+    then:
+    - text: this attack does 100 more damage.
+      type: DAMAGE
+    else: []
+  base_damage: 120
+  damage_text: '120'

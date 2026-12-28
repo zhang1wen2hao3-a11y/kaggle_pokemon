@@ -1,0 +1,31 @@
+id: 1402
+name: Shieldon
+expansion: PBL
+collection_no: '61'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 100
+type: METAL
+weakness:
+- FIRE
+resistance:
+- GRASS
+retreat: 3
+previous_stage: Antique Armor Fossil
+species: Shield
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: smithereen_smash
+  name: Smithereen Smash
+  cost:
+  - type: METAL
+    count: 1
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: Discard an Energy from your opponent’s Active Pokémon.
+    type: DISCARD
+  base_damage: 50
+  damage_text: '50'

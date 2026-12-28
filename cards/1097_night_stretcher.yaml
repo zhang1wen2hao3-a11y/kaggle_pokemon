@@ -1,0 +1,19 @@
+id: 1097
+name: Night Stretcher
+expansion: SFA
+collection_no: '61'
+stage: ITEM
+category: Item
+hp: null
+type: null
+weakness: null
+resistance: null
+retreat: null
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+effects:
+- text: Put a Pokémon or a Basic Energy card from your discard pile into your hand.
+  type: DISCARD

@@ -1,0 +1,29 @@
+id: 346
+name: Applin
+expansion: DRI
+collection_no: '16'
+stage: BASIC
+category: Basic Pokémon
+hp: 40
+type: GRASS
+weakness:
+- FIRE
+resistance: null
+retreat: 1
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: mini_drain
+  name: Mini Drain
+  cost:
+  - type: GRASS
+    count: 1
+  effects:
+  - text: Heal 10 damage from this Pokémon.
+    type: HEAL
+    heal_count: 10
+  base_damage: 10
+  damage_text: '10'

@@ -1,0 +1,47 @@
+id: 849
+name: Mega Lopunny ex
+expansion: PFL
+collection_no: '84'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 330
+type: COLORLESS
+weakness:
+- FIGHTING
+resistance: null
+retreat: 1
+previous_stage: Buneary
+species: null
+rule: Mega Pokémon ex
+rule_box: Mega Pokémon ex
+category_tag: null
+attacks:
+- id: gale_thrust
+  name: Gale Thrust
+  cost:
+  - type: COLORLESS
+    count: 1
+  effects:
+  - type: CONDITIONAL
+    text: If this Pokémon moved from your Bench to the Active Spot this turn, this
+      attack does 170 more damage.
+    condition:
+      type: TEXT
+      text: this Pokémon moved from your Bench to the Active Spot this turn
+    then:
+    - text: this attack does 170 more damage.
+      type: DAMAGE
+    else: []
+  base_damage: 60
+  damage_text: '60'
+- id: spiky_hopper
+  name: Spiky Hopper
+  cost:
+  - type: COLORLESS
+    count: 2
+  effects:
+  - text: This attack’s damage isn’t affected by any effects on your opponent’s Active
+      Pokémon.
+    type: IMMUNITY
+  base_damage: 160
+  damage_text: '160'

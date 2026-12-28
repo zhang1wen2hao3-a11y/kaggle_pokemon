@@ -1,0 +1,33 @@
+id: 28
+name: Poltchageist
+expansion: TWM
+collection_no: '20'
+stage: BASIC
+category: Basic Pokémon
+hp: 30
+type: GRASS
+weakness:
+- FIRE
+resistance: null
+retreat: 1
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: hook
+  name: Hook
+  cost:
+  - type: GRASS
+    count: 1
+  effects: []
+  base_damage: 10
+  damage_text: '10'
+abilities:
+- id: storehouse_hideaway
+  name: Storehouse Hideaway
+  effects:
+  - text: As long as this Pokémon is on your Bench, prevent all damage from and effects
+      of attacks from your opponent’s Pokémon done to this Pokémon.
+    type: PREVENT

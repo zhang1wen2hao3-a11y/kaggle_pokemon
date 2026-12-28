@@ -1,0 +1,20 @@
+id: 1102
+name: Dusk Ball
+expansion: SSP
+collection_no: '175'
+stage: ITEM
+category: Item
+hp: null
+type: null
+weakness: null
+resistance: null
+retreat: null
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+effects:
+- text: Look at the bottom 7 cards of your deck. You may reveal a Pokémon you find
+    there and put it into your hand. Shuffle the other cards back into your deck.
+  type: LOOK

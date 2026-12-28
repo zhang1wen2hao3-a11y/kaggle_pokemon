@@ -1,0 +1,36 @@
+id: 637
+name: Steven's Carbink
+expansion: DRI
+collection_no: '86'
+stage: BASIC
+category: Basic Pokémon
+hp: 80
+type: PSYCHIC
+weakness:
+- METAL
+resistance: null
+retreat: 2
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: Trainer's Pokémon(Steven)
+attacks:
+- id: magical_shot
+  name: Magical Shot
+  cost:
+  - type: PSYCHIC
+    count: 1
+  - type: COLORLESS
+    count: 2
+  effects: []
+  base_damage: 80
+  damage_text: '80'
+abilities:
+- id: stone_palace
+  name: Stone Palace
+  effects:
+  - text: As long as this Pokémon is on your Bench, all of your Steven’s Pokémon take
+      30 less damage from attacks from your opponent’s Pokémon (after applying Weakness
+      and Resistance). The effect of Stone Palace doesn’t stack.
+    type: MODIFIER

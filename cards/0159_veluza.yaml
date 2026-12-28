@@ -1,0 +1,36 @@
+id: 159
+name: Veluza
+expansion: SCR
+collection_no: '45'
+stage: BASIC
+category: Basic Pokémon
+hp: 130
+type: WATER
+weakness:
+- LIGHTNING
+resistance: null
+retreat: 2
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: sonic_edge
+  name: Sonic Edge
+  cost:
+  - type: COLORLESS
+    count: 4
+  effects:
+  - text: This attack’s damage isn’t affected by any effects on your opponent’s Active
+      Pokémon.
+    type: IMMUNITY
+  base_damage: 110
+  damage_text: '110'
+abilities:
+- id: food_prep
+  name: Food Prep
+  effects:
+  - text: Attacks used by this Pokémon cost {C} less for each Kofu card in your discard
+      pile.
+    type: DISCARD

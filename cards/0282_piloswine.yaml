@@ -1,0 +1,34 @@
+id: 282
+name: Piloswine
+expansion: JTG
+collection_no: '78'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 100
+type: FIGHTING
+weakness:
+- GRASS
+resistance: null
+retreat: 3
+previous_stage: Swinub
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: strength
+  name: Strength
+  cost:
+  - type: COLORLESS
+    count: 1
+  effects: []
+  base_damage: 20
+  damage_text: '20'
+- id: impaling_tusk
+  name: Impaling Tusk
+  cost:
+  - type: FIGHTING
+    count: 2
+  effects: []
+  base_damage: 50
+  damage_text: '50'

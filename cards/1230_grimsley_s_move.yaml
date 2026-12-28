@@ -1,0 +1,21 @@
+id: 1230
+name: Grimsley's Move
+expansion: PFL
+collection_no: '90'
+stage: SUPPORTER
+category: Supporter
+hp: null
+type: null
+weakness: null
+resistance: null
+retreat: null
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+effects:
+- text: Look at the top 7 cards of your deck and put a {D} Pokémon you find there
+    onto your Bench. Shuffle the other cards and put them on the bottom of your deck.
+    You can’t use this card during your first turn.
+  type: LOOK

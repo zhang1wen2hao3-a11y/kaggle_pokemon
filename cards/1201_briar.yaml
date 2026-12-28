@@ -1,0 +1,22 @@
+id: 1201
+name: Briar
+expansion: SCR
+collection_no: '132'
+stage: SUPPORTER
+category: Supporter
+hp: null
+type: null
+weakness: null
+resistance: null
+retreat: null
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+effects:
+- text: You can use this card only if your opponent has exactly 2 Prize cards remaining.
+  type: PLAY_CONDITION
+- text: During this turn, if your opponent’s Active Pokémon is Knocked Out by damage
+    from an attack used by your Tera Pokémon, take 1 more Prize card.
+  type: KNOCKOUT

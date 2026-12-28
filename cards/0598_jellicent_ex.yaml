@@ -1,0 +1,47 @@
+id: 598
+name: Jellicent ex
+expansion: WHT
+collection_no: '45'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 270
+type: PSYCHIC
+weakness:
+- DARKNESS
+resistance:
+- FIGHTING
+retreat: 3
+previous_stage: Frillish
+species: null
+rule: Pokémon ex
+rule_box: Pokémon ex
+category_tag: null
+attacks:
+- id: power_press
+  name: Power Press
+  cost:
+  - type: PSYCHIC
+    count: 1
+  - type: COLORLESS
+    count: 1
+  effects:
+  - type: CONDITIONAL
+    text: If this Pokémon has at least 2 extra Energy attached (in addition to this
+      attack’s cost), this attack does 80 more damage.
+    condition:
+      type: TEXT
+      text: this Pokémon has at least 2 extra Energy attached (in addition to this
+        attack’s cost)
+    then:
+    - text: this attack does 80 more damage.
+      type: DAMAGE
+    else: []
+  base_damage: 80
+  damage_text: '80'
+abilities:
+- id: oceanic_curse
+  name: Oceanic Curse
+  effects:
+  - text: As long as this Pokémon is in the Active Spot, your opponent can’t play
+      any Item cards or Pokémon Tool cards from their hand.
+    type: RESTRICTION

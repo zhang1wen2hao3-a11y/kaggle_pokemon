@@ -1,0 +1,38 @@
+id: 766
+name: Mega Diancie ex
+expansion: PFL
+collection_no: '41'
+stage: BASIC
+category: Basic Pokémon
+hp: 270
+type: PSYCHIC
+weakness:
+- METAL
+resistance: null
+retreat: 1
+previous_stage: null
+species: null
+rule: Mega Pokémon ex
+rule_box: Mega Pokémon ex
+category_tag: null
+attacks:
+- id: garland_ray
+  name: Garland Ray
+  cost:
+  - type: PSYCHIC
+    count: 2
+  effects:
+  - text: Discard up to 2 Energy cards from this Pokémon, and this attack does 120
+      damage for each card you discarded in this way.
+    type: DAMAGE
+    damage_value: 120
+  base_damage: 120
+  damage_modifier: ×
+  damage_text: 120×
+abilities:
+- id: diamond_coat
+  name: Diamond Coat
+  effects:
+  - text: This Pokémon takes 30 less damage from attacks (after applying Weakness
+      and Resistance).
+    type: MODIFIER

@@ -1,0 +1,27 @@
+id: 1023
+name: Fletchinder
+expansion: POR
+collection_no: '13'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 90
+type: FIRE
+weakness:
+- LIGHTNING
+resistance:
+- FIGHTING
+retreat: 1
+previous_stage: Fletchling
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: flare
+  name: Flare
+  cost:
+  - type: FIRE
+    count: 2
+  effects: []
+  base_damage: 60
+  damage_text: '60'

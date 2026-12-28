@@ -1,0 +1,47 @@
+id: 191
+name: Gholdengo
+expansion: SSP
+collection_no: '131'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 130
+type: METAL
+weakness:
+- FIRE
+resistance:
+- GRASS
+retreat: 2
+previous_stage: Gimmighoul
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: strike_it_rich
+  name: Strike It Rich
+  cost:
+  - type: METAL
+    count: 1
+  effects:
+  - type: CONDITIONAL
+    text: If this Pokémon evolved from Gimmighoul during this turn, this attack does
+      90 more damage.
+    condition:
+      type: TEXT
+      text: this Pokémon evolved from Gimmighoul during this turn
+    then:
+    - text: this attack does 90 more damage.
+      type: DAMAGE
+    else: []
+  base_damage: 30
+  damage_text: '30'
+- id: surf_back
+  name: Surf Back
+  cost:
+  - type: COLORLESS
+    count: 3
+  effects:
+  - text: You may shuffle this Pokémon and all attached cards into your deck.
+    type: ATTACH
+  base_damage: 100
+  damage_text: '100'

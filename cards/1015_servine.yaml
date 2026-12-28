@@ -1,0 +1,26 @@
+id: 1015
+name: Servine
+expansion: POR
+collection_no: '5'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 100
+type: GRASS
+weakness:
+- FIRE
+resistance: null
+retreat: 1
+previous_stage: Snivy
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: solar_cutter
+  name: Solar Cutter
+  cost:
+  - type: GRASS
+    count: 1
+  effects: []
+  base_damage: 40
+  damage_text: '40'

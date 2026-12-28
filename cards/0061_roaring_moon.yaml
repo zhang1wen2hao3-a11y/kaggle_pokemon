@@ -1,0 +1,38 @@
+id: 61
+name: Roaring Moon
+expansion: TEF
+collection_no: '109'
+stage: BASIC
+category: Basic Pokémon
+hp: 140
+type: DARKNESS
+weakness:
+- GRASS
+resistance: null
+retreat: 2
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: Ancient
+attacks:
+- id: vengeance_fletching
+  name: Vengeance Fletching
+  cost:
+  - type: DARKNESS
+    count: 2
+  effects:
+  - text: This attack does 10 more damage for each Ancient card in your discard pile.
+    type: DAMAGE
+  base_damage: 70
+  damage_text: '70'
+- id: speed_wing
+  name: Speed Wing
+  cost:
+  - type: DARKNESS
+    count: 1
+  - type: COLORLESS
+    count: 3
+  effects: []
+  base_damage: 120
+  damage_text: '120'

@@ -1,0 +1,20 @@
+id: 1197
+name: Xerosic’s Machinations
+expansion: SFA
+collection_no: '64'
+stage: SUPPORTER
+category: Supporter
+hp: null
+type: null
+weakness: null
+resistance: null
+retreat: null
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+effects:
+- text: Your opponent discards cards from their hand until they have 3 cards in their
+    hand.
+  type: DISCARD

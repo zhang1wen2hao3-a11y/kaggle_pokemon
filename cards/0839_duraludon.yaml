@@ -1,0 +1,29 @@
+id: 839
+name: Duraludon
+expansion: PFL
+collection_no: '74'
+stage: BASIC
+category: Basic Pokémon
+hp: 130
+type: METAL
+weakness:
+- FIRE
+resistance:
+- GRASS
+retreat: 2
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: hyper_beam
+  name: Hyper Beam
+  cost:
+  - type: METAL
+    count: 3
+  effects:
+  - text: Discard an Energy from your opponent’s Active Pokémon.
+    type: DISCARD
+  base_damage: 70
+  damage_text: '70'

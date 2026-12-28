@@ -1,0 +1,44 @@
+id: 35
+name: Walking Wake
+expansion: TWM
+collection_no: '63'
+stage: BASIC
+category: Basic Pokémon
+hp: 130
+type: WATER
+weakness:
+- LIGHTNING
+resistance: null
+retreat: 1
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: Ancient
+attacks:
+- id: aurora_gain
+  name: Aurora Gain
+  cost:
+  - type: WATER
+    count: 1
+  effects:
+  - text: Heal 20 damage from this Pokémon.
+    type: HEAL
+    heal_count: 20
+  base_damage: 20
+  damage_text: '20'
+- id: undulating_slice
+  name: Undulating Slice
+  cost:
+  - type: WATER
+    count: 2
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: Put up to 9 damage counters on this Pokémon. This attack does 20 damage
+      for each damage counter you placed in this way.
+    type: DAMAGE
+    damage_value: 9
+  base_damage: 20
+  damage_modifier: ×
+  damage_text: 20×

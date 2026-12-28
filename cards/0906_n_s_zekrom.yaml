@@ -1,0 +1,42 @@
+id: 906
+name: N's Zekrom
+expansion: ASC
+collection_no: '155'
+stage: BASIC
+category: Basic Pokémon
+hp: 130
+type: DRAGON
+weakness: null
+resistance: null
+retreat: 2
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: Trainer's Pokémon(N)
+attacks:
+- id: shred
+  name: Shred
+  cost:
+  - type: COLORLESS
+    count: 3
+  effects:
+  - text: This attack’s damage isn’t affected by any effects on your opponent’s Active
+      Pokémon.
+    type: IMMUNITY
+  base_damage: 70
+  damage_text: '70'
+- id: rampaging_thunder
+  name: Rampaging Thunder
+  cost:
+  - type: FIRE
+    count: 1
+  - type: LIGHTNING
+    count: 2
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: During your next turn, this Pokémon can’t use attacks.
+    type: RESTRICTION
+  base_damage: 250
+  damage_text: '250'

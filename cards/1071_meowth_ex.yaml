@@ -1,0 +1,37 @@
+id: 1071
+name: Meowth ex
+expansion: POR
+collection_no: '62'
+stage: BASIC
+category: Basic Pokémon
+hp: 170
+type: COLORLESS
+weakness:
+- FIGHTING
+resistance: null
+retreat: 1
+previous_stage: null
+species: null
+rule: Pokémon ex
+rule_box: Pokémon ex
+category_tag: null
+attacks:
+- id: tuck_tail
+  name: Tuck Tail
+  cost:
+  - type: COLORLESS
+    count: 3
+  effects:
+  - text: Put this Pokémon and all attached cards into your hand.
+    type: ATTACH
+  base_damage: 60
+  damage_text: '60'
+abilities:
+- id: last_ditch_catch
+  name: Last-Ditch Catch
+  effects:
+  - text: Once during your turn, when you play this Pokémon from your hand onto your
+      Bench, you may use this Ability. Search your deck for a Supporter card, reveal
+      it, and put it into your hand. Then, shuffle your deck. You can’t use more than
+      1 Ability that has “Last-Ditch” in its name each turn.
+    type: SEARCH

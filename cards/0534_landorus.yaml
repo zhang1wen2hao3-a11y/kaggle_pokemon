@@ -1,0 +1,40 @@
+id: 534
+name: Landorus
+expansion: BLK
+collection_no: '53'
+stage: BASIC
+category: Basic Pokémon
+hp: 130
+type: FIGHTING
+weakness:
+- GRASS
+resistance: null
+retreat: 2
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: abundant_harvest
+  name: Abundant Harvest
+  cost:
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: Attach a Basic {F} Energy card from your discard pile to this Pokémon.
+    type: DISCARD
+- id: earthquake
+  name: Earthquake
+  cost:
+  - type: FIGHTING
+    count: 1
+  - type: COLORLESS
+    count: 2
+  effects:
+  - text: This attack also does 10 damage to each of your Benched Pokémon. (Don’t
+      apply Weakness and Resistance for Benched Pokémon.)
+    type: DAMAGE
+    damage_value: 10
+  base_damage: 110
+  damage_text: '110'

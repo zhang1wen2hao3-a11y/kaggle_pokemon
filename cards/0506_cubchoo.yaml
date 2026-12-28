@@ -1,0 +1,28 @@
+id: 506
+name: Cubchoo
+expansion: BLK
+collection_no: '25'
+stage: BASIC
+category: Basic Pokémon
+hp: 70
+type: WATER
+weakness:
+- METAL
+resistance: null
+retreat: 2
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: snotted_up
+  name: Snotted Up
+  cost:
+  - type: WATER
+    count: 1
+  effects:
+  - text: During your opponent’s next turn, the Defending Pokémon can’t use attacks.
+    type: RESTRICTION
+  base_damage: 10
+  damage_text: '10'

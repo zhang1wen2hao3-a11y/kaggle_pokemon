@@ -1,0 +1,40 @@
+id: 432
+name: Team Rocket's Wobbuffet
+expansion: DRI
+collection_no: '82'
+stage: BASIC
+category: Basic Pokémon
+hp: 110
+type: PSYCHIC
+weakness:
+- DARKNESS
+resistance:
+- FIGHTING
+retreat: 2
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: Trainer's Pokémon(Team Rocket)
+attacks:
+- id: rocket_mirror
+  name: Rocket Mirror
+  cost:
+  - type: PSYCHIC
+    count: 1
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: Move all damage counters from 1 of your Benched Team Rocket’s Pokémon to
+      your opponent’s Active Pokémon.
+    type: DAMAGE
+- id: headbutt_bounce
+  name: Headbutt Bounce
+  cost:
+  - type: PSYCHIC
+    count: 1
+  - type: COLORLESS
+    count: 2
+  effects: []
+  base_damage: 70
+  damage_text: '70'

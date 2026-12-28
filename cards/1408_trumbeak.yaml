@@ -1,0 +1,30 @@
+id: 1408
+name: Trumbeak
+expansion: PBL
+collection_no: '67'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 90
+type: COLORLESS
+weakness:
+- LIGHTNING
+resistance:
+- FIGHTING
+retreat: 1
+previous_stage: Pikipek
+species: Bugle Beak
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: fly
+  name: Fly
+  cost:
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: Flip a coin. If tails, this attack does nothing. If heads, during your opponent’s
+      next turn, prevent all damage from and effects of attacks done to this Pokémon.
+    type: COIN_FLIP
+  base_damage: 30
+  damage_text: '30'

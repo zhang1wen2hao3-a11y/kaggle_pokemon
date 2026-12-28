@@ -1,0 +1,38 @@
+id: 939
+name: Mega Feraligatr ex
+expansion: ASC
+collection_no: '43'
+stage: STAGE_2
+category: Stage 2 Pokémon
+hp: 370
+type: WATER
+weakness:
+- LIGHTNING
+resistance: null
+retreat: 3
+previous_stage: Croconaw
+species: null
+rule: Mega Pokémon ex
+rule_box: Mega Pokémon ex
+category_tag: null
+attacks:
+- id: mortal_crunch
+  name: Mortal Crunch
+  cost:
+  - type: WATER
+    count: 2
+  - type: COLORLESS
+    count: 1
+  effects:
+  - type: CONDITIONAL
+    text: If your opponent’s Active Pokémon already has any damage counters on it,
+      this attack does 200 more damage.
+    condition:
+      type: TEXT
+      text: your opponent’s Active Pokémon already has any damage counters on it
+    then:
+    - text: this attack does 200 more damage.
+      type: DAMAGE
+    else: []
+  base_damage: 200
+  damage_text: '200'

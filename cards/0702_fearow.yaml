@@ -1,0 +1,30 @@
+id: 702
+name: Fearow
+expansion: MEG
+collection_no: '103'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 100
+type: COLORLESS
+weakness:
+- LIGHTNING
+resistance:
+- FIGHTING
+retreat: 1
+previous_stage: Spearow
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: repeating_drill
+  name: Repeating Drill
+  cost:
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: Flip 5 coins. This attack does 30 damage for each heads.
+    type: COIN_FLIP
+  base_damage: 30
+  damage_modifier: ×
+  damage_text: 30×

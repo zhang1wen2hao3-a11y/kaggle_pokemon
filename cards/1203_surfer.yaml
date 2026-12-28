@@ -1,0 +1,20 @@
+id: 1203
+name: Surfer
+expansion: SSP
+collection_no: '187'
+stage: SUPPORTER
+category: Supporter
+hp: null
+type: null
+weakness: null
+resistance: null
+retreat: null
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+effects:
+- text: Switch your Active Pokémon with 1 of your Benched Pokémon. If you do, draw
+    cards until you have 5 cards in your hand.
+  type: DRAW

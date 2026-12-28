@@ -1,0 +1,36 @@
+id: 652
+name: Mega Venusaur ex
+expansion: MEG
+collection_no: '3'
+stage: STAGE_2
+category: Stage 2 Pokémon
+hp: 380
+type: GRASS
+weakness:
+- FIRE
+resistance: null
+retreat: 4
+previous_stage: Ivysaur
+species: null
+rule: Mega Pokémon ex
+rule_box: Mega Pokémon ex
+category_tag: null
+attacks:
+- id: jungle_dump
+  name: Jungle Dump
+  cost:
+  - type: GRASS
+    count: 4
+  effects:
+  - text: Heal 30 damage from this Pokémon.
+    type: HEAL
+    heal_count: 30
+  base_damage: 240
+  damage_text: '240'
+abilities:
+- id: solar_transfer
+  name: Solar Transfer
+  effects:
+  - text: As often as you like during your turn, you may use this Ability. Move a
+      Basic {G} Energy from 1 of your Pokémon to another of your Pokémon.
+    type: MOVE

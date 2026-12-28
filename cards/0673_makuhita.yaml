@@ -1,0 +1,34 @@
+id: 673
+name: Makuhita
+expansion: MEG
+collection_no: '72'
+stage: BASIC
+category: Basic Pokémon
+hp: 80
+type: FIGHTING
+weakness:
+- PSYCHIC
+resistance: null
+retreat: 2
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: corkscrew_punch
+  name: Corkscrew Punch
+  cost:
+  - type: FIGHTING
+    count: 1
+  effects: []
+  base_damage: 10
+  damage_text: '10'
+- id: confront
+  name: Confront
+  cost:
+  - type: FIGHTING
+    count: 2
+  effects: []
+  base_damage: 30
+  damage_text: '30'

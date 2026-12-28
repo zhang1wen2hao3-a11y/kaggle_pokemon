@@ -1,0 +1,38 @@
+id: 78
+name: Torracat
+expansion: TEF
+collection_no: '33'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 100
+type: FIRE
+weakness:
+- WATER
+resistance: null
+retreat: 2
+previous_stage: Litten
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: bite
+  name: Bite
+  cost:
+  - type: FIRE
+    count: 1
+  effects: []
+  base_damage: 30
+  damage_text: '30'
+- id: flare_strike
+  name: Flare Strike
+  cost:
+  - type: FIRE
+    count: 1
+  - type: COLORLESS
+    count: 2
+  effects:
+  - text: During your next turn, this Pokémon can’t use Flare Strike.
+    type: RESTRICTION
+  base_damage: 80
+  damage_text: '80'

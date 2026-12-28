@@ -1,0 +1,39 @@
+id: 788
+name: Charmander
+expansion: PFL
+collection_no: '11'
+stage: BASIC
+category: Basic Pokémon
+hp: 80
+type: FIRE
+weakness:
+- WATER
+resistance: null
+retreat: 2
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: live_coal
+  name: Live Coal
+  cost:
+  - type: FIRE
+    count: 1
+  effects: []
+  base_damage: 20
+  damage_text: '20'
+abilities:
+- id: agile
+  name: Agile
+  effects:
+  - type: CONDITIONAL
+    text: If this Pokémon has no Energy attached, it has no Retreat Cost.
+    condition:
+      type: TEXT
+      text: this Pokémon has no Energy attached
+    then:
+    - text: it has no Retreat Cost.
+      type: MODIFIER
+    else: []

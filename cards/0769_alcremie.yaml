@@ -1,0 +1,30 @@
+id: 769
+name: Alcremie
+expansion: PFL
+collection_no: '44'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 90
+type: PSYCHIC
+weakness:
+- METAL
+resistance: null
+retreat: 1
+previous_stage: Milcery
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: sweet_circle
+  name: Sweet Circle
+  cost:
+  - type: PSYCHIC
+    count: 1
+  effects:
+  - text: This attack does 20 damage for each of your Pokémon in play.
+    type: DAMAGE
+    damage_value: 20
+  base_damage: 20
+  damage_modifier: ×
+  damage_text: 20×

@@ -1,0 +1,16 @@
+id: 1
+name: Basic {G} Energy
+expansion: SVE
+collection_no: '1'
+stage: BASIC_ENERGY
+category: Basic Energy
+hp: null
+type: GRASS
+weakness: null
+resistance: null
+retreat: null
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null

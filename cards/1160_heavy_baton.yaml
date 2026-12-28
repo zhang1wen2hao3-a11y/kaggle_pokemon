@@ -1,0 +1,31 @@
+id: 1160
+name: Heavy Baton
+expansion: TEF
+collection_no: '151'
+stage: TOOL
+category: Pokémon Tool
+hp: null
+type: null
+weakness: null
+resistance: null
+retreat: null
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+effects:
+- type: CONDITIONAL
+  text: If the Pokémon this card is attached to has a Retreat Cost of exactly 4, is
+    in the Active Spot, and is Knocked Out by damage from an attack from your opponent’s
+    Pokémon, move up to 3 Basic Energy cards from that Pokémon to your Benched Pokémon
+    in any way you like.
+  condition:
+    type: TEXT
+    text: the Pokémon this card is attached to has a Retreat Cost of exactly 4
+  then:
+  - text: is in the Active Spot, and is Knocked Out by damage from an attack from
+      your opponent’s Pokémon, move up to 3 Basic Energy cards from that Pokémon to
+      your Benched Pokémon in any way you like.
+    type: MOVE
+  else: []

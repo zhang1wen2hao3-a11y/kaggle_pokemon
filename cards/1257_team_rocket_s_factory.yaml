@@ -1,0 +1,21 @@
+id: 1257
+name: Team Rocket's Factory
+expansion: DRI
+collection_no: '173'
+stage: STADIUM
+category: Stadium
+hp: null
+type: null
+weakness: null
+resistance: null
+retreat: null
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+effects:
+- text: Once during each player’s turn, if they played a Supporter card that has "Team
+    Rocket" in its name from their hand this turn, they may draw 2 cards.
+  type: DRAW
+  draw_count: 2

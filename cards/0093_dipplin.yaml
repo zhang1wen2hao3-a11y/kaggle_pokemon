@@ -1,0 +1,47 @@
+id: 93
+name: Dipplin
+expansion: TWM
+collection_no: '18'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 80
+type: GRASS
+weakness:
+- FIRE
+resistance: null
+retreat: 2
+previous_stage: Applin
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: do_the_wave
+  name: Do the Wave
+  cost:
+  - type: GRASS
+    count: 1
+  effects:
+  - text: This attack does 20 damage for each of your Benched Pokémon.
+    type: DAMAGE
+    damage_value: 20
+  base_damage: 20
+  damage_modifier: ×
+  damage_text: 20×
+abilities:
+- id: festival_lead
+  name: Festival Lead
+  effects:
+  - type: CONDITIONAL
+    text: If Festival Grounds is in play, this Pokémon may use an attack it has twice.
+      If the first attack Knocks Out your opponent’s Active Pokémon, you may attack
+      again after your opponent chooses a new Active Pokémon.
+    condition:
+      type: TEXT
+      text: Festival Grounds is in play
+    then:
+    - text: this Pokémon may use an attack it has twice. If the first attack Knocks
+        Out your opponent’s Active Pokémon, you may attack again after your opponent
+        chooses a new Active Pokémon.
+      type: TEXT
+    else: []

@@ -1,0 +1,39 @@
+id: 670
+name: Sandslash
+expansion: MEG
+collection_no: '69'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 120
+type: FIGHTING
+weakness:
+- GRASS
+resistance: null
+retreat: 1
+previous_stage: Sandshrew
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: sand_attack
+  name: Sand Attack
+  cost:
+  - type: COLORLESS
+    count: 2
+  effects:
+  - text: During your opponent’s next turn, if the Defending Pokémon tries to use
+      an attack, your opponent flips a coin. If tails, that attack doesn’t happen.
+    type: COIN_FLIP
+  base_damage: 50
+  damage_text: '50'
+- id: mud_shot
+  name: Mud Shot
+  cost:
+  - type: FIGHTING
+    count: 1
+  - type: COLORLESS
+    count: 2
+  effects: []
+  base_damage: 100
+  damage_text: '100'

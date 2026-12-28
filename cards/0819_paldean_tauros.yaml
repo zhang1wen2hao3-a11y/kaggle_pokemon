@@ -1,0 +1,42 @@
+id: 819
+name: Paldean Tauros
+expansion: PFL
+collection_no: '48'
+stage: BASIC
+category: Basic Pokémon
+hp: 130
+type: FIGHTING
+weakness:
+- PSYCHIC
+resistance: null
+retreat: 2
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: raging_charge
+  name: Raging Charge
+  cost:
+  - type: FIGHTING
+    count: 1
+  effects:
+  - text: This attack does 40 damage for each of your Pokémon that has “Tauros” in
+      its name that has any damage counters on it.
+    type: DAMAGE
+    damage_value: 40
+  base_damage: 40
+  damage_modifier: ×
+  damage_text: 40×
+- id: double_edge
+  name: Double-Edge
+  cost:
+  - type: FIGHTING
+    count: 2
+  effects:
+  - text: This Pokémon also does 20 damage to itself.
+    type: DAMAGE
+    damage_value: 20
+  base_damage: 70
+  damage_text: '70'

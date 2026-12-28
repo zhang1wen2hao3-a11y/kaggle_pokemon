@@ -1,0 +1,39 @@
+id: 128
+name: Dartrix
+expansion: SFA
+collection_no: '4'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 90
+type: GRASS
+weakness:
+- FIRE
+resistance: null
+retreat: 1
+previous_stage: Rowlet
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: united_wings
+  name: United Wings
+  cost:
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: This attack does 20 damage for each Pokémon in your discard pile that has
+      the United Wings attack.
+    type: DAMAGE
+    damage_value: 20
+  base_damage: 20
+  damage_modifier: ×
+  damage_text: 20×
+- id: cutting_wind
+  name: Cutting Wind
+  cost:
+  - type: GRASS
+    count: 1
+  effects: []
+  base_damage: 30
+  damage_text: '30'

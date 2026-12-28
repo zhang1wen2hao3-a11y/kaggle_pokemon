@@ -1,0 +1,19 @@
+id: 1416
+name: Dark Bell
+expansion: PBL
+collection_no: '75'
+stage: ITEM
+category: Item
+hp: null
+type: null
+weakness: null
+resistance: null
+retreat: null
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+effects:
+- text: Both Active non-{D} Pokémon are now Confused.
+  type: STATUS

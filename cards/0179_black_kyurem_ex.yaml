@@ -1,0 +1,48 @@
+id: 179
+name: Black Kyurem ex
+expansion: SSP
+collection_no: '48'
+stage: BASIC
+category: Basic Pokémon
+hp: 230
+type: WATER
+weakness:
+- METAL
+resistance: null
+retreat: 3
+previous_stage: null
+species: null
+rule: Pokémon ex
+rule_box: Pokémon ex
+category_tag: null
+attacks:
+- id: ice_age
+  name: Ice Age
+  cost:
+  - type: COLORLESS
+    count: 3
+  effects:
+  - type: CONDITIONAL
+    text: If your opponent’s Active Pokémon is a {N} Pokémon, it is now Paralyzed.
+    condition:
+      type: TEXT
+      text: your opponent’s Active Pokémon is a {N} Pokémon
+    then:
+    - text: it is now Paralyzed.
+      type: STATUS
+    else: []
+  base_damage: 90
+  damage_text: '90'
+- id: black_frost
+  name: Black Frost
+  cost:
+  - type: WATER
+    count: 2
+  - type: COLORLESS
+    count: 2
+  effects:
+  - text: This Pokémon also does 30 damage to itself.
+    type: DAMAGE
+    damage_value: 30
+  base_damage: 250
+  damage_text: '250'

@@ -1,0 +1,27 @@
+id: 1058
+name: Haunter
+expansion: POR
+collection_no: '49'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 100
+type: DARKNESS
+weakness:
+- FIGHTING
+resistance: null
+retreat: 1
+previous_stage: Gastly
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: haunt
+  name: Haunt
+  cost:
+  - type: DARKNESS
+    count: 1
+  effects:
+  - text: Place 3 damage counters on your opponent’s Active Pokémon.
+    type: DAMAGE
+    damage_value: 3

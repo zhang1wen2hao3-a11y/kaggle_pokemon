@@ -1,0 +1,28 @@
+id: 146
+name: Lileep
+expansion: SCR
+collection_no: '5'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 100
+type: GRASS
+weakness:
+- FIRE
+resistance: null
+retreat: 2
+previous_stage: Antique Root Fossil
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: bind_down
+  name: Bind Down
+  cost:
+  - type: GRASS
+    count: 1
+  effects:
+  - text: During your opponent’s next turn, the Defending Pokémon can’t retreat.
+    type: RESTRICTION
+  base_damage: 50
+  damage_text: '50'

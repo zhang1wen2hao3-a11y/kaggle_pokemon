@@ -1,0 +1,37 @@
+id: 504
+name: Carracosta
+expansion: BLK
+collection_no: '23'
+stage: STAGE_2
+category: Stage 2 Pokémon
+hp: 180
+type: WATER
+weakness:
+- LIGHTNING
+resistance: null
+retreat: 3
+previous_stage: Tirtouga
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: big_bite
+  name: Big Bite
+  cost:
+  - type: WATER
+    count: 1
+  - type: COLORLESS
+    count: 2
+  effects:
+  - text: During your opponent’s next turn, the Defending Pokémon can’t retreat.
+    type: RESTRICTION
+  base_damage: 150
+  damage_text: '150'
+abilities:
+- id: mighty_shell
+  name: Mighty Shell
+  effects:
+  - text: Prevent all damage from and effects of attacks done to this Pokémon by your
+      opponent’s Pokémon that have any Special Energy attached.
+    type: ATTACH

@@ -1,0 +1,34 @@
+id: 851
+name: Silcoon
+expansion: ASC
+collection_no: '12'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 90
+type: GRASS
+weakness:
+- FIRE
+resistance: null
+retreat: 3
+previous_stage: Wurmple
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: tackle
+  name: Tackle
+  cost:
+  - type: GRASS
+    count: 1
+  effects: []
+  base_damage: 30
+  damage_text: '30'
+abilities:
+- id: multiplying_cocoon
+  name: Multiplying Cocoon
+  effects:
+  - text: Once during your turn, when you play this Pokémon from your hand to evolve
+      1 of your Pokémon, you may use this Ability. Search your deck for a Silcoon
+      or a Cascoon and put it onto your Bench. Then, shuffle your deck.
+    type: SEARCH

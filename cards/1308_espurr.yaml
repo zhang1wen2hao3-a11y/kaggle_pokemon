@@ -1,0 +1,37 @@
+id: 1308
+name: Espurr
+expansion: CRI
+collection_no: '36'
+stage: BASIC
+category: Basic Pokémon
+hp: 60
+type: PSYCHIC
+weakness:
+- DARKNESS
+resistance:
+- FIGHTING
+retreat: 1
+previous_stage: null
+species: Restraint
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: buddy_attack
+  name: Buddy Attack
+  cost:
+  - type: PSYCHIC
+    count: 1
+  effects:
+  - type: CONDITIONAL
+    text: If you played Emma from your hand during this turn, this attack does 60
+      more damage.
+    condition:
+      type: TEXT
+      text: you played Emma from your hand during this turn
+    then:
+    - text: this attack does 60 more damage.
+      type: DAMAGE
+    else: []
+  base_damage: 10
+  damage_text: '10'

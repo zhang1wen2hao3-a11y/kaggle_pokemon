@@ -1,0 +1,43 @@
+id: 249
+name: Eevee ex
+expansion: PRE
+collection_no: '75'
+stage: BASIC
+category: Basic Pokémon
+hp: 200
+type: COLORLESS
+weakness:
+- FIGHTING
+resistance: null
+retreat: 1
+previous_stage: null
+species: null
+rule: Pokémon ex
+rule_box: Pokémon ex
+category_tag: Tera(Stellar)
+attacks:
+- id: coruscating_quartz
+  name: Coruscating Quartz
+  cost:
+  - type: FIRE
+    count: 1
+  - type: WATER
+    count: 1
+  - type: LIGHTNING
+    count: 1
+  effects: []
+  base_damage: 200
+  damage_text: '200'
+abilities:
+- id: rainbow_dna
+  name: Rainbow DNA
+  effects:
+  - text: This Pokémon can evolve into any Pokémon {ex} that evolves from Eevee if
+      you play it from your hand onto this Pokémon. (This Pokémon can’t evolve during
+      your first turn or the turn you play it.)
+    type: EVOLVE
+effects:
+- text: As long as this Pokémon is on your Bench, prevent all damage done to this
+    Pokémon by attacks (both yours and your opponent’s).
+  type: PREVENT
+  name: Tera

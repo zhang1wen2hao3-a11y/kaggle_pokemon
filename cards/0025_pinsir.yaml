@@ -1,0 +1,39 @@
+id: 25
+name: Pinsir
+expansion: TWM
+collection_no: '3'
+stage: BASIC
+category: Basic Pokémon
+hp: 110
+type: GRASS
+weakness:
+- FIRE
+resistance: null
+retreat: 2
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: slow_crunch
+  name: Slow Crunch
+  cost:
+  - type: GRASS
+    count: 1
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: Discard all Energy from this Pokémon. At the end of your opponent’s next
+      turn, the Defending Pokémon will be Knocked Out.
+    type: DISCARD
+- id: superpowered_horns
+  name: Superpowered Horns
+  cost:
+  - type: GRASS
+    count: 1
+  - type: COLORLESS
+    count: 2
+  effects: []
+  base_damage: 100
+  damage_text: '100'

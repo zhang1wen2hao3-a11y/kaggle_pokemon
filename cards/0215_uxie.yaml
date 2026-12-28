@@ -1,0 +1,28 @@
+id: 215
+name: Uxie
+expansion: SSP
+collection_no: '78'
+stage: BASIC
+category: Basic Pokémon
+hp: 70
+type: PSYCHIC
+weakness:
+- DARKNESS
+resistance:
+- FIGHTING
+retreat: 1
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: painful_memories
+  name: Painful Memories
+  cost:
+  - type: PSYCHIC
+    count: 1
+  effects:
+  - text: Put 2 damage counters on each of your opponent’s Pokémon.
+    type: DAMAGE
+    damage_value: 2

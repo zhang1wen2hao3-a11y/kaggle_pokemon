@@ -1,0 +1,38 @@
+id: 480
+name: Servine
+expansion: BLK
+collection_no: '2'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 100
+type: GRASS
+weakness:
+- FIRE
+resistance: null
+retreat: 1
+previous_stage: Snivy
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: wrap
+  name: Wrap
+  cost:
+  - type: GRASS
+    count: 1
+  effects:
+  - text: Flip a coin. If heads, your opponent’s Active Pokémon is now Paralyzed.
+    type: COIN_FLIP
+  base_damage: 20
+  damage_text: '20'
+- id: vine_whip
+  name: Vine Whip
+  cost:
+  - type: GRASS
+    count: 1
+  - type: COLORLESS
+    count: 2
+  effects: []
+  base_damage: 60
+  damage_text: '60'

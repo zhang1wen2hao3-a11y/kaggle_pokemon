@@ -1,0 +1,35 @@
+id: 675
+name: Lunatone
+expansion: MEG
+collection_no: '74'
+stage: BASIC
+category: Basic Pokémon
+hp: 110
+type: FIGHTING
+weakness:
+- GRASS
+resistance: null
+retreat: 1
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: power_gem
+  name: Power Gem
+  cost:
+  - type: FIGHTING
+    count: 2
+  effects: []
+  base_damage: 50
+  damage_text: '50'
+abilities:
+- id: lunar_cycle
+  name: Lunar Cycle
+  effects:
+  - text: Once during your turn, if you have Solrock in play, you may discard a Basic
+      {F} Energy card from your hand in order to use this Ability. Draw 3 cards. You
+      can’t use more than 1 Lunar Cycle Ability each turn.
+    type: DISCARD
+    draw_count: 3

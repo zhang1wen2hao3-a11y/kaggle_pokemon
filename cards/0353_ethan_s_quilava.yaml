@@ -1,0 +1,33 @@
+id: 353
+name: Ethan's Quilava
+expansion: DRI
+collection_no: '33'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 100
+type: FIRE
+weakness:
+- WATER
+resistance: null
+retreat: 1
+previous_stage: Ethan's Cyndaquil
+species: null
+rule: null
+rule_box: null
+category_tag: Trainer's Pokémon(Ethan)
+attacks:
+- id: combustion
+  name: Combustion
+  cost:
+  - type: FIRE
+    count: 1
+  effects: []
+  base_damage: 40
+  damage_text: '40'
+abilities:
+- id: bonded_by_the_journey
+  name: Bonded by the Journey
+  effects:
+  - text: Once during your turn, you may search your deck for an Ethan’s Adventure
+      card, reveal it, and put it into your hand. Then, shuffle your deck.
+    type: SEARCH

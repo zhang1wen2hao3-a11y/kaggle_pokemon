@@ -1,0 +1,29 @@
+id: 786
+name: Nymble
+expansion: PFL
+collection_no: '9'
+stage: BASIC
+category: Basic Pokémon
+hp: 50
+type: GRASS
+weakness:
+- FIRE
+resistance: null
+retreat: 1
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: flail_around
+  name: Flail Around
+  cost:
+  - type: GRASS
+    count: 1
+  effects:
+  - text: Flip 3 coins. This attack does 10 damage for each heads.
+    type: COIN_FLIP
+  base_damage: 10
+  damage_modifier: ×
+  damage_text: 10×

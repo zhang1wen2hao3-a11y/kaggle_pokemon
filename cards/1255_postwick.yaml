@@ -1,0 +1,20 @@
+id: 1255
+name: Postwick
+expansion: JTG
+collection_no: '154'
+stage: STADIUM
+category: Stadium
+hp: null
+type: null
+weakness: null
+resistance: null
+retreat: null
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+effects:
+- text: Attacks used by Hop’s Pokémon (both yours and your opponent’s) do 30 more
+    damage to the opponent’s Active Pokémon (before applying Weakness and Resistance).
+  type: DAMAGE

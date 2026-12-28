@@ -1,0 +1,30 @@
+id: 779
+name: Gloom
+expansion: PFL
+collection_no: '2'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 70
+type: GRASS
+weakness:
+- FIRE
+resistance: null
+retreat: 1
+previous_stage: Oddish
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: disperse_drool
+  name: Disperse Drool
+  cost:
+  - type: GRASS
+    count: 1
+  effects:
+  - text: This attack also does 20 damage to each Benched Pokémon (both yours and
+      your opponent’s). (Don’t apply Weakness and Resistance for Benched Pokémon.)
+    type: DAMAGE
+    damage_value: 20
+  base_damage: 20
+  damage_text: '20'

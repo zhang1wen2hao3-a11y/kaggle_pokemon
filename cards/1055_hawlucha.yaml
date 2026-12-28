@@ -1,0 +1,36 @@
+id: 1055
+name: Hawlucha
+expansion: POR
+collection_no: '46'
+stage: BASIC
+category: Basic Pokémon
+hp: 70
+type: FIGHTING
+weakness:
+- PSYCHIC
+resistance: null
+retreat: null
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: vengeful_kick
+  name: Vengeful Kick
+  cost:
+  - type: FIGHTING
+    count: 1
+  effects:
+  - type: CONDITIONAL
+    text: If your Benched Pokémon have any damage counters on them, this attack does
+      60 more damage.
+    condition:
+      type: TEXT
+      text: your Benched Pokémon have any damage counters on them
+    then:
+    - text: this attack does 60 more damage.
+      type: DAMAGE
+    else: []
+  base_damage: 30
+  damage_text: '30'

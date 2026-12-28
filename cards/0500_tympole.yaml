@@ -1,0 +1,31 @@
+id: 500
+name: Tympole
+expansion: BLK
+collection_no: '19'
+stage: BASIC
+category: Basic Pokémon
+hp: 60
+type: WATER
+weakness:
+- LIGHTNING
+resistance: null
+retreat: 1
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: round
+  name: Round
+  cost:
+  - type: COLORLESS
+    count: 2
+  effects:
+  - text: This attack does 20 damage for each of your Pokémon in play that has the
+      Round attack.
+    type: DAMAGE
+    damage_value: 20
+  base_damage: 20
+  damage_modifier: ×
+  damage_text: 20×

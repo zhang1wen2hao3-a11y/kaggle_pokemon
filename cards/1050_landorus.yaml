@@ -1,0 +1,40 @@
+id: 1050
+name: Landorus
+expansion: POR
+collection_no: '41'
+stage: BASIC
+category: Basic Pokémon
+hp: 120
+type: FIGHTING
+weakness:
+- GRASS
+resistance: null
+retreat: 1
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: rock_tumble
+  name: Rock Tumble
+  cost:
+  - type: FIGHTING
+    count: 2
+  effects:
+  - text: This attack’s damage isn’t affected by Resistance.
+    type: IMMUNITY
+  base_damage: 50
+  damage_text: '50'
+- id: screw_knuckle
+  name: Screw Knuckle
+  cost:
+  - type: FIGHTING
+    count: 2
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: Put an Energy attached to this Pokémon into your hand.
+    type: ATTACH
+  base_damage: 120
+  damage_text: '120'

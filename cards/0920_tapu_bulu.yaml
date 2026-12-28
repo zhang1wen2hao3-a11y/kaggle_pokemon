@@ -1,0 +1,31 @@
+id: 920
+name: Tapu Bulu
+expansion: SFA
+collection_no: '6'
+stage: BASIC
+category: Basic Pokémon
+hp: 140
+type: GRASS
+weakness:
+- FIRE
+resistance: null
+retreat: 3
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: wood_hammer
+  name: Wood Hammer
+  cost:
+  - type: GRASS
+    count: 2
+  - type: COLORLESS
+    count: 2
+  effects:
+  - text: This Pokémon also does 30 damage to itself.
+    type: DAMAGE
+    damage_value: 30
+  base_damage: 220
+  damage_text: '220'

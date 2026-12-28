@@ -1,0 +1,35 @@
+id: 1392
+name: Inkay
+expansion: PBL
+collection_no: '51'
+stage: BASIC
+category: Basic Pokémon
+hp: 60
+type: DARKNESS
+weakness:
+- GRASS
+resistance: null
+retreat: 1
+previous_stage: null
+species: Revolving
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: procurement
+  name: Procurement
+  cost:
+  - type: DARKNESS
+    count: 1
+  effects:
+  - text: Search your deck for an Item card, reveal it, and put it into your hand.
+      Then, shuffle your deck.
+    type: SEARCH
+- id: spinning_attack
+  name: Spinning Attack
+  cost:
+  - type: DARKNESS
+    count: 2
+  effects: []
+  base_damage: 30
+  damage_text: '30'

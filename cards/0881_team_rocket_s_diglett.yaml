@@ -1,0 +1,27 @@
+id: 881
+name: Team Rocket's Diglett
+expansion: ASC
+collection_no: '100'
+stage: BASIC
+category: Basic Pokémon
+hp: 60
+type: FIGHTING
+weakness:
+- GRASS
+resistance: null
+retreat: 1
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: Trainer's Pokémon(Team Rocket)
+attacks:
+- id: relentless_burrowing
+  name: Relentless Burrowing
+  cost:
+  - type: FIGHTING
+    count: 1
+  effects:
+  - text: Flip a coin until you get tails. For each heads, discard the top card of
+      your opponent’s deck.
+    type: COIN_FLIP

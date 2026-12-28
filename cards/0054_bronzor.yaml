@@ -1,0 +1,37 @@
+id: 54
+name: Bronzor
+expansion: TEF
+collection_no: '68'
+stage: BASIC
+category: Basic Pokémon
+hp: 80
+type: PSYCHIC
+weakness:
+- DARKNESS
+resistance:
+- FIGHTING
+retreat: 3
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: mirror_attack
+  name: Mirror Attack
+  cost:
+  - type: PSYCHIC
+    count: 1
+  effects:
+  - type: CONDITIONAL
+    text: If your opponent’s Active Pokémon is a {P} Pokémon, this attack does 30
+      more damage.
+    condition:
+      type: TEXT
+      text: your opponent’s Active Pokémon is a {P} Pokémon
+    then:
+    - text: this attack does 30 more damage.
+      type: DAMAGE
+    else: []
+  base_damage: 10
+  damage_text: '10'

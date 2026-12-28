@@ -1,0 +1,26 @@
+id: 263
+name: Wailmer
+expansion: JTG
+collection_no: '40'
+stage: BASIC
+category: Basic Pokémon
+hp: 130
+type: WATER
+weakness:
+- LIGHTNING
+resistance: null
+retreat: 3
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: surf
+  name: Surf
+  cost:
+  - type: COLORLESS
+    count: 3
+  effects: []
+  base_damage: 60
+  damage_text: '60'

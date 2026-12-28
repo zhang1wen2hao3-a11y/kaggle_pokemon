@@ -1,0 +1,37 @@
+id: 198
+name: Durant ex
+expansion: SSP
+collection_no: '4'
+stage: BASIC
+category: Basic Pokémon
+hp: 190
+type: GRASS
+weakness:
+- FIRE
+resistance: null
+retreat: 2
+previous_stage: null
+species: null
+rule: Pokémon ex
+rule_box: Pokémon ex
+category_tag: null
+attacks:
+- id: vengeful_crush
+  name: Vengeful Crush
+  cost:
+  - type: GRASS
+    count: 1
+  - type: COLORLESS
+    count: 2
+  effects:
+  - text: This attack does 30 more damage for each Prize card your opponent has taken.
+    type: DAMAGE
+  base_damage: 120
+  damage_text: '120'
+abilities:
+- id: sudden_shearing
+  name: Sudden Shearing
+  effects:
+  - text: When you play this Pokémon from your hand onto your Bench during your turn,
+      you may discard the top card of your opponent’s deck.
+    type: DISCARD

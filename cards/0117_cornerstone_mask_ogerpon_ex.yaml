@@ -1,0 +1,43 @@
+id: 117
+name: Cornerstone Mask Ogerpon ex
+expansion: TWM
+collection_no: '112'
+stage: BASIC
+category: Basic Pokémon
+hp: 210
+type: FIGHTING
+weakness:
+- GRASS
+resistance: null
+retreat: 1
+previous_stage: null
+species: null
+rule: Pokémon ex
+rule_box: Pokémon ex
+category_tag: Tera(Fighting)
+attacks:
+- id: demolish
+  name: Demolish
+  cost:
+  - type: FIGHTING
+    count: 1
+  - type: COLORLESS
+    count: 2
+  effects:
+  - text: This attack’s damage isn’t affected by Weakness or Resistance, or by any
+      effects on your opponent’s Active Pokémon.
+    type: IMMUNITY
+  base_damage: 140
+  damage_text: '140'
+abilities:
+- id: cornerstone_stance
+  name: Cornerstone Stance
+  effects:
+  - text: Prevent all damage from attacks done to this Pokémon by your opponent’s
+      Pokémon that have an Ability.
+    type: PREVENT
+effects:
+- text: As long as this Pokémon is on your Bench, prevent all damage done to this
+    Pokémon by attacks (both yours and your opponent’s).
+  type: PREVENT
+  name: Tera

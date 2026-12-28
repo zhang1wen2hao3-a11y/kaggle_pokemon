@@ -205,8 +205,14 @@ class CatPVModel(nn.Module):
         injection: str | None = None,
         prefix_indices: torch.Tensor | None = None,
         prefix_mask: torch.Tensor | None = None,
+        min_count: torch.Tensor | None = None,
+        max_count: torch.Tensor | None = None,
     ) -> dict[str, torch.Tensor | dict | None]:
         encoded = self.encode(batch, injection=injection)
+        if min_count is None:
+            min_count = batch.min_count
+        if max_count is None:
+            max_count = batch.max_count
         memory = encoded["memory"]
         root_index = encoded["root_index"]
         root_h = memory.gather(
@@ -218,6 +224,9 @@ class CatPVModel(nn.Module):
             encoded["option_mask"],
             prefix_indices,
             prefix_mask,
+            token_type=encoded["token_type"],
+            min_count=min_count,
+            max_count=max_count,
         )
         encoded["logits"] = logits
         encoded["value"] = value
@@ -230,13 +239,21 @@ class CatPVModel(nn.Module):
         *,
         injection: str | None = None,
         max_steps: int | None = None,
+        min_count: torch.Tensor | None = None,
+        max_count: torch.Tensor | None = None,
     ) -> list[list[int]]:
         encoded = self.encode(batch, injection=injection)
+        if min_count is None:
+            min_count = batch.min_count
+        if max_count is None:
+            max_count = batch.max_count
         return self.action_policy.greedy_decode(
             encoded["memory"],
             encoded["option_mask"],
             encoded["token_type"],
             max_steps=max_steps,
+            min_count=min_count,
+            max_count=max_count,
         )
 
     @property

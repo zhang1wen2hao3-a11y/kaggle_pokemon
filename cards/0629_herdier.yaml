@@ -1,0 +1,35 @@
+id: 629
+name: Herdier
+expansion: WHT
+collection_no: '75'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 90
+type: COLORLESS
+weakness:
+- FIGHTING
+resistance: null
+retreat: 1
+previous_stage: Lillipup
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: roar
+  name: Roar
+  cost:
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: Switch out your opponent’s Active Pokémon to the Bench. (Your opponent chooses
+      the new Active Pokémon.)
+    type: SWITCH
+- id: lunge_out
+  name: Lunge Out
+  cost:
+  - type: COLORLESS
+    count: 3
+  effects: []
+  base_damage: 70
+  damage_text: '70'

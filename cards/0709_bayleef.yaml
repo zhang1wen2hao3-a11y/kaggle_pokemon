@@ -1,0 +1,31 @@
+id: 709
+name: Bayleef
+expansion: MEG
+collection_no: '9'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 110
+type: GRASS
+weakness:
+- FIRE
+resistance: null
+retreat: 2
+previous_stage: Chikorita
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: push_down
+  name: Push Down
+  cost:
+  - type: GRASS
+    count: 1
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: Switch out your opponent’s Active Pokémon to the Bench. (Your opponent chooses
+      the new Active Pokémon.)
+    type: SWITCH
+  base_damage: 50
+  damage_text: '50'

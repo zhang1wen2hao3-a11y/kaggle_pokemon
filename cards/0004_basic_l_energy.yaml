@@ -1,0 +1,16 @@
+id: 4
+name: Basic {L} Energy
+expansion: SVE
+collection_no: '4'
+stage: BASIC_ENERGY
+category: Basic Energy
+hp: null
+type: LIGHTNING
+weakness: null
+resistance: null
+retreat: null
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null

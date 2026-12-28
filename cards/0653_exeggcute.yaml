@@ -1,0 +1,27 @@
+id: 653
+name: Exeggcute
+expansion: MEG
+collection_no: '4'
+stage: BASIC
+category: Basic Pokémon
+hp: 60
+type: GRASS
+weakness:
+- FIRE
+resistance: null
+retreat: 1
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: jam_packed
+  name: Jam-Packed
+  cost:
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: Search your deck for a Basic {G} Energy card and attach it to this Pokémon.
+      Then, shuffle your deck.
+    type: SEARCH

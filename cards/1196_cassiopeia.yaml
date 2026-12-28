@@ -1,0 +1,22 @@
+id: 1196
+name: Cassiopeia
+expansion: SFA
+collection_no: '56'
+stage: SUPPORTER
+category: Supporter
+hp: null
+type: null
+weakness: null
+resistance: null
+retreat: null
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+effects:
+- text: You can use this card only when it is the last card in your hand.
+  type: PLAY_CONDITION
+- text: Search your deck for up to 2 cards and put them into your hand. Then, shuffle
+    your deck.
+  type: SEARCH

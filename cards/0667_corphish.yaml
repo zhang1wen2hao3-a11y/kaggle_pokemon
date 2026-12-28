@@ -1,0 +1,37 @@
+id: 667
+name: Corphish
+expansion: MEG
+collection_no: '33'
+stage: BASIC
+category: Basic Pokémon
+hp: 80
+type: WATER
+weakness:
+- LIGHTNING
+resistance: null
+retreat: 2
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: vise_grip
+  name: Vise Grip
+  cost:
+  - type: COLORLESS
+    count: 1
+  effects: []
+  base_damage: 10
+  damage_text: '10'
+- id: take_down
+  name: Take Down
+  cost:
+  - type: COLORLESS
+    count: 2
+  effects:
+  - text: This Pokémon also does 10 damage to itself.
+    type: DAMAGE
+    damage_value: 10
+  base_damage: 30
+  damage_text: '30'

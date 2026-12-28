@@ -1,0 +1,40 @@
+id: 864
+name: N's Vanilluxe
+expansion: ASC
+collection_no: '51'
+stage: STAGE_2
+category: Stage 2 Pokémon
+hp: 150
+type: WATER
+weakness:
+- METAL
+resistance: null
+retreat: 2
+previous_stage: N's Vanillish
+species: null
+rule: null
+rule_box: null
+category_tag: Trainer's Pokémon(N)
+attacks:
+- id: snow_coating
+  name: Snow Coating
+  cost:
+  - type: COLORLESS
+    count: 2
+  effects:
+  - text: Double the number of damage counters on each of your opponent’s Pokémon.
+    type: DAMAGE
+- id: blizzard
+  name: Blizzard
+  cost:
+  - type: WATER
+    count: 1
+  - type: COLORLESS
+    count: 2
+  effects:
+  - text: This attack also does 10 damage to each of your opponent’s Benched Pokémon.
+      (Don’t apply Weakness and Resistance for Benched Pokémon.)
+    type: DAMAGE
+    damage_value: 10
+  base_damage: 120
+  damage_text: '120'

@@ -1,0 +1,28 @@
+id: 1345
+name: Grubbin
+expansion: PBL
+collection_no: '2'
+stage: BASIC
+category: Basic Pokémon
+hp: 70
+type: GRASS
+weakness:
+- FIRE
+resistance: null
+retreat: 2
+previous_stage: null
+species: Larva
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: string_shot
+  name: String Shot
+  cost:
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: Flip a coin. If heads, your opponent’s Active Pokémon is now Paralyzed.
+    type: COIN_FLIP
+  base_damage: 10
+  damage_text: '10'

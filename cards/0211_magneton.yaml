@@ -1,0 +1,36 @@
+id: 211
+name: Magneton
+expansion: SSP
+collection_no: '59'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 100
+type: LIGHTNING
+weakness:
+- FIGHTING
+resistance: null
+retreat: 1
+previous_stage: Magnemite
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: electric_ball
+  name: Electric Ball
+  cost:
+  - type: LIGHTNING
+    count: 1
+  - type: COLORLESS
+    count: 1
+  effects: []
+  base_damage: 40
+  damage_text: '40'
+abilities:
+- id: overvolt_discharge
+  name: Overvolt Discharge
+  effects:
+  - text: Once during your turn, you may attach up to 3 Basic Energy cards from your
+      discard pile to your {L} Pokémon in any way you like. If you use this Ability,
+      this Pokémon is Knocked Out.
+    type: DISCARD

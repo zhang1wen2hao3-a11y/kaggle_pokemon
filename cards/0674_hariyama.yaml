@@ -1,0 +1,37 @@
+id: 674
+name: Hariyama
+expansion: MEG
+collection_no: '73'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 150
+type: FIGHTING
+weakness:
+- PSYCHIC
+resistance: null
+retreat: 3
+previous_stage: Makuhita
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: wild_press
+  name: Wild Press
+  cost:
+  - type: FIGHTING
+    count: 3
+  effects:
+  - text: This Pokémon also does 70 damage to itself.
+    type: DAMAGE
+    damage_value: 70
+  base_damage: 210
+  damage_text: '210'
+abilities:
+- id: heave_ho_catcher
+  name: Heave-Ho Catcher
+  effects:
+  - text: Once during your turn, when you play this Pokémon from your hand to evolve
+      1 of your Pokémon, you may use this Ability. Switch in 1 of your opponent’s
+      Benched Pokémon to the Active Spot.
+    type: SWITCH

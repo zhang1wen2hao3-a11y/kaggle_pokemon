@@ -1,0 +1,43 @@
+id: 84
+name: Scizor ex
+expansion: TEF
+collection_no: '111'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 270
+type: METAL
+weakness:
+- FIRE
+resistance:
+- GRASS
+retreat: 2
+previous_stage: Scyther
+species: null
+rule: Pokémon ex
+rule_box: Pokémon ex
+category_tag: null
+attacks:
+- id: steel_wing
+  name: Steel Wing
+  cost:
+  - type: COLORLESS
+    count: 2
+  effects:
+  - text: During your opponent’s next turn, this Pokémon takes 50 less damage from
+      attacks (after applying Weakness and Resistance).
+    type: MODIFIER
+  base_damage: 70
+  damage_text: '70'
+- id: cross_breaker
+  name: Cross Breaker
+  cost:
+  - type: METAL
+    count: 2
+  effects:
+  - text: Discard up to 2 {M} Energy from this Pokémon. This attack does 120 damage
+      for each card you discarded in this way.
+    type: DAMAGE
+    damage_value: 120
+  base_damage: 120
+  damage_modifier: ×
+  damage_text: 120×

@@ -1,0 +1,37 @@
+id: 256
+name: Magmortar
+expansion: JTG
+collection_no: '21'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 130
+type: FIRE
+weakness:
+- WATER
+resistance: null
+retreat: 2
+previous_stage: Magmar
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: searing_flame
+  name: Searing Flame
+  cost:
+  - type: FIRE
+    count: 2
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: Flip a coin. If heads, your opponent’s Active Pokémon is now Burned.
+    type: COIN_FLIP
+  base_damage: 90
+  damage_text: '90'
+abilities:
+- id: magma_surge
+  name: Magma Surge
+  effects:
+  - text: During Pokémon Checkup, put 3 more damage counters on your opponent’s Burned
+      Pokémon.
+    type: DAMAGE

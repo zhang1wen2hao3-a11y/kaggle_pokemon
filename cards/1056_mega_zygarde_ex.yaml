@@ -1,0 +1,39 @@
+id: 1056
+name: Mega Zygarde ex
+expansion: POR
+collection_no: '47'
+stage: BASIC
+category: Basic Pokémon
+hp: 310
+type: FIGHTING
+weakness:
+- GRASS
+resistance: null
+retreat: 2
+previous_stage: null
+species: null
+rule: Mega Pokémon ex
+rule_box: Mega Pokémon ex
+category_tag: null
+attacks:
+- id: gaia_wave
+  name: Gaia Wave
+  cost:
+  - type: FIGHTING
+    count: 3
+  effects:
+  - text: During your opponent’s next turn, this Pokémon takes 30 less damage from
+      attacks (after applying Weakness and Resistance).
+    type: MODIFIER
+  base_damage: 200
+  damage_text: '200'
+- id: nullifying_zero
+  name: Nullifying Zero
+  cost:
+  - type: FIGHTING
+    count: 5
+  effects:
+  - text: For each of your opponent’s Pokémon, flip a coin. If heads, this attack
+      does 150 damage to that Pokémon. (Don’t apply Weakness and Resistance for Benched
+      Pokémon.)
+    type: COIN_FLIP

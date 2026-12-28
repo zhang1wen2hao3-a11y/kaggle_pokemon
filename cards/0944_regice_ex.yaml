@@ -1,0 +1,39 @@
+id: 944
+name: Regice ex
+expansion: ASC
+collection_no: '48'
+stage: BASIC
+category: Basic Pokémon
+hp: 230
+type: WATER
+weakness:
+- METAL
+resistance: null
+retreat: 3
+previous_stage: null
+species: null
+rule: Pokémon ex
+rule_box: Pokémon ex
+category_tag: null
+attacks:
+- id: regi_charge
+  name: Regi Charge
+  cost:
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: Attach up to 2 Basic {W} Energy cards from your discard pile to this Pokémon.
+    type: DISCARD
+- id: ice_prison
+  name: Ice Prison
+  cost:
+  - type: WATER
+    count: 1
+  - type: COLORLESS
+    count: 3
+  effects:
+  - text: Discard 2 Energy from this Pokémon, and your opponent’s Active Pokémon is
+      now Paralyzed.
+    type: DISCARD
+  base_damage: 140
+  damage_text: '140'

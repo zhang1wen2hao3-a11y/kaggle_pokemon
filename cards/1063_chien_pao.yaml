@@ -1,0 +1,48 @@
+id: 1063
+name: Chien-Pao
+expansion: POR
+collection_no: '54'
+stage: BASIC
+category: Basic Pokémon
+hp: 120
+type: DARKNESS
+weakness:
+- GRASS
+resistance: null
+retreat: 1
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: strafe
+  name: Strafe
+  cost:
+  - type: DARKNESS
+    count: 1
+  effects:
+  - text: You may switch this Pokémon with 1 of your Benched Pokémon.
+    type: SWITCH
+  base_damage: 20
+  damage_text: '20'
+- id: rising_blade
+  name: Rising Blade
+  cost:
+  - type: DARKNESS
+    count: 2
+  - type: COLORLESS
+    count: 1
+  effects:
+  - type: CONDITIONAL
+    text: If your opponent’s Active Pokémon is a Pokémon {ex}, this attack does 80
+      more damage.
+    condition:
+      type: TEXT
+      text: your opponent’s Active Pokémon is a Pokémon {ex}
+    then:
+    - text: this attack does 80 more damage.
+      type: DAMAGE
+    else: []
+  base_damage: 80
+  damage_text: '80'

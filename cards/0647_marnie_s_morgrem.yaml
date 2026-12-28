@@ -1,0 +1,26 @@
+id: 647
+name: Marnie's Morgrem
+expansion: DRI
+collection_no: '135'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 100
+type: DARKNESS
+weakness:
+- GRASS
+resistance: null
+retreat: 1
+previous_stage: Marnie's Impidimp
+species: null
+rule: null
+rule_box: null
+category_tag: Trainer's Pokémon(Marnie)
+attacks:
+- id: corkscrew_punch
+  name: Corkscrew Punch
+  cost:
+  - type: DARKNESS
+    count: 2
+  effects: []
+  base_damage: 60
+  damage_text: '60'

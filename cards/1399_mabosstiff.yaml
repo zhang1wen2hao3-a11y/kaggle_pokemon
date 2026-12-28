@@ -1,0 +1,37 @@
+id: 1399
+name: Mabosstiff
+expansion: PBL
+collection_no: '58'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 140
+type: DARKNESS
+weakness:
+- GRASS
+resistance: null
+retreat: 3
+previous_stage: Maschiff
+species: Boss
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: bite
+  name: Bite
+  cost:
+  - type: DARKNESS
+    count: 2
+  effects: []
+  base_damage: 60
+  damage_text: '60'
+- id: plunging_headbutt
+  name: Plunging Headbutt
+  cost:
+  - type: DARKNESS
+    count: 3
+  effects:
+  - text: During your opponent’s next turn, this Pokémon takes 100 more damage from
+      attacks (after applying Weakness and Resistance).
+    type: MODIFIER
+  base_damage: 210
+  damage_text: '210'

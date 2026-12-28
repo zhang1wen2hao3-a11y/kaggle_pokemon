@@ -1,0 +1,20 @@
+id: 1157
+name: Rescue Board
+expansion: TEF
+collection_no: '159'
+stage: TOOL
+category: Pokémon Tool
+hp: null
+type: null
+weakness: null
+resistance: null
+retreat: null
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+effects:
+- text: The Retreat Cost of the Pokémon this card is attached to is {C} less. If that
+    Pokémon’s remaining HP is 30 or less, it has no Retreat Cost.
+  type: ATTACH

@@ -1,0 +1,39 @@
+id: 615
+name: Zoroark
+expansion: WHT
+collection_no: '62'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 120
+type: DARKNESS
+weakness:
+- GRASS
+resistance: null
+retreat: 1
+previous_stage: Zorua
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: mind_jack
+  name: Mind Jack
+  cost:
+  - type: DARKNESS
+    count: 1
+  effects:
+  - text: This attack does 30 damage for each of your opponent’s Benched Pokémon.
+    type: DAMAGE
+    damage_value: 30
+  base_damage: 30
+  damage_modifier: ×
+  damage_text: 30×
+- id: foul_play
+  name: Foul Play
+  cost:
+  - type: COLORLESS
+    count: 3
+  effects:
+  - text: Choose 1 of your opponent’s Active Pokémon’s attacks and use it as this
+      attack.
+    type: CHOICE

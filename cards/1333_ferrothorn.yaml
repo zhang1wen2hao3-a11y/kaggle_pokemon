@@ -1,0 +1,46 @@
+id: 1333
+name: Ferrothorn
+expansion: CRI
+collection_no: '63'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 130
+type: METAL
+weakness:
+- FIRE
+resistance:
+- GRASS
+retreat: 3
+previous_stage: Ferroseed
+species: Thorn Pod
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: special_whip
+  name: Special Whip
+  cost:
+  - type: METAL
+    count: 2
+  effects:
+  - type: CONDITIONAL
+    text: If this Pokémon has any Special Energy attached, this attack does 70 more
+      damage.
+    condition:
+      type: TEXT
+      text: this Pokémon has any Special Energy attached
+    then:
+    - text: this attack does 70 more damage.
+      type: DAMAGE
+    else: []
+  base_damage: 70
+  damage_text: '70'
+abilities:
+- id: startling_drop
+  name: Startling Drop
+  effects:
+  - text: During your opponent’s turn, if this Pokémon is discarded from your deck
+      by an effect of an attack or Ability from your opponent’s Pokémon, or by an
+      effect of your opponent’s Item or Supporter cards, discard the top 8 cards of
+      your opponent’s deck.
+    type: DISCARD

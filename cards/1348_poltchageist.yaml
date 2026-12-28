@@ -1,0 +1,34 @@
+id: 1348
+name: Poltchageist
+expansion: PBL
+collection_no: '5'
+stage: BASIC
+category: Basic Pokémon
+hp: 30
+type: GRASS
+weakness:
+- FIRE
+resistance: null
+retreat: null
+previous_stage: null
+species: Matcha
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: furtive_drop
+  name: Furtive Drop
+  cost:
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: Place 1 damage counter on your opponent’s Active Pokémon.
+    type: DAMAGE
+    damage_value: 1
+abilities:
+- id: hide_n_sneak
+  name: Hide ’n’ Sneak
+  effects:
+  - text: Prevent all effects of your opponent’s Pokémon’s attacks and Abilities done
+      to this Pokémon. (Damage is not an effect.)
+    type: PREVENT

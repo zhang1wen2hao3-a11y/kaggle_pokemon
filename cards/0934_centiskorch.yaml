@@ -1,0 +1,38 @@
+id: 934
+name: Centiskorch
+expansion: SSP
+collection_no: '28'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 130
+type: FIRE
+weakness:
+- WATER
+resistance: null
+retreat: 2
+previous_stage: Sizzlipede
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: billowing_heat_wave
+  name: Billowing Heat Wave
+  cost:
+  - type: FIRE
+    count: 1
+  effects:
+  - text: This attack also does 30 damage to each of your Benched Pokémon. (Don’t
+      apply Weakness and Resistance for Benched Pokémon.)
+    type: DAMAGE
+    damage_value: 30
+  base_damage: 130
+  damage_text: '130'
+- id: heat_blast
+  name: Heat Blast
+  cost:
+  - type: COLORLESS
+    count: 3
+  effects: []
+  base_damage: 80
+  damage_text: '80'

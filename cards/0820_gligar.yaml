@@ -1,0 +1,28 @@
+id: 820
+name: Gligar
+expansion: PFL
+collection_no: '49'
+stage: BASIC
+category: Basic Pokémon
+hp: 70
+type: FIGHTING
+weakness:
+- GRASS
+resistance: null
+retreat: 1
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: poison_jab
+  name: Poison Jab
+  cost:
+  - type: FIGHTING
+    count: 1
+  effects:
+  - text: Your opponent’s Active Pokémon is now Poisoned.
+    type: STATUS
+  base_damage: 10
+  damage_text: '10'

@@ -1,0 +1,39 @@
+id: 1001
+name: Delcatty
+expansion: ASC
+collection_no: '166'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 100
+type: COLORLESS
+weakness:
+- FIGHTING
+resistance: null
+retreat: 1
+previous_stage: Skitty
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: cat_kick
+  name: Cat Kick
+  cost:
+  - type: COLORLESS
+    count: 1
+  effects: []
+  base_damage: 40
+  damage_text: '40'
+- id: energy_crush
+  name: Energy Crush
+  cost:
+  - type: COLORLESS
+    count: 2
+  effects:
+  - text: This attack does 40 damage for each Energy attached to all of your opponent’s
+      Pokémon.
+    type: DAMAGE
+    damage_value: 40
+  base_damage: 40
+  damage_modifier: ×
+  damage_text: 40×

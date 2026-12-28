@@ -1,0 +1,46 @@
+id: 144
+name: Kyurem
+expansion: SFA
+collection_no: '47'
+stage: BASIC
+category: Basic Pokémon
+hp: 130
+type: DRAGON
+weakness: null
+resistance: null
+retreat: 2
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: trifrost
+  name: Trifrost
+  cost:
+  - type: WATER
+    count: 2
+  - type: METAL
+    count: 2
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: Discard all Energy from this Pokémon. This attack does 110 damage to 3 of
+      your opponent’s Pokémon. (Don’t apply Weakness and Resistance for Benched Pokémon.)
+    type: DAMAGE
+    damage_value: 110
+abilities:
+- id: plasma_bane
+  name: Plasma Bane
+  effects:
+  - type: CONDITIONAL
+    text: If your opponent has any cards in their discard pile that have "Colress"
+      in the name, this Pokémon can use the Trifrost attack for {C}.
+    condition:
+      type: TEXT
+      text: your opponent has any cards in their discard pile that have "Colress"
+        in the name
+    then:
+    - text: this Pokémon can use the Trifrost attack for {C}.
+      type: TEXT
+    else: []

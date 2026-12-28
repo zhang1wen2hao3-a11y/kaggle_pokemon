@@ -1,0 +1,33 @@
+id: 1340
+name: Patrat
+expansion: CRI
+collection_no: '70'
+stage: BASIC
+category: Basic Pokémon
+hp: 70
+type: COLORLESS
+weakness:
+- FIGHTING
+resistance: null
+retreat: 1
+previous_stage: null
+species: Scout
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: bite
+  name: Bite
+  cost:
+  - type: COLORLESS
+    count: 1
+  effects: []
+  base_damage: 10
+  damage_text: '10'
+abilities:
+- id: watchful_eye
+  name: Watchful Eye
+  effects:
+  - text: Damage counters on each Pokémon (both yours and your opponent’s) can’t be
+      moved to other Pokémon.
+    type: DAMAGE

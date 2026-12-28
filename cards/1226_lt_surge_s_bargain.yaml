@@ -1,0 +1,21 @@
+id: 1226
+name: Lt. Surge's Bargain
+expansion: MEG
+collection_no: '120'
+stage: SUPPORTER
+category: Supporter
+hp: null
+type: null
+weakness: null
+resistance: null
+retreat: null
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+effects:
+- text: Ask your opponent if each player may take a Prize card. If yes, each player
+    takes a Prize card. If no, you draw 4 cards.
+  type: DRAW
+  draw_count: 4

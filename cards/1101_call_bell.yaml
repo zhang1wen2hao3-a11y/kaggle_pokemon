@@ -1,0 +1,22 @@
+id: 1101
+name: Call Bell
+expansion: SSP
+collection_no: '165'
+stage: ITEM
+category: Item
+hp: null
+type: null
+weakness: null
+resistance: null
+retreat: null
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+effects:
+- text: You can use this card only if you go second, and only during your first turn.
+  type: PLAY_CONDITION
+- text: Search your deck for a Supporter card, reveal it, and put it into your hand.
+    Then, shuffle your deck.
+  type: SEARCH

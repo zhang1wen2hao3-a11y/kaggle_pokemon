@@ -1,0 +1,51 @@
+id: 695
+name: Mega Mawile ex
+expansion: MEG
+collection_no: '94'
+stage: BASIC
+category: Basic Pokémon
+hp: 270
+type: METAL
+weakness:
+- FIRE
+resistance:
+- GRASS
+retreat: 2
+previous_stage: null
+species: null
+rule: Mega Pokémon ex
+rule_box: Mega Pokémon ex
+category_tag: null
+attacks:
+- id: gobble_down
+  name: Gobble Down
+  cost:
+  - type: METAL
+    count: 2
+  effects:
+  - text: This attack does 80 damage for each Prize card you have taken.
+    type: DAMAGE
+    damage_value: 80
+  base_damage: 80
+  damage_modifier: ×
+  damage_text: 80×
+- id: huge_bite
+  name: Huge Bite
+  cost:
+  - type: METAL
+    count: 2
+  - type: COLORLESS
+    count: 1
+  effects:
+  - type: CONDITIONAL
+    text: If your opponent’s Active Pokémon already has any damage counters on it,
+      this attack’s base damage is 30.
+    condition:
+      type: TEXT
+      text: your opponent’s Active Pokémon already has any damage counters on it
+    then:
+    - text: this attack’s base damage is 30.
+      type: MODIFIER
+    else: []
+  base_damage: 260
+  damage_text: '260'

@@ -1,0 +1,36 @@
+id: 576
+name: Samurott
+expansion: WHT
+collection_no: '23'
+stage: STAGE_2
+category: Stage 2 Pokémon
+hp: 160
+type: WATER
+weakness:
+- LIGHTNING
+resistance: null
+retreat: 2
+previous_stage: Dewott
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: energized_slash
+  name: Energized Slash
+  cost:
+  - type: WATER
+    count: 1
+  effects:
+  - text: This attack does 50 more damage for each Energy attached to this Pokémon.
+    type: DAMAGE
+  base_damage: 30
+  damage_text: '30'
+abilities:
+- id: torrential_whirlpool
+  name: Torrential Whirlpool
+  effects:
+  - text: Once during your turn, you may switch your Active Pokémon with 1 of your
+      Benched Pokémon. If you do, switch out your opponent’s Active Pokémon to the
+      Bench. (Your opponent chooses the new Active Pokémon.)
+    type: SWITCH

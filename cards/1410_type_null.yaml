@@ -1,0 +1,26 @@
+id: 1410
+name: 'Type: Null'
+expansion: PBL
+collection_no: '69'
+stage: BASIC
+category: Basic Pokémon
+hp: 110
+type: COLORLESS
+weakness:
+- FIGHTING
+resistance: null
+retreat: 2
+previous_stage: null
+species: Synthetic
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: power_edge
+  name: Power Edge
+  cost:
+  - type: COLORLESS
+    count: 2
+  effects: []
+  base_damage: 40
+  damage_text: '40'

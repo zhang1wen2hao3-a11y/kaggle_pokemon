@@ -1,0 +1,30 @@
+id: 267
+name: N’s Joltik
+expansion: JTG
+collection_no: '49'
+stage: BASIC
+category: Basic Pokémon
+hp: 40
+type: LIGHTNING
+weakness:
+- FIGHTING
+resistance: null
+retreat: 1
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: Trainer's Pokémon(N)
+attacks:
+- id: zapping_short
+  name: Zapping Short
+  cost:
+  - type: COLORLESS
+    count: 2
+  effects:
+  - text: Before doing damage, discard all Pokémon Tools from your opponent’s Active
+      Pokémon. If you discarded a Pokémon Tool in this way, your opponent’s Active
+      Pokémon is now Paralyzed.
+    type: DISCARD
+  base_damage: 30
+  damage_text: '30'

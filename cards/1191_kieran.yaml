@@ -1,0 +1,23 @@
+id: 1191
+name: Kieran
+expansion: TWM
+collection_no: '154'
+stage: SUPPORTER
+category: Supporter
+hp: null
+type: null
+weakness: null
+resistance: null
+retreat: null
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+effects:
+- text: 'Choose 1:'
+  type: CHOICE
+- text: "• Switch your Active Pokémon with 1 of your Benched Pokémon.\r\n• During\
+    \ this turn, attacks used by your Pokémon do 30 more damage to your opponent’s\
+    \ Active Pokémon {ex} and Active Pokémon {V} (before applying Weakness and Resistance)."
+  type: DAMAGE

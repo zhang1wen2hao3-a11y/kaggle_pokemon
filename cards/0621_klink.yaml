@@ -1,0 +1,30 @@
+id: 621
+name: Klink
+expansion: BLK
+collection_no: '61'
+stage: BASIC
+category: Basic Pokémon
+hp: 60
+type: METAL
+weakness:
+- FIRE
+resistance:
+- GRASS
+retreat: 1
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: hard_gears
+  name: Hard Gears
+  cost:
+  - type: METAL
+    count: 1
+  effects:
+  - text: During your opponent’s next turn, this Pokémon takes 10 less damage from
+      attacks (after applying Weakness and Resistance).
+    type: MODIFIER
+  base_damage: 10
+  damage_text: '10'

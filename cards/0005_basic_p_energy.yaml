@@ -1,0 +1,16 @@
+id: 5
+name: Basic {P} Energy
+expansion: SVE
+collection_no: '5'
+stage: BASIC_ENERGY
+category: Basic Energy
+hp: null
+type: PSYCHIC
+weakness: null
+resistance: null
+retreat: null
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null

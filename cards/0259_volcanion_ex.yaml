@@ -1,0 +1,37 @@
+id: 259
+name: Volcanion ex
+expansion: JTG
+collection_no: '31'
+stage: BASIC
+category: Basic Pokémon
+hp: 220
+type: FIRE
+weakness:
+- WATER
+resistance: null
+retreat: 3
+previous_stage: null
+species: null
+rule: Pokémon ex
+rule_box: Pokémon ex
+category_tag: null
+attacks:
+- id: scorching_cyclone
+  name: Scorching Cyclone
+  cost:
+  - type: FIRE
+    count: 2
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: Move an Energy from this Pokémon to 1 of your Benched Pokémon.
+    type: MOVE
+  base_damage: 160
+  damage_text: '160'
+abilities:
+- id: scalding_steam
+  name: Scalding Steam
+  effects:
+  - text: Once during your turn, if this Pokémon is in the Active Spot, you may make
+      your opponent’s Active Pokémon Burned.
+    type: PASSIVE

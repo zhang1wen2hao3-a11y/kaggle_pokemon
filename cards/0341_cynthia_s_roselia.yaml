@@ -1,0 +1,26 @@
+id: 341
+name: Cynthia's Roselia
+expansion: DRI
+collection_no: '7'
+stage: BASIC
+category: Basic Pokémon
+hp: 70
+type: GRASS
+weakness:
+- FIRE
+resistance: null
+retreat: 1
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: Trainer's Pokémon(Cynthia)
+attacks:
+- id: spike_sting
+  name: Spike Sting
+  cost:
+  - type: COLORLESS
+    count: 1
+  effects: []
+  base_damage: 20
+  damage_text: '20'

@@ -1,0 +1,35 @@
+id: 1004
+name: Larry's Staravia
+expansion: ASC
+collection_no: '169'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 90
+type: COLORLESS
+weakness:
+- LIGHTNING
+resistance:
+- FIGHTING
+retreat: 1
+previous_stage: Larry's Starly
+species: null
+rule: null
+rule_box: null
+category_tag: Trainer's Pokémon(Larry)
+attacks:
+- id: flap
+  name: Flap
+  cost:
+  - type: COLORLESS
+    count: 1
+  effects: []
+  base_damage: 20
+  damage_text: '20'
+- id: razor_wing
+  name: Razor Wing
+  cost:
+  - type: COLORLESS
+    count: 2
+  effects: []
+  base_damage: 50
+  damage_text: '50'

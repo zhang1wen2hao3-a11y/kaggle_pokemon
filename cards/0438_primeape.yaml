@@ -1,0 +1,28 @@
+id: 438
+name: Primeape
+expansion: DRI
+collection_no: '91'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 110
+type: FIGHTING
+weakness:
+- PSYCHIC
+resistance: null
+retreat: 2
+previous_stage: Mankey
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: drag_off
+  name: Drag Off
+  cost:
+  - type: FIGHTING
+    count: 1
+  effects:
+  - text: Switch in 1 of your opponent’s Benched Pokémon to the Active Spot. This
+      attack does 30 damage to the new Active Pokémon.
+    type: DAMAGE
+    damage_value: 30

@@ -1,0 +1,51 @@
+id: 957
+name: Miraidon ex
+expansion: ASC
+collection_no: '73'
+stage: BASIC
+category: Basic Pokémon
+hp: 220
+type: LIGHTNING
+weakness:
+- FIGHTING
+resistance: null
+retreat: 1
+previous_stage: null
+species: null
+rule: Pokémon ex
+rule_box: Pokémon ex
+category_tag: Tera(Lightning)
+attacks:
+- id: slashing_claw
+  name: Slashing Claw
+  cost:
+  - type: LIGHTNING
+    count: 1
+  effects: []
+  base_damage: 40
+  damage_text: '40'
+- id: hadron_spark
+  name: Hadron Spark
+  cost:
+  - type: LIGHTNING
+    count: 2
+  - type: COLORLESS
+    count: 1
+  effects:
+  - type: CONDITIONAL
+    text: If your opponent’s Active Pokémon is a Pokémon {ex}, this attack does 120
+      more damage.
+    condition:
+      type: TEXT
+      text: your opponent’s Active Pokémon is a Pokémon {ex}
+    then:
+    - text: this attack does 120 more damage.
+      type: DAMAGE
+    else: []
+  base_damage: 120
+  damage_text: '120'
+effects:
+- text: As long as this Pokémon is on your Bench, prevent all damage done to this
+    Pokémon by attacks (both yours and your opponent’s).
+  type: PREVENT
+  name: Tera

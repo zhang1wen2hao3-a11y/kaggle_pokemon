@@ -1,0 +1,42 @@
+id: 952
+name: Zapdos
+expansion: PROMO
+collection_no: '157'
+stage: BASIC
+category: Basic Pokémon
+hp: 110
+type: LIGHTNING
+weakness:
+- LIGHTNING
+resistance:
+- FIGHTING
+retreat: 1
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: follow_up_bolt
+  name: Follow-Up Bolt
+  cost:
+  - type: LIGHTNING
+    count: 1
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: This attack does 10 more damage for each damage counter on your opponent’s
+      Active Pokémon.
+    type: DAMAGE
+  base_damage: 20
+  damage_text: '20'
+- id: drill_peck
+  name: Drill Peck
+  cost:
+  - type: LIGHTNING
+    count: 1
+  - type: COLORLESS
+    count: 2
+  effects: []
+  base_damage: 80
+  damage_text: '80'

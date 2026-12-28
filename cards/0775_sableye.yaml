@@ -1,0 +1,36 @@
+id: 775
+name: Sableye
+expansion: PFL
+collection_no: '59'
+stage: BASIC
+category: Basic Pokémon
+hp: 80
+type: DARKNESS
+weakness:
+- GRASS
+resistance: null
+retreat: 1
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: cocky_claw
+  name: Cocky Claw
+  cost:
+  - type: DARKNESS
+    count: 1
+  effects:
+  - type: CONDITIONAL
+    text: If you have any Stage 2 {D} Pokémon on your Bench, this attack does 70 more
+      damage.
+    condition:
+      type: TEXT
+      text: you have any Stage 2 {D} Pokémon on your Bench
+    then:
+    - text: this attack does 70 more damage.
+      type: DAMAGE
+    else: []
+  base_damage: 20
+  damage_text: '20'

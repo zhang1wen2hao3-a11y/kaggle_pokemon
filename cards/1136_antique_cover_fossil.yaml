@@ -1,0 +1,29 @@
+id: 1136
+name: Antique Cover Fossil
+expansion: BLK
+collection_no: '80'
+stage: ITEM
+category: Item
+hp: 60
+type: null
+weakness: null
+resistance: null
+retreat: null
+previous_stage: Evolve to Tirtouga
+species: null
+rule: null
+rule_box: null
+category_tag: Fossil
+abilities:
+- id: protective_cover
+  name: Protective Cover
+  effects:
+  - text: Prevent all effects of attacks used by your opponent’s Pokémon done to this
+      Pokémon. (Damage is not an effect.)
+    type: PREVENT
+effects:
+- text: Play this card as if it were a 60-HP Basic {C} Pokémon. This card can’t be
+    affected by any Special Conditions and can’t retreat.
+  type: RESTRICTION
+- text: At any time during your turn, you may discard this card from play.
+  type: DISCARD

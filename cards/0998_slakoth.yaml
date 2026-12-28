@@ -1,0 +1,28 @@
+id: 998
+name: Slakoth
+expansion: null
+collection_no: '145'
+stage: BASIC
+category: Basic Pokémon
+hp: 60
+type: COLORLESS
+weakness:
+- FIGHTING
+resistance: null
+retreat: 2
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: take_it_easy
+  name: Take It Easy
+  cost:
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: Heal 60 damage from this Pokémon. During your next turn, this Pokémon can’t
+      retreat.
+    type: HEAL
+    heal_count: 60

@@ -1,0 +1,37 @@
+id: 457
+name: Team Rocket's Golbat
+expansion: DRI
+collection_no: '121'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 80
+type: DARKNESS
+weakness:
+- LIGHTNING
+resistance:
+- FIGHTING
+retreat: 1
+previous_stage: Team Rocket's Zubat
+species: null
+rule: null
+rule_box: null
+category_tag: Trainer's Pokémon(Team Rocket)
+attacks:
+- id: confuse_ray
+  name: Confuse Ray
+  cost:
+  - type: DARKNESS
+    count: 1
+  effects:
+  - text: Your opponent’s Active Pokémon is now Confused.
+    type: STATUS
+  base_damage: 30
+  damage_text: '30'
+abilities:
+- id: sneaky_bite
+  name: Sneaky Bite
+  effects:
+  - text: When you play this Pokémon from your hand to evolve 1 of your Pokémon during
+      your turn, you may put 2 damage counters on 1 of your opponent’s Pokémon.
+    type: DAMAGE
+    damage_value: 2

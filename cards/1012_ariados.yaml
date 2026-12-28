@@ -1,0 +1,29 @@
+id: 1012
+name: Ariados
+expansion: POR
+collection_no: '2'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 110
+type: GRASS
+weakness:
+- FIRE
+resistance: null
+retreat: 1
+previous_stage: Spinarak
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: poison_ring
+  name: Poison Ring
+  cost:
+  - type: GRASS
+    count: 1
+  effects:
+  - text: Your opponent’s Active Pokémon is now Poisoned. During your opponent’s next
+      turn, that Pokémon can’t retreat.
+    type: STATUS
+  base_damage: 50
+  damage_text: '50'

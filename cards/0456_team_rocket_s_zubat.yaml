@@ -1,0 +1,27 @@
+id: 456
+name: Team Rocket's Zubat
+expansion: DRI
+collection_no: '120'
+stage: BASIC
+category: Basic Pokémon
+hp: 50
+type: DARKNESS
+weakness:
+- LIGHTNING
+resistance:
+- FIGHTING
+retreat: 1
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: Trainer's Pokémon(Team Rocket)
+attacks:
+- id: poison_spray
+  name: Poison Spray
+  cost:
+  - type: DARKNESS
+    count: 1
+  effects:
+  - text: Your opponent’s Active Pokémon is now Poisoned.
+    type: STATUS

@@ -1,0 +1,26 @@
+id: 1361
+name: Brionne
+expansion: PBL
+collection_no: '19'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 90
+type: WATER
+weakness:
+- LIGHTNING
+resistance: null
+retreat: 2
+previous_stage: Popplio
+species: Pop Star
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: hyper_voice
+  name: Hyper Voice
+  cost:
+  - type: WATER
+    count: 1
+  effects: []
+  base_damage: 40
+  damage_text: '40'

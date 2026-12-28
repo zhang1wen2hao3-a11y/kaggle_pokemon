@@ -1,0 +1,29 @@
+id: 391
+name: Arven's Skwovet
+expansion: DRI
+collection_no: '158'
+stage: BASIC
+category: Basic Pokémon
+hp: 60
+type: COLORLESS
+weakness:
+- FIGHTING
+resistance: null
+retreat: 1
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: Trainer's Pokémon(Arven)
+attacks:
+- id: gnaw_through
+  name: Gnaw Through
+  cost:
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: Before doing damage, discard all Pokémon Tools from your opponent’s Active
+      Pokémon.
+    type: DISCARD
+  base_damage: 10
+  damage_text: '10'

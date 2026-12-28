@@ -1,0 +1,29 @@
+id: 730
+name: Frosmoth
+expansion: MEG
+collection_no: '43'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 110
+type: WATER
+weakness:
+- METAL
+resistance: null
+retreat: 2
+previous_stage: Snom
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: chilling_wings
+  name: Chilling Wings
+  cost:
+  - type: WATER
+    count: 1
+  effects:
+  - text: This attack does 20 damage to each of your opponent’s Pokémon. (Don’t apply
+      Weakness and Resistance for Benched Pokémon.) Your opponent’s Active Pokémon
+      is now Asleep.
+    type: DAMAGE
+    damage_value: 20

@@ -1,0 +1,35 @@
+id: 131
+name: Duskull
+expansion: SFA
+collection_no: '18'
+stage: BASIC
+category: Basic Pokémon
+hp: 60
+type: PSYCHIC
+weakness:
+- DARKNESS
+resistance:
+- FIGHTING
+retreat: 1
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: come_and_get_you
+  name: Come and Get You
+  cost:
+  - type: PSYCHIC
+    count: 1
+  effects:
+  - text: Put up to 3 Duskull from your discard pile onto your Bench.
+    type: DISCARD
+- id: mumble
+  name: Mumble
+  cost:
+  - type: PSYCHIC
+    count: 2
+  effects: []
+  base_damage: 30
+  damage_text: '30'

@@ -1,0 +1,34 @@
+id: 526
+name: Drilbur
+expansion: BLK
+collection_no: '45'
+stage: BASIC
+category: Basic Pokémon
+hp: 70
+type: FIGHTING
+weakness:
+- GRASS
+resistance: null
+retreat: 1
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: mud_slap
+  name: Mud-Slap
+  cost:
+  - type: FIGHTING
+    count: 1
+  effects: []
+  base_damage: 10
+  damage_text: '10'
+- id: corkscrew_punch
+  name: Corkscrew Punch
+  cost:
+  - type: FIGHTING
+    count: 2
+  effects: []
+  base_damage: 30
+  damage_text: '30'

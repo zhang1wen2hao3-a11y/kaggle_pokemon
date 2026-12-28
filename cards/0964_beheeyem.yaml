@@ -1,0 +1,31 @@
+id: 964
+name: Beheeyem
+expansion: TEF
+collection_no: '74'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 100
+type: PSYCHIC
+weakness:
+- DARKNESS
+resistance:
+- FIGHTING
+retreat: 1
+previous_stage: Elgyem
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: cosmic_beatdown
+  name: Cosmic Beatdown
+  cost:
+  - type: PSYCHIC
+    count: 1
+  effects:
+  - text: This attack does 20 damage for each of your Pokémon in play.
+    type: DAMAGE
+    damage_value: 20
+  base_damage: 20
+  damage_modifier: ×
+  damage_text: 20×

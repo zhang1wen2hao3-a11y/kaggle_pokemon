@@ -1,0 +1,35 @@
+id: 449
+name: Team Rocket's Arbok
+expansion: DRI
+collection_no: '113'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 130
+type: DARKNESS
+weakness:
+- FIGHTING
+resistance: null
+retreat: 2
+previous_stage: Team Rocket's Ekans
+species: null
+rule: null
+rule_box: null
+category_tag: Trainer's Pokémon(Team Rocket)
+attacks:
+- id: spinning_tail
+  name: Spinning Tail
+  cost:
+  - type: DARKNESS
+    count: 3
+  effects:
+  - text: This attack does 30 damage to each of your opponent’s Pokémon. (Don’t apply
+      Weakness and Resistance for Benched Pokémon.)
+    type: DAMAGE
+    damage_value: 30
+abilities:
+- id: potent_glare
+  name: Potent Glare
+  effects:
+  - text: As long as this Pokémon is in the Active Spot, your opponent can’t play
+      any Pokémon that has an Ability from their hand, except for Team Rocket’s Pokémon.
+    type: RESTRICTION

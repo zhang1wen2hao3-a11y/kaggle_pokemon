@@ -1,0 +1,43 @@
+id: 631
+name: Bouffalant ex
+expansion: WHT
+collection_no: '77'
+stage: BASIC
+category: Basic Pokémon
+hp: 220
+type: COLORLESS
+weakness:
+- FIGHTING
+resistance: null
+retreat: 2
+previous_stage: null
+species: null
+rule: Pokémon ex
+rule_box: Pokémon ex
+category_tag: null
+attacks:
+- id: gold_breaker
+  name: Gold Breaker
+  cost:
+  - type: COLORLESS
+    count: 3
+  effects:
+  - type: CONDITIONAL
+    text: If your opponent’s Active Pokémon is a Pokémon {ex}, this attack does 100
+      more damage.
+    condition:
+      type: TEXT
+      text: your opponent’s Active Pokémon is a Pokémon {ex}
+    then:
+    - text: this attack does 100 more damage.
+      type: DAMAGE
+    else: []
+  base_damage: 100
+  damage_text: '100'
+abilities:
+- id: bouffer
+  name: Bouffer
+  effects:
+  - text: This Pokémon takes 30 less damage from attacks (after applying Weakness
+      and Resistance).
+    type: MODIFIER

@@ -1,0 +1,38 @@
+id: 529
+name: Gurdurr
+expansion: BLK
+collection_no: '48'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 100
+type: FIGHTING
+weakness:
+- PSYCHIC
+resistance: null
+retreat: 3
+previous_stage: Timburr
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: low_kick
+  name: Low Kick
+  cost:
+  - type: FIGHTING
+    count: 1
+  effects: []
+  base_damage: 30
+  damage_text: '30'
+- id: hammer_arm
+  name: Hammer Arm
+  cost:
+  - type: FIGHTING
+    count: 1
+  - type: COLORLESS
+    count: 2
+  effects:
+  - text: Discard the top card of your opponent’s deck.
+    type: DISCARD
+  base_damage: 60
+  damage_text: '60'

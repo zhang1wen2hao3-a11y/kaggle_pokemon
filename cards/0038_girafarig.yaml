@@ -1,0 +1,31 @@
+id: 38
+name: Girafarig
+expansion: TWM
+collection_no: '83'
+stage: BASIC
+category: Basic Pokémon
+hp: 100
+type: PSYCHIC
+weakness:
+- DARKNESS
+resistance:
+- FIGHTING
+retreat: 1
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: dual_headbutt
+  name: Dual Headbutt
+  cost:
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: This attack also does 10 damage to 1 of your Benched Pokémon. (Don’t apply
+      Weakness and Resistance for Benched Pokémon.)
+    type: DAMAGE
+    damage_value: 10
+  base_damage: 30
+  damage_text: '30'

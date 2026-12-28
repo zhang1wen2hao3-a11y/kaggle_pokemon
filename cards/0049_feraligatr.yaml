@@ -1,0 +1,37 @@
+id: 49
+name: Feraligatr
+expansion: TEF
+collection_no: '41'
+stage: STAGE_2
+category: Stage 2 Pokémon
+hp: 180
+type: WATER
+weakness:
+- LIGHTNING
+resistance: null
+retreat: 3
+previous_stage: Croconaw
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: giant_wave
+  name: Giant Wave
+  cost:
+  - type: WATER
+    count: 2
+  effects:
+  - text: During your next turn, this Pokémon can’t use Giant Wave.
+    type: RESTRICTION
+  base_damage: 160
+  damage_text: '160'
+abilities:
+- id: torrential_heart
+  name: Torrential Heart
+  effects:
+  - text: Once during your turn, you may put 5 damage counters on this Pokémon. If
+      you do, during this turn, attacks used by this Pokémon do 120 more damage to
+      your opponent’s Active Pokémon (before applying Weakness and Resistance).
+    type: DAMAGE
+    damage_value: 5

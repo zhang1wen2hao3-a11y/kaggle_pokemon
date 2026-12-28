@@ -1,0 +1,31 @@
+id: 387
+name: Cynthia's Spiritomb
+expansion: DRI
+collection_no: '129'
+stage: BASIC
+category: Basic Pokémon
+hp: 70
+type: DARKNESS
+weakness:
+- GRASS
+resistance: null
+retreat: 1
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: Trainer's Pokémon(Cynthia)
+attacks:
+- id: raging_curse
+  name: Raging Curse
+  cost:
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: This attack does 10 damage for each damage counter on all of your Benched
+      Cynthia’s Pokémon. This attack’s damage isn’t affected by Weakness.
+    type: DAMAGE
+    damage_value: 10
+  base_damage: 10
+  damage_modifier: ×
+  damage_text: 10×

@@ -1,0 +1,36 @@
+id: 1042
+name: Espurr
+expansion: POR
+collection_no: '33'
+stage: BASIC
+category: Basic Pokémon
+hp: 60
+type: PSYCHIC
+weakness:
+- DARKNESS
+resistance:
+- FIGHTING
+retreat: 1
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: nap
+  name: Nap
+  cost:
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: Heal 20 damage from this Pokémon.
+    type: HEAL
+    heal_count: 20
+- id: stampede
+  name: Stampede
+  cost:
+  - type: PSYCHIC
+    count: 1
+  effects: []
+  base_damage: 10
+  damage_text: '10'

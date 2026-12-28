@@ -1,0 +1,38 @@
+id: 442
+name: Team Rocket's Tyranitar
+expansion: DRI
+collection_no: '96'
+stage: STAGE_2
+category: Stage 2 Pokémon
+hp: 180
+type: FIGHTING
+weakness:
+- GRASS
+resistance: null
+retreat: 3
+previous_stage: Team Rocket's Pupitar
+species: null
+rule: null
+rule_box: null
+category_tag: Trainer's Pokémon(Team Rocket)
+attacks:
+- id: demolition_tackle
+  name: Demolition Tackle
+  cost:
+  - type: FIGHTING
+    count: 1
+  - type: COLORLESS
+    count: 3
+  effects:
+  - text: Discard an Energy from your opponent’s Active Pokémon.
+    type: DISCARD
+  base_damage: 180
+  damage_text: '180'
+abilities:
+- id: sand_stream
+  name: Sand Stream
+  effects:
+  - text: During Pokémon Checkup, if this Pokémon is in the Active Spot, put 2 damage
+      counters on each of your opponent’s Basic Pokémon.
+    type: DAMAGE
+    damage_value: 2

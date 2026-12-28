@@ -1,0 +1,41 @@
+id: 1311
+name: Trevenant
+expansion: CRI
+collection_no: '39'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 130
+type: PSYCHIC
+weakness:
+- DARKNESS
+resistance:
+- FIGHTING
+retreat: 3
+previous_stage: Phantump
+species: Elder Tree
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: cursed_roots
+  name: Cursed Roots
+  cost:
+  - type: PSYCHIC
+    count: 1
+  effects:
+  - text: During your opponent’s next turn, Energy can’t be attached from your opponent’s
+      hand to the Defending Pokémon.
+    type: ATTACH
+  base_damage: 30
+  damage_text: '30'
+- id: overwhelming_pain
+  name: Overwhelming Pain
+  cost:
+  - type: PSYCHIC
+    count: 2
+  effects:
+  - text: This attack does 10 more damage for each damage counter on all of your opponent’s
+      Pokémon.
+    type: DAMAGE
+  base_damage: 60
+  damage_text: '60'

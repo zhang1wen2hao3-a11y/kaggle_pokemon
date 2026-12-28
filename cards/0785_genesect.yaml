@@ -1,0 +1,39 @@
+id: 785
+name: Genesect
+expansion: PFL
+collection_no: '8'
+stage: BASIC
+category: Basic Pokémon
+hp: 120
+type: GRASS
+weakness:
+- FIRE
+resistance: null
+retreat: 2
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: bug_s_cannon
+  name: Bug’s Cannon
+  cost:
+  - type: GRASS
+    count: 1
+  effects:
+  - text: This attack does 20 damage to 1 of your opponent’s Pokémon for each {G}
+      Energy attached to this Pokémon. (Don’t apply Weakness and Resistance for Benched
+      Pokémon.)
+    type: DAMAGE
+    damage_value: 20
+- id: speed_attack
+  name: Speed Attack
+  cost:
+  - type: GRASS
+    count: 2
+  - type: COLORLESS
+    count: 1
+  effects: []
+  base_damage: 110
+  damage_text: '110'

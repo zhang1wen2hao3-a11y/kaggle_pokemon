@@ -1,0 +1,21 @@
+id: 1107
+name: Scramble Switch
+expansion: SSP
+collection_no: '186'
+stage: ITEM
+category: Item
+hp: null
+type: null
+weakness: null
+resistance: null
+retreat: null
+previous_stage: null
+species: null
+rule: ACE SPEC
+rule_box: ACE SPEC
+category_tag: null
+effects:
+- text: Switch your Active Pokémon with 1 of your Benched Pokémon. If you do, you
+    may move any amount of Energy from the Pokémon you moved to your Bench to the
+    new Active Pokémon.
+  type: SWITCH

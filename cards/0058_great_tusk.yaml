@@ -1,0 +1,37 @@
+id: 58
+name: Great Tusk
+expansion: TEF
+collection_no: '97'
+stage: BASIC
+category: Basic Pokémon
+hp: 140
+type: FIGHTING
+weakness:
+- PSYCHIC
+resistance: null
+retreat: 3
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: Ancient
+attacks:
+- id: land_collapse
+  name: Land Collapse
+  cost:
+  - type: COLORLESS
+    count: 2
+  effects:
+  - text: Discard the top card of your opponent’s deck. If you played an Ancient Supporter
+      card from your hand during this turn, discard 3 more cards in this way.
+    type: DISCARD
+- id: giant_tusk
+  name: Giant Tusk
+  cost:
+  - type: FIGHTING
+    count: 2
+  - type: COLORLESS
+    count: 2
+  effects: []
+  base_damage: 160
+  damage_text: '160'

@@ -1,0 +1,40 @@
+id: 430
+name: Team Rocket's Hypno
+expansion: DRI
+collection_no: '80'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 130
+type: PSYCHIC
+weakness:
+- DARKNESS
+resistance:
+- FIGHTING
+retreat: 2
+previous_stage: Team Rocket's Drowzee
+species: null
+rule: null
+rule_box: null
+category_tag: Trainer's Pokémon(Team Rocket)
+attacks:
+- id: psyshot
+  name: Psyshot
+  cost:
+  - type: PSYCHIC
+    count: 1
+  effects: []
+  base_damage: 40
+  damage_text: '40'
+- id: bench_manipulation
+  name: Bench Manipulation
+  cost:
+  - type: PSYCHIC
+    count: 3
+  effects:
+  - text: Your opponent flips a coin for each of their Benched Pokémon. This attack
+      does 80 damage to your opponent’s Active Pokémon for each tails. This attack’s
+      damage isn’t affected by Weakness or Resistance.
+    type: COIN_FLIP
+  base_damage: 80
+  damage_modifier: ×
+  damage_text: 80×

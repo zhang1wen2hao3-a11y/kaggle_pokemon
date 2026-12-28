@@ -1,0 +1,37 @@
+id: 187
+name: Trapinch
+expansion: SSP
+collection_no: '104'
+stage: BASIC
+category: Basic Pokémon
+hp: 60
+type: FIGHTING
+weakness:
+- GRASS
+resistance: null
+retreat: 1
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: call_for_family
+  name: Call for Family
+  cost:
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: Search your deck for up to 2 Basic Pokémon and put them onto your Bench.
+      Then, shuffle your deck.
+    type: SEARCH
+- id: bite
+  name: Bite
+  cost:
+  - type: FIGHTING
+    count: 1
+  - type: COLORLESS
+    count: 1
+  effects: []
+  base_damage: 20
+  damage_text: '20'

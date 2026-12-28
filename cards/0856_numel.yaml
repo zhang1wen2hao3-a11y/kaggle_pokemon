@@ -1,0 +1,44 @@
+id: 856
+name: Numel
+expansion: ASC
+collection_no: '27'
+stage: BASIC
+category: Basic Pokémon
+hp: 80
+type: FIRE
+weakness:
+- WATER
+resistance: null
+retreat: 3
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: combustion
+  name: Combustion
+  cost:
+  - type: FIRE
+    count: 1
+  - type: COLORLESS
+    count: 1
+  effects: []
+  base_damage: 20
+  damage_text: '20'
+abilities:
+- id: incandescent_body
+  name: Incandescent Body
+  effects:
+  - type: CONDITIONAL
+    text: If this Pokémon is in the Active Spot and is damaged by an attack from your
+      opponent’s Pokémon (even if this Pokémon is Knocked Out), the Attacking Pokémon
+      is now Burned.
+    condition:
+      type: TEXT
+      text: this Pokémon is in the Active Spot and is damaged by an attack from your
+        opponent’s Pokémon (even if this Pokémon is Knocked Out)
+    then:
+    - text: the Attacking Pokémon is now Burned.
+      type: STATUS
+    else: []

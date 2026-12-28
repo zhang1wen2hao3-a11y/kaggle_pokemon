@@ -1,0 +1,47 @@
+id: 213
+name: Tapu Koko
+expansion: SSP
+collection_no: '65'
+stage: BASIC
+category: Basic Pokémon
+hp: 120
+type: LIGHTNING
+weakness:
+- FIGHTING
+resistance: null
+retreat: 1
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: summon_lightning
+  name: Summon Lightning
+  cost:
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: Search your deck for up to 2 {L} Pokémon, reveal them, and put them into
+      your hand. Then, shuffle your deck.
+    type: SEARCH
+- id: prize_count
+  name: Prize Count
+  cost:
+  - type: LIGHTNING
+    count: 2
+  - type: COLORLESS
+    count: 1
+  effects:
+  - type: CONDITIONAL
+    text: If you have more Prize cards remaining than your opponent, this attack does
+      90 more damage.
+    condition:
+      type: TEXT
+      text: you have more Prize cards remaining than your opponent
+    then:
+    - text: this attack does 90 more damage.
+      type: DAMAGE
+    else: []
+  base_damage: 90
+  damage_text: '90'

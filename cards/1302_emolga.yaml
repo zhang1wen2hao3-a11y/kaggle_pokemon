@@ -1,0 +1,37 @@
+id: 1302
+name: Emolga
+expansion: CRI
+collection_no: '30'
+stage: BASIC
+category: Basic Pokémon
+hp: 70
+type: LIGHTNING
+weakness:
+- FIGHTING
+resistance: null
+retreat: 1
+previous_stage: null
+species: Sky Squirrel
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: minor_errand_running
+  name: Minor Errand-Running
+  cost:
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: Search your deck for up to 2 Basic Energy cards, reveal them, and put them
+      into your hand. Then, shuffle your deck.
+    type: SEARCH
+- id: sky_return
+  name: Sky Return
+  cost:
+  - type: LIGHTNING
+    count: 1
+  effects:
+  - text: Put this Pokémon and all attached cards into your hand.
+    type: ATTACH
+  base_damage: 30
+  damage_text: '30'

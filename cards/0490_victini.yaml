@@ -1,0 +1,35 @@
+id: 490
+name: Victini
+expansion: BLK
+collection_no: '12'
+stage: BASIC
+category: Basic Pokémon
+hp: 80
+type: FIRE
+weakness:
+- WATER
+resistance: null
+retreat: 1
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: v_force
+  name: V-Force
+  cost:
+  - type: FIRE
+    count: 2
+  effects:
+  - type: CONDITIONAL
+    text: If you have 4 or fewer Benched Pokémon, this attack does nothing.
+    condition:
+      type: TEXT
+      text: you have 4 or fewer Benched Pokémon
+    then:
+    - text: this attack does nothing.
+      type: DAMAGE
+    else: []
+  base_damage: 120
+  damage_text: '120'

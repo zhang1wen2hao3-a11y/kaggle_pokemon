@@ -1,0 +1,39 @@
+id: 485
+name: Lilligant
+expansion: BLK
+collection_no: '7'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 100
+type: GRASS
+weakness:
+- FIRE
+resistance: null
+retreat: 1
+previous_stage: Petilil
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: bemusing_aroma
+  name: Bemusing Aroma
+  cost:
+  - type: GRASS
+    count: 1
+  effects:
+  - text: Flip a coin. If heads, your opponent’s Active Pokémon is now Paralyzed and
+      Poisoned. If tails, your opponent’s Active Pokémon is now Confused.
+    type: COIN_FLIP
+  base_damage: 30
+  damage_text: '30'
+- id: cut
+  name: Cut
+  cost:
+  - type: GRASS
+    count: 1
+  - type: COLORLESS
+    count: 2
+  effects: []
+  base_damage: 70
+  damage_text: '70'

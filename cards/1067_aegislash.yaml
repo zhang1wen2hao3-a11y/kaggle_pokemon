@@ -1,0 +1,39 @@
+id: 1067
+name: Aegislash
+expansion: POR
+collection_no: '58'
+stage: STAGE_2
+category: Stage 2 Pokémon
+hp: 150
+type: METAL
+weakness:
+- FIRE
+resistance:
+- GRASS
+retreat: 3
+previous_stage: Doublade
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: slash
+  name: Slash
+  cost:
+  - type: COLORLESS
+    count: 3
+  effects: []
+  base_damage: 80
+  damage_text: '80'
+- id: metal_slash
+  name: Metal Slash
+  cost:
+  - type: METAL
+    count: 1
+  - type: COLORLESS
+    count: 3
+  effects:
+  - text: During your next turn, this Pokémon can’t use attacks.
+    type: RESTRICTION
+  base_damage: 230
+  damage_text: '230'

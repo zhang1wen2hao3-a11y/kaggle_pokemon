@@ -1,0 +1,38 @@
+id: 471
+name: Team Rocket's Persian ex
+expansion: DRI
+collection_no: '150'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 260
+type: COLORLESS
+weakness:
+- FIGHTING
+resistance: null
+retreat: 2
+previous_stage: Team Rocket's Meowth
+species: null
+rule: Pokémon ex
+rule_box: Pokémon ex
+category_tag: Trainer's Pokémon(Team Rocket)
+attacks:
+- id: haughty_order
+  name: Haughty Order
+  cost:
+  - type: COLORLESS
+    count: 2
+  effects:
+  - text: Reveal the top 10 cards of your opponent’s deck. You may choose an attack
+      from a Pokémon you find there and use it as this attack. Shuffle the revealed
+      cards into your opponent’s deck.
+    type: SHUFFLE
+- id: cruel_slash
+  name: Cruel Slash
+  cost:
+  - type: COLORLESS
+    count: 3
+  effects:
+  - text: Your opponent’s Active Pokémon is now Confused.
+    type: STATUS
+  base_damage: 140
+  damage_text: '140'

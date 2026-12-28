@@ -1,0 +1,36 @@
+id: 227
+name: Deino
+expansion: SSP
+collection_no: '117'
+stage: BASIC
+category: Basic Pokémon
+hp: 70
+type: DARKNESS
+weakness:
+- GRASS
+resistance: null
+retreat: 1
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: stomp_off
+  name: Stomp Off
+  cost:
+  - type: DARKNESS
+    count: 1
+  effects:
+  - text: Discard the top card of your opponent’s deck.
+    type: DISCARD
+- id: bite
+  name: Bite
+  cost:
+  - type: DARKNESS
+    count: 1
+  - type: COLORLESS
+    count: 1
+  effects: []
+  base_damage: 20
+  damage_text: '20'

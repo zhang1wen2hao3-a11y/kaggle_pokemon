@@ -1,0 +1,52 @@
+id: 1389
+name: Mega Darkrai ex
+expansion: PBL
+collection_no: '48'
+stage: BASIC
+category: Basic Pokémon
+hp: 280
+type: DARKNESS
+weakness:
+- GRASS
+resistance: null
+retreat: 2
+previous_stage: null
+species: null
+rule: Mega Pokémon ex
+rule_box: Mega Pokémon ex
+category_tag: null
+attacks:
+- id: dusk_raid
+  name: Dusk Raid
+  cost:
+  - type: DARKNESS
+    count: 2
+  effects:
+  - type: CONDITIONAL
+    text: If your Benched Pokémon have any damage counters on them, this attack does
+      110 more damage.
+    condition:
+      type: TEXT
+      text: your Benched Pokémon have any damage counters on them
+    then:
+    - text: this attack does 110 more damage.
+      type: DAMAGE
+    else: []
+  base_damage: 110
+  damage_text: '110'
+- id: abyss_eye
+  name: Abyss Eye
+  cost:
+  - type: DARKNESS
+    count: 3
+  effects:
+  - type: CONDITIONAL
+    text: If your opponent’s Active Pokémon is affected by a Special Condition, it
+      is Knocked Out.
+    condition:
+      type: TEXT
+      text: your opponent’s Active Pokémon is affected by a Special Condition
+    then:
+    - text: it is Knocked Out.
+      type: KNOCKOUT
+    else: []

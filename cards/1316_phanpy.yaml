@@ -1,0 +1,34 @@
+id: 1316
+name: Phanpy
+expansion: CRI
+collection_no: '44'
+stage: BASIC
+category: Basic Pokémon
+hp: 80
+type: FIGHTING
+weakness:
+- GRASS
+resistance: null
+retreat: 2
+previous_stage: null
+species: Long Nose
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: mud_slap
+  name: Mud-Slap
+  cost:
+  - type: FIGHTING
+    count: 1
+  effects: []
+  base_damage: 10
+  damage_text: '10'
+- id: rollout
+  name: Rollout
+  cost:
+  - type: COLORLESS
+    count: 3
+  effects: []
+  base_damage: 40
+  damage_text: '40'

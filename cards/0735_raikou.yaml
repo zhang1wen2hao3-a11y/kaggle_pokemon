@@ -1,0 +1,35 @@
+id: 735
+name: Raikou
+expansion: MEG
+collection_no: '48'
+stage: BASIC
+category: Basic Pokémon
+hp: 120
+type: LIGHTNING
+weakness:
+- FIGHTING
+resistance: null
+retreat: 1
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: electro_fall
+  name: Electro Fall
+  cost:
+  - type: LIGHTNING
+    count: 2
+  effects:
+  - type: CONDITIONAL
+    text: If you have at least 4 {L} Energy in play, this attack does 90 more damage.
+    condition:
+      type: TEXT
+      text: you have at least 4 {L} Energy in play
+    then:
+    - text: this attack does 90 more damage.
+      type: DAMAGE
+    else: []
+  base_damage: 30
+  damage_text: '30'

@@ -1,0 +1,42 @@
+id: 336
+name: Zacian ex
+expansion: SVP
+collection_no: '198'
+stage: BASIC
+category: Basic Pokémon
+hp: 220
+type: METAL
+weakness:
+- FIRE
+resistance:
+- GRASS
+retreat: 2
+previous_stage: null
+species: null
+rule: Pokémon ex
+rule_box: Pokémon ex
+category_tag: null
+attacks:
+- id: steel_armament
+  name: Steel Armament
+  cost:
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: Search your deck for a Basic {M} Energy card and attach it to this Pokémon.
+      Then, shuffle your deck.
+    type: SEARCH
+  base_damage: 20
+  damage_text: '20'
+- id: slashing_strike
+  name: Slashing Strike
+  cost:
+  - type: METAL
+    count: 2
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: During your next turn, this Pokémon can’t use Slashing Strike.
+    type: RESTRICTION
+  base_damage: 210
+  damage_text: '210'

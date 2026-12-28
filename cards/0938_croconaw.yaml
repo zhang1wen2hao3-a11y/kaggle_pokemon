@@ -1,0 +1,28 @@
+id: 938
+name: Croconaw
+expansion: ASC
+collection_no: '42'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 100
+type: WATER
+weakness:
+- LIGHTNING
+resistance: null
+retreat: 2
+previous_stage: Totodile
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: crunch
+  name: Crunch
+  cost:
+  - type: WATER
+    count: 2
+  effects:
+  - text: Flip a coin. If heads, discard an Energy from your opponent’s Active Pokémon.
+    type: COIN_FLIP
+  base_damage: 50
+  damage_text: '50'

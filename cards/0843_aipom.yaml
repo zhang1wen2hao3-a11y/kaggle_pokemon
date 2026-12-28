@@ -1,0 +1,29 @@
+id: 843
+name: Aipom
+expansion: PFL
+collection_no: '78'
+stage: BASIC
+category: Basic Pokémon
+hp: 70
+type: COLORLESS
+weakness:
+- FIGHTING
+resistance: null
+retreat: 1
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: astonish
+  name: Astonish
+  cost:
+  - type: COLORLESS
+    count: 2
+  effects:
+  - text: Choose a random card from your opponent’s hand, and your opponent reveals
+      that card and shuffles it into their deck.
+    type: SHUFFLE
+  base_damage: 20
+  damage_text: '20'

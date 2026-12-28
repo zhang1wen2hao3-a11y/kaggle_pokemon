@@ -1,0 +1,38 @@
+id: 1362
+name: Primarina
+expansion: PBL
+collection_no: '20'
+stage: STAGE_2
+category: Stage 2 Pokémon
+hp: 150
+type: WATER
+weakness:
+- LIGHTNING
+resistance: null
+retreat: 2
+previous_stage: Brionne
+species: Soloist
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: aqua_return
+  name: Aqua Return
+  cost:
+  - type: WATER
+    count: 1
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: Shuffle this Pokémon and all attached cards into your deck.
+    type: ATTACH
+  base_damage: 120
+  damage_text: '120'
+abilities:
+- id: enriching_melody
+  name: Enriching Melody
+  effects:
+  - text: Once during your turn, when you play this Pokémon from your hand to evolve
+      1 of your Pokémon, you may use this Ability. Heal all damage from 1 of your
+      Pokémon.
+    type: HEAL

@@ -1,0 +1,34 @@
+id: 200
+name: Spewpa
+expansion: SSP
+collection_no: '6'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 80
+type: GRASS
+weakness:
+- FIRE
+resistance: null
+retreat: 3
+previous_stage: Scatterbug
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: wander_about
+  name: Wander About
+  cost:
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: Switch this Pokémon with 1 of your Benched Pokémon.
+    type: SWITCH
+- id: tackle
+  name: Tackle
+  cost:
+  - type: GRASS
+    count: 1
+  effects: []
+  base_damage: 30
+  damage_text: '30'

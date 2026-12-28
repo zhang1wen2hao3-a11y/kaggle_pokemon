@@ -1,0 +1,36 @@
+id: 418
+name: Snover
+expansion: DRI
+collection_no: '59'
+stage: BASIC
+category: Basic Pokémon
+hp: 90
+type: WATER
+weakness:
+- METAL
+resistance: null
+retreat: 3
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: light_punch
+  name: Light Punch
+  cost:
+  - type: COLORLESS
+    count: 2
+  effects: []
+  base_damage: 20
+  damage_text: '20'
+- id: icicle
+  name: Icicle
+  cost:
+  - type: WATER
+    count: 1
+  - type: COLORLESS
+    count: 2
+  effects: []
+  base_damage: 50
+  damage_text: '50'

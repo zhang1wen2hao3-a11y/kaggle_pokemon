@@ -1,0 +1,41 @@
+id: 973
+name: Groudon
+expansion: ASC
+collection_no: '108'
+stage: BASIC
+category: Basic Pokémon
+hp: 140
+type: FIGHTING
+weakness:
+- GRASS
+resistance: null
+retreat: 3
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: hammer_in
+  name: Hammer In
+  cost:
+  - type: FIGHTING
+    count: 2
+  - type: COLORLESS
+    count: 1
+  effects: []
+  base_damage: 80
+  damage_text: '80'
+- id: megaton_fall
+  name: Megaton Fall
+  cost:
+  - type: FIGHTING
+    count: 2
+  - type: COLORLESS
+    count: 2
+  effects:
+  - text: This Pokémon also does 30 damage to itself.
+    type: DAMAGE
+    damage_value: 30
+  base_damage: 150
+  damage_text: '150'

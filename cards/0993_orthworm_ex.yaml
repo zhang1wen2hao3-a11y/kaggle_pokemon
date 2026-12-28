@@ -1,0 +1,47 @@
+id: 993
+name: Orthworm ex
+expansion: SCR
+collection_no: '110'
+stage: BASIC
+category: Basic Pokémon
+hp: 220
+type: METAL
+weakness:
+- FIRE
+resistance:
+- GRASS
+retreat: 4
+previous_stage: null
+species: null
+rule: Pokémon ex
+rule_box: Pokémon ex
+category_tag: null
+attacks:
+- id: rock_tomb
+  name: Rock Tomb
+  cost:
+  - type: COLORLESS
+    count: 4
+  effects:
+  - text: During your opponent’s next turn, the Defending Pokémon can’t retreat.
+    type: RESTRICTION
+  base_damage: 150
+  damage_text: '150'
+abilities:
+- id: pummeling_payback
+  name: Pummeling Payback
+  effects:
+  - type: CONDITIONAL
+    text: If this Pokémon is damaged by an attack from your opponent’s Pokémon (even
+      if this Pokémon is Knocked Out), place 2 damage counters on the Attacking Pokémon
+      for each {M} Energy attached to this Pokémon.
+    condition:
+      type: TEXT
+      text: this Pokémon is damaged by an attack from your opponent’s Pokémon (even
+        if this Pokémon is Knocked Out)
+    then:
+    - text: place 2 damage counters on the Attacking Pokémon for each {M} Energy attached
+        to this Pokémon.
+      type: DAMAGE
+      damage_value: 2
+    else: []

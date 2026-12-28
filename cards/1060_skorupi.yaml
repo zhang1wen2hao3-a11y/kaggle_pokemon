@@ -1,0 +1,28 @@
+id: 1060
+name: Skorupi
+expansion: POR
+collection_no: '51'
+stage: BASIC
+category: Basic Pokémon
+hp: 80
+type: DARKNESS
+weakness:
+- FIGHTING
+resistance: null
+retreat: 2
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: poison_jab
+  name: Poison Jab
+  cost:
+  - type: DARKNESS
+    count: 2
+  effects:
+  - text: Your opponent’s Active Pokémon is now Poisoned.
+    type: STATUS
+  base_damage: 20
+  damage_text: '20'

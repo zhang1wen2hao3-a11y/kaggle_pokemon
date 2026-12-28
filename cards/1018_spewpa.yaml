@@ -1,0 +1,27 @@
+id: 1018
+name: Spewpa
+expansion: POR
+collection_no: '8'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 80
+type: GRASS
+weakness:
+- FIRE
+resistance: null
+retreat: 3
+previous_stage: Scatterbug
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: hide
+  name: Hide
+  cost:
+  - type: GRASS
+    count: 1
+  effects:
+  - text: Flip a coin. If heads, during your opponent’s next turn, prevent all damage
+      from and effects of attacks done to this Pokémon.
+    type: COIN_FLIP

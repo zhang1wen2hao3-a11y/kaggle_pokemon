@@ -1,0 +1,20 @@
+id: 1244
+name: Full Metal Lab
+expansion: TEF
+collection_no: '148'
+stage: STADIUM
+category: Stadium
+hp: null
+type: null
+weakness: null
+resistance: null
+retreat: null
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+effects:
+- text: '{M} Pokémon (both yours and your opponent’s) take 30 less damage from attacks
+    from the opponent’s Pokémon (after applying Weakness and Resistance).'
+  type: MODIFIER

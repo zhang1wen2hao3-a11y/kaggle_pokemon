@@ -1,0 +1,43 @@
+id: 924
+name: Meowscarada
+expansion: JTG
+collection_no: '18'
+stage: STAGE_2
+category: Stage 2 Pokémon
+hp: 160
+type: GRASS
+weakness:
+- FIRE
+resistance: null
+retreat: 1
+previous_stage: Floragato
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: rising_bloom
+  name: Rising Bloom
+  cost:
+  - type: COLORLESS
+    count: 2
+  effects:
+  - type: CONDITIONAL
+    text: If your opponent’s Active Pokémon is a Pokémon {ex}, this attack does 90
+      more damage.
+    condition:
+      type: TEXT
+      text: your opponent’s Active Pokémon is a Pokémon {ex}
+    then:
+    - text: this attack does 90 more damage.
+      type: DAMAGE
+    else: []
+  base_damage: 90
+  damage_text: '90'
+abilities:
+- id: showtime
+  name: Showtime
+  effects:
+  - text: Once during your turn, if this Pokémon is on your Bench, you may switch
+      it with your Active Pokémon.
+    type: SWITCH

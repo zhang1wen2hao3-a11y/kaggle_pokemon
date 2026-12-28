@@ -1,0 +1,42 @@
+id: 376
+name: Rotom
+expansion: DRI
+collection_no: '77'
+stage: BASIC
+category: Basic Pokémon
+hp: 60
+type: LIGHTNING
+weakness:
+- FIGHTING
+resistance: null
+retreat: 1
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: astonish
+  name: Astonish
+  cost:
+  - type: LIGHTNING
+    count: 1
+  effects:
+  - text: Choose a random card from your opponent’s hand. Your opponent reveals that
+      card and shuffles it into their deck.
+    type: SHUFFLE
+  base_damage: 20
+  damage_text: '20'
+- id: gadget_show
+  name: Gadget Show
+  cost:
+  - type: COLORLESS
+    count: 2
+  effects:
+  - text: This attack does 30 damage for each Pokémon Tool attached to all of your
+      Pokémon.
+    type: DAMAGE
+    damage_value: 30
+  base_damage: 30
+  damage_modifier: ×
+  damage_text: 30×

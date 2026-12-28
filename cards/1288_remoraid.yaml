@@ -1,0 +1,26 @@
+id: 1288
+name: Remoraid
+expansion: CRI
+collection_no: '16'
+stage: BASIC
+category: Basic Pokémon
+hp: 70
+type: WATER
+weakness:
+- LIGHTNING
+resistance: null
+retreat: 1
+previous_stage: null
+species: Jet
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: sharp_fin
+  name: Sharp Fin
+  cost:
+  - type: WATER
+    count: 1
+  effects: []
+  base_damage: 20
+  damage_text: '20'

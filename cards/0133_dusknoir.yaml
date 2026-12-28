@@ -1,0 +1,39 @@
+id: 133
+name: Dusknoir
+expansion: SFA
+collection_no: '20'
+stage: STAGE_2
+category: Stage 2 Pokémon
+hp: 160
+type: PSYCHIC
+weakness:
+- DARKNESS
+resistance:
+- FIGHTING
+retreat: 3
+previous_stage: Dusclops
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: shadow_bind
+  name: Shadow Bind
+  cost:
+  - type: PSYCHIC
+    count: 2
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: During your opponent’s next turn, the Defending Pokémon can’t retreat.
+    type: RESTRICTION
+  base_damage: 150
+  damage_text: '150'
+abilities:
+- id: cursed_blast
+  name: Cursed Blast
+  effects:
+  - text: Once during your turn, you may put 13 damage counters on 1 of your opponent’s
+      Pokémon. If you use this Ability, this Pokémon is Knocked Out.
+    type: DAMAGE
+    damage_value: 13

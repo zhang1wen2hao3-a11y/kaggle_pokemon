@@ -1,0 +1,28 @@
+id: 491
+name: Darumaka
+expansion: BLK
+collection_no: '13'
+stage: BASIC
+category: Basic Pokémon
+hp: 80
+type: FIRE
+weakness:
+- WATER
+resistance: null
+retreat: 2
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: will_o_wisp
+  name: Will-O-Wisp
+  cost:
+  - type: FIRE
+    count: 1
+  - type: COLORLESS
+    count: 1
+  effects: []
+  base_damage: 30
+  damage_text: '30'

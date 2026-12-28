@@ -1,0 +1,30 @@
+id: 603
+name: Archen
+expansion: WHT
+collection_no: '50'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 80
+type: FIGHTING
+weakness:
+- GRASS
+resistance: null
+retreat: 1
+previous_stage: Antique Plume Fossil
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: acrobatics
+  name: Acrobatics
+  cost:
+  - type: FIGHTING
+    count: 1
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: Flip 2 coins. This attack does 30 more damage for each heads.
+    type: COIN_FLIP
+  base_damage: 30
+  damage_text: '30'

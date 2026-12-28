@@ -1,0 +1,38 @@
+id: 532
+name: Dwebble
+expansion: BLK
+collection_no: '51'
+stage: BASIC
+category: Basic Pokémon
+hp: 70
+type: FIGHTING
+weakness:
+- GRASS
+resistance: null
+retreat: 2
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: flail
+  name: Flail
+  cost:
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: This attack does 10 damage for each damage counter on this Pokémon.
+    type: DAMAGE
+    damage_value: 10
+  base_damage: 10
+  damage_modifier: ×
+  damage_text: 10×
+- id: dig_claws
+  name: Dig Claws
+  cost:
+  - type: COLORLESS
+    count: 2
+  effects: []
+  base_damage: 20
+  damage_text: '20'

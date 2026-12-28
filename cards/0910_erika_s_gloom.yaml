@@ -1,0 +1,30 @@
+id: 910
+name: Erika's Gloom
+expansion: ASC
+collection_no: '2'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 90
+type: GRASS
+weakness:
+- FIRE
+resistance: null
+retreat: 1
+previous_stage: Erika's Oddish
+species: null
+rule: null
+rule_box: null
+category_tag: Trainer's Pokémon(Erika)
+attacks:
+- id: poison_spray
+  name: Poison Spray
+  cost:
+  - type: GRASS
+    count: 1
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: Your opponent’s Active Pokémon is now Poisoned.
+    type: STATUS
+  base_damage: 50
+  damage_text: '50'

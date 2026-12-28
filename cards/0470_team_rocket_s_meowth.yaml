@@ -1,0 +1,38 @@
+id: 470
+name: Team Rocket's Meowth
+expansion: DRI
+collection_no: '149'
+stage: BASIC
+category: Basic Pokémon
+hp: 70
+type: COLORLESS
+weakness:
+- FIGHTING
+resistance: null
+retreat: 1
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: Trainer's Pokémon(Team Rocket)
+attacks:
+- id: paw_cket_pilfer
+  name: Paw-cket Pilfer
+  cost:
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: Choose a random card from your opponent’s hand. Your opponent reveals that
+      card and shuffles it into their deck.
+    type: SHUFFLE
+- id: fury_swipes
+  name: Fury Swipes
+  cost:
+  - type: COLORLESS
+    count: 2
+  effects:
+  - text: Flip 3 coins. This attack does 20 damage for each heads.
+    type: COIN_FLIP
+  base_damage: 20
+  damage_modifier: ×
+  damage_text: 20×

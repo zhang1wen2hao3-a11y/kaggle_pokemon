@@ -1,0 +1,45 @@
+id: 1395
+name: Thievul
+expansion: PBL
+collection_no: '54'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 100
+type: DARKNESS
+weakness:
+- GRASS
+resistance: null
+retreat: 1
+previous_stage: Nickit
+species: Fox
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: skill_thief
+  name: Skill Thief
+  cost:
+  - type: COLORLESS
+    count: 2
+  effects:
+  - type: CONDITIONAL
+    text: If you have no cards in your hand, choose an attack from 1 of your opponent’s
+      Pokémon in play and use it as this attack.
+    condition:
+      type: TEXT
+      text: you have no cards in your hand
+    then:
+    - text: choose an attack from 1 of your opponent’s Pokémon in play and use it
+        as this attack.
+      type: TEXT
+    else: []
+- id: sharp_fang
+  name: Sharp Fang
+  cost:
+  - type: DARKNESS
+    count: 1
+  - type: COLORLESS
+    count: 2
+  effects: []
+  base_damage: 80
+  damage_text: '80'

@@ -1,0 +1,44 @@
+id: 247
+name: Swirlix
+expansion: TWM
+collection_no: '89'
+stage: BASIC
+category: Basic Pokémon
+hp: 50
+type: PSYCHIC
+weakness:
+- METAL
+resistance: null
+retreat: 1
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: sneaky_placement
+  name: Sneaky Placement
+  cost:
+  - type: PSYCHIC
+    count: 1
+  effects:
+  - text: Put 2 damage counters on 1 of your opponent’s Pokémon.
+    type: DAMAGE
+    damage_value: 2
+abilities:
+- id: festival_lead
+  name: Festival Lead
+  effects:
+  - type: CONDITIONAL
+    text: If Festival Grounds is in play, this Pokémon may use an attack it has twice
+      in succession. If the first attack Knocks Out your opponent’s Active Pokémon,
+      you may use an attack again after your opponent chooses a new Active Pokémon.
+    condition:
+      type: TEXT
+      text: Festival Grounds is in play
+    then:
+    - text: this Pokémon may use an attack it has twice in succession. If the first
+        attack Knocks Out your opponent’s Active Pokémon, you may use an attack again
+        after your opponent chooses a new Active Pokémon.
+      type: TEXT
+    else: []

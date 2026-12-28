@@ -1,0 +1,20 @@
+id: 1111
+name: Treasure Tracker
+expansion: PRE
+collection_no: '131'
+stage: ITEM
+category: Item
+hp: null
+type: null
+weakness: null
+resistance: null
+retreat: null
+previous_stage: null
+species: null
+rule: ACE SPEC
+rule_box: ACE SPEC
+category_tag: null
+effects:
+- text: Search your deck for up to 5 Pokémon Tool cards, reveal them, and put them
+    into your hand. Then, shuffle your deck.
+  type: SEARCH

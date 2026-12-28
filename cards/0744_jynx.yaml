@@ -1,0 +1,30 @@
+id: 744
+name: Jynx
+expansion: MEG
+collection_no: '57'
+stage: BASIC
+category: Basic Pokémon
+hp: 110
+type: PSYCHIC
+weakness:
+- DARKNESS
+resistance:
+- FIGHTING
+retreat: 1
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: psychic
+  name: Psychic
+  cost:
+  - type: PSYCHIC
+    count: 2
+  effects:
+  - text: This attack does 30 more damage for each Energy attached to your opponent’s
+      Active Pokémon.
+    type: DAMAGE
+  base_damage: 30
+  damage_text: '30'

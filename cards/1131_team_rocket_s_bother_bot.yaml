@@ -1,0 +1,22 @@
+id: 1131
+name: Team Rocket's Bother-Bot
+expansion: DRI
+collection_no: '172'
+stage: ITEM
+category: Item
+hp: null
+type: null
+weakness: null
+resistance: null
+retreat: null
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+effects:
+- text: Turn 1 of your opponent’s face-down Prize cards face up and choose a random
+    card from your opponent’s hand. Your opponent reveals that card. You may have
+    your opponent switch those cards. (That Prize card remains face up for the rest
+    of the game.)
+  type: SWITCH

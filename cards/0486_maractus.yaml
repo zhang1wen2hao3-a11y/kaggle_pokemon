@@ -1,0 +1,45 @@
+id: 486
+name: Maractus
+expansion: BLK
+collection_no: '8'
+stage: BASIC
+category: Basic Pokémon
+hp: 100
+type: GRASS
+weakness:
+- FIRE
+resistance: null
+retreat: 1
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: lively_needles
+  name: Lively Needles
+  cost:
+  - type: GRASS
+    count: 1
+  effects:
+  - type: CONDITIONAL
+    text: If this Pokémon was healed during this turn, this attack does 100 more damage.
+    condition:
+      type: TEXT
+      text: this Pokémon was healed during this turn
+    then:
+    - text: this attack does 100 more damage.
+      type: DAMAGE
+    else: []
+  base_damage: 20
+  damage_text: '20'
+- id: pierce
+  name: Pierce
+  cost:
+  - type: GRASS
+    count: 1
+  - type: COLORLESS
+    count: 1
+  effects: []
+  base_damage: 50
+  damage_text: '50'

@@ -1,0 +1,38 @@
+id: 224
+name: Annihilape
+expansion: SSP
+collection_no: '100'
+stage: STAGE_2
+category: Stage 2 Pokémon
+hp: 140
+type: FIGHTING
+weakness:
+- PSYCHIC
+resistance: null
+retreat: 2
+previous_stage: Primeape
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: tantrum
+  name: Tantrum
+  cost:
+  - type: FIGHTING
+    count: 1
+  effects:
+  - text: This Pokémon is now Confused.
+    type: STATUS
+  base_damage: 130
+  damage_text: '130'
+- id: destined_fight
+  name: Destined Fight
+  cost:
+  - type: FIGHTING
+    count: 1
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: Both Active Pokémon are Knocked Out.
+    type: KNOCKOUT

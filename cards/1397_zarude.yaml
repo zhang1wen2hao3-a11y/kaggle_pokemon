@@ -1,0 +1,48 @@
+id: 1397
+name: Zarude
+expansion: PBL
+collection_no: '56'
+stage: BASIC
+category: Basic Pokémon
+hp: 130
+type: DARKNESS
+weakness:
+- GRASS
+resistance: null
+retreat: 2
+previous_stage: null
+species: Rogue Monkey
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: overhead_throw
+  name: Overhead Throw
+  cost:
+  - type: DARKNESS
+    count: 1
+  effects:
+  - text: This attack also does 30 damage to 1 of your Benched Pokémon. (Don’t apply
+      Weakness and Resistance for Benched Pokémon.)
+    type: DAMAGE
+    damage_value: 30
+  base_damage: 30
+  damage_text: '30'
+- id: shadowy_whip
+  name: Shadowy Whip
+  cost:
+  - type: DARKNESS
+    count: 3
+  effects:
+  - type: CONDITIONAL
+    text: If your Benched Pokémon have any Shadowy {D} Energy attached, this attack
+      does 70 more damage.
+    condition:
+      type: TEXT
+      text: your Benched Pokémon have any Shadowy {D} Energy attached
+    then:
+    - text: this attack does 70 more damage.
+      type: DAMAGE
+    else: []
+  base_damage: 100
+  damage_text: '100'

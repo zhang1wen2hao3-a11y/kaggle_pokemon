@@ -1,0 +1,34 @@
+id: 479
+name: Snivy
+expansion: BLK
+collection_no: '1'
+stage: BASIC
+category: Basic Pokémon
+hp: 70
+type: GRASS
+weakness:
+- FIRE
+resistance: null
+retreat: 1
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: tackle
+  name: Tackle
+  cost:
+  - type: GRASS
+    count: 1
+  effects: []
+  base_damage: 10
+  damage_text: '10'
+- id: vine_whip
+  name: Vine Whip
+  cost:
+  - type: GRASS
+    count: 2
+  effects: []
+  base_damage: 30
+  damage_text: '30'

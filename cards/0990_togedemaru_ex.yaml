@@ -1,0 +1,49 @@
+id: 990
+name: Togedemaru ex
+expansion: ASC
+collection_no: '149'
+stage: BASIC
+category: Basic Pokémon
+hp: 190
+type: METAL
+weakness:
+- FIRE
+resistance:
+- GRASS
+retreat: 1
+previous_stage: null
+species: null
+rule: Pokémon ex
+rule_box: Pokémon ex
+category_tag: null
+attacks:
+- id: stun_needle
+  name: Stun Needle
+  cost:
+  - type: METAL
+    count: 1
+  effects:
+  - text: Flip a coin. If heads, your opponent’s Active Pokémon is now Paralyzed.
+    type: COIN_FLIP
+  base_damage: 20
+  damage_text: '20'
+- id: spiky_rolling
+  name: Spiky Rolling
+  cost:
+  - type: METAL
+    count: 1
+  - type: COLORLESS
+    count: 1
+  effects:
+  - type: CONDITIONAL
+    text: If this Pokémon used Spiky Rolling during your last turn, this attack does
+      80 more damage.
+    condition:
+      type: TEXT
+      text: this Pokémon used Spiky Rolling during your last turn
+    then:
+    - text: this attack does 80 more damage.
+      type: DAMAGE
+    else: []
+  base_damage: 80
+  damage_text: '80'

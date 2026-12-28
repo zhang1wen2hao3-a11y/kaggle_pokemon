@@ -1,0 +1,29 @@
+id: 1069
+name: Rattata
+expansion: POR
+collection_no: '60'
+stage: BASIC
+category: Basic Pokémon
+hp: 40
+type: COLORLESS
+weakness:
+- FIGHTING
+resistance: null
+retreat: 1
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: take_down
+  name: Take Down
+  cost:
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: This Pokémon also does 10 damage to itself.
+    type: DAMAGE
+    damage_value: 10
+  base_damage: 30
+  damage_text: '30'

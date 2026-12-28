@@ -1,0 +1,29 @@
+id: 639
+name: Steven's Beldum
+expansion: DRI
+collection_no: '143'
+stage: BASIC
+category: Basic Pokémon
+hp: 70
+type: METAL
+weakness:
+- FIRE
+resistance:
+- GRASS
+retreat: 1
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: Trainer's Pokémon(Steven)
+attacks:
+- id: ram
+  name: Ram
+  cost:
+  - type: METAL
+    count: 1
+  - type: COLORLESS
+    count: 1
+  effects: []
+  base_damage: 30
+  damage_text: '30'

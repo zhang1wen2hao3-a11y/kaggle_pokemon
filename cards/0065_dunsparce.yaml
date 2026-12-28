@@ -1,0 +1,37 @@
+id: 65
+name: Dunsparce
+expansion: TEF
+collection_no: '128'
+stage: BASIC
+category: Basic Pokémon
+hp: 60
+type: COLORLESS
+weakness:
+- FIGHTING
+resistance: null
+retreat: null
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: gnaw
+  name: Gnaw
+  cost:
+  - type: COLORLESS
+    count: 1
+  effects: []
+  base_damage: 10
+  damage_text: '10'
+- id: dig
+  name: Dig
+  cost:
+  - type: COLORLESS
+    count: 2
+  effects:
+  - text: Flip a coin. If heads, during your opponent’s next turn, prevent all damage
+      from and effects of attacks done to this Pokémon.
+    type: COIN_FLIP
+  base_damage: 30
+  damage_text: '30'

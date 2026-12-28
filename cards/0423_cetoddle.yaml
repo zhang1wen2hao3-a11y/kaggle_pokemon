@@ -1,0 +1,38 @@
+id: 423
+name: Cetoddle
+expansion: DRI
+collection_no: '64'
+stage: BASIC
+category: Basic Pokémon
+hp: 100
+type: WATER
+weakness:
+- METAL
+resistance: null
+retreat: 3
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: gentle_slap
+  name: Gentle Slap
+  cost:
+  - type: WATER
+    count: 1
+  - type: COLORLESS
+    count: 1
+  effects: []
+  base_damage: 30
+  damage_text: '30'
+- id: frost_smash
+  name: Frost Smash
+  cost:
+  - type: WATER
+    count: 3
+  - type: COLORLESS
+    count: 1
+  effects: []
+  base_damage: 80
+  damage_text: '80'

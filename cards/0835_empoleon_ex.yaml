@@ -1,0 +1,39 @@
+id: 835
+name: Empoleon ex
+expansion: PFL
+collection_no: '70'
+stage: STAGE_2
+category: Stage 2 Pokémon
+hp: 320
+type: METAL
+weakness:
+- FIRE
+resistance:
+- GRASS
+retreat: 2
+previous_stage: Prinplup
+species: null
+rule: Pokémon ex
+rule_box: Pokémon ex
+category_tag: null
+attacks:
+- id: iron_feathers
+  name: Iron Feathers
+  cost:
+  - type: METAL
+    count: 2
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: During your opponent’s next turn, this Pokémon takes 60 less damage from
+      attacks (after applying Weakness and Resistance).
+    type: MODIFIER
+  base_damage: 210
+  damage_text: '210'
+abilities:
+- id: emperor_s_stance
+  name: Emperor’s Stance
+  effects:
+  - text: Prevent all effects of attacks used by your opponent’s Pokémon done to this
+      Pokémon. (Damage is not an effect.)
+    type: PREVENT

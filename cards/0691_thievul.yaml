@@ -1,0 +1,38 @@
+id: 691
+name: Thievul
+expansion: MEG
+collection_no: '90'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 120
+type: DARKNESS
+weakness:
+- GRASS
+resistance: null
+retreat: 1
+previous_stage: Nickit
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: greedy_hunt
+  name: Greedy Hunt
+  cost:
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: You may draw cards until you have 6 cards in your hand.
+    type: DRAW
+  base_damage: 20
+  damage_text: '20'
+- id: pitch_black_fangs
+  name: Pitch-Black Fangs
+  cost:
+  - type: DARKNESS
+    count: 1
+  - type: COLORLESS
+    count: 1
+  effects: []
+  base_damage: 60
+  damage_text: '60'

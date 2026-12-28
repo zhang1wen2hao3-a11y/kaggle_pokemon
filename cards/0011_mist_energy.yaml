@@ -1,0 +1,23 @@
+id: 11
+name: Mist Energy
+expansion: TEF
+collection_no: '161'
+stage: SPECIAL_ENERGY
+category: Special Energy
+hp: null
+type: COLORLESS
+weakness: null
+resistance: null
+retreat: null
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+effects:
+- text: As long as this card is attached to a Pokémon, it provides {C} Energy.
+  type: ATTACH
+- text: Prevent all effects of attacks used by your opponent’s Pokémon done to the
+    Pokémon this card is attached to. (Existing effects are not removed. Damage is
+    not an effect.)
+  type: ATTACH

@@ -1,0 +1,22 @@
+id: 1237
+name: Lucian
+expansion: TWM
+collection_no: '157'
+stage: SUPPORTER
+category: Supporter
+hp: null
+type: null
+weakness: null
+resistance: null
+retreat: null
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+effects:
+- text: Each player shuffles their hand and puts it on the bottom of their deck. If
+    either player put any cards on the bottom of their deck in this way, each player
+    flips a coin. If heads, that player draws 6 cards. If tails, they draw 3 cards.
+  type: COIN_FLIP
+  draw_count: 3

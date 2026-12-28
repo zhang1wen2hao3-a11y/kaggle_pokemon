@@ -1,0 +1,53 @@
+id: 236
+name: Leafeon ex
+expansion: PRE
+collection_no: '6'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 270
+type: GRASS
+weakness:
+- FIRE
+resistance: null
+retreat: 2
+previous_stage: Eevee
+species: null
+rule: Pokémon ex
+rule_box: Pokémon ex
+category_tag: Tera(Stellar)
+attacks:
+- id: verdant_storm
+  name: Verdant Storm
+  cost:
+  - type: GRASS
+    count: 1
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: This attack does 60 damage for each Energy attached to all of your opponent’s
+      Pokémon.
+    type: DAMAGE
+    damage_value: 60
+  base_damage: 60
+  damage_modifier: ×
+  damage_text: 60×
+- id: moss_agate
+  name: Moss Agate
+  cost:
+  - type: GRASS
+    count: 1
+  - type: FIRE
+    count: 1
+  - type: WATER
+    count: 1
+  effects:
+  - text: Heal 100 damage from each of your Benched Pokémon.
+    type: HEAL
+    heal_count: 100
+  base_damage: 230
+  damage_text: '230'
+effects:
+- text: As long as this Pokémon is on your Bench, prevent all damage done to this
+    Pokémon by attacks (both yours and your opponent’s).
+  type: PREVENT
+  name: Tera

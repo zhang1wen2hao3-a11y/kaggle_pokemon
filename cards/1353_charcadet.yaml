@@ -1,0 +1,28 @@
+id: 1353
+name: Charcadet
+expansion: PBL
+collection_no: '11'
+stage: BASIC
+category: Basic Pokémon
+hp: 80
+type: FIRE
+weakness:
+- WATER
+resistance: null
+retreat: 2
+previous_stage: null
+species: Fire Child
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: best_punch
+  name: Best Punch
+  cost:
+  - type: FIRE
+    count: 1
+  effects:
+  - text: Flip a coin. If tails, this attack does nothing.
+    type: COIN_FLIP
+  base_damage: 40
+  damage_text: '40'

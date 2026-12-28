@@ -1,0 +1,35 @@
+id: 262
+name: Ludicolo
+expansion: JTG
+collection_no: '37'
+stage: STAGE_2
+category: Stage 2 Pokémon
+hp: 140
+type: WATER
+weakness:
+- LIGHTNING
+resistance: null
+retreat: 2
+previous_stage: Lombre
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: hydro_splash
+  name: Hydro Splash
+  cost:
+  - type: WATER
+    count: 2
+  - type: COLORLESS
+    count: 1
+  effects: []
+  base_damage: 130
+  damage_text: '130'
+abilities:
+- id: vibrant_dance
+  name: Vibrant Dance
+  effects:
+  - text: All of your Pokémon in play get +40 HP. The effect of Vibrant Dance doesn’t
+      stack.
+    type: MODIFIER

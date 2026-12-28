@@ -1,0 +1,20 @@
+id: 1194
+name: Colress’s Tenacity
+expansion: SFA
+collection_no: '57'
+stage: SUPPORTER
+category: Supporter
+hp: null
+type: null
+weakness: null
+resistance: null
+retreat: null
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+effects:
+- text: Search your deck for a Stadium card and an Energy card, reveal them, and put
+    them into your hand. Then, shuffle your deck.
+  type: SEARCH

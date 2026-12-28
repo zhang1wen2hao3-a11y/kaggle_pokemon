@@ -1,0 +1,46 @@
+id: 624
+name: Durant
+expansion: WHT
+collection_no: '70'
+stage: BASIC
+category: Basic Pokémon
+hp: 110
+type: METAL
+weakness:
+- FIRE
+resistance:
+- GRASS
+retreat: 1
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: bite_together
+  name: Bite Together
+  cost:
+  - type: COLORLESS
+    count: 1
+  effects:
+  - type: CONDITIONAL
+    text: If Durant is on your Bench, this attack does 20 more damage.
+    condition:
+      type: TEXT
+      text: Durant is on your Bench
+    then:
+    - text: this attack does 20 more damage.
+      type: DAMAGE
+    else: []
+  base_damage: 20
+  damage_text: '20'
+- id: vise_grip
+  name: Vise Grip
+  cost:
+  - type: METAL
+    count: 1
+  - type: COLORLESS
+    count: 1
+  effects: []
+  base_damage: 50
+  damage_text: '50'

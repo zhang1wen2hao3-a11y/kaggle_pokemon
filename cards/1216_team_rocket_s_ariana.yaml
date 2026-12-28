@@ -1,0 +1,21 @@
+id: 1216
+name: Team Rocket's Ariana
+expansion: DRI
+collection_no: '171'
+stage: SUPPORTER
+category: Supporter
+hp: null
+type: null
+weakness: null
+resistance: null
+retreat: null
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+effects:
+- text: Draw cards until you have 5 cards in your hand. If all of your Pokémon in
+    play are Team Rocket’s Pokémon, draw cards until you have 8 cards in your hand
+    instead.
+  type: DRAW

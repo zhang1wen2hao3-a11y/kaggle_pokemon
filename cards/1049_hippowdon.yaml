@@ -1,0 +1,48 @@
+id: 1049
+name: Hippowdon
+expansion: POR
+collection_no: '40'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 150
+type: FIGHTING
+weakness:
+- GRASS
+resistance: null
+retreat: 4
+previous_stage: Hippopotas
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: twister_spewing
+  name: Twister Spewing
+  cost:
+  - type: FIGHTING
+    count: 2
+  - type: COLORLESS
+    count: 1
+  effects:
+  - type: CONDITIONAL
+    text: If you played Tarragon from your hand during this turn, discard the top
+      3 cards of your opponent’s deck.
+    condition:
+      type: TEXT
+      text: you played Tarragon from your hand during this turn
+    then:
+    - text: discard the top 3 cards of your opponent’s deck.
+      type: DISCARD
+    else: []
+  base_damage: 80
+  damage_text: '80'
+- id: heavy_impact
+  name: Heavy Impact
+  cost:
+  - type: FIGHTING
+    count: 2
+  - type: COLORLESS
+    count: 2
+  effects: []
+  base_damage: 130
+  damage_text: '130'

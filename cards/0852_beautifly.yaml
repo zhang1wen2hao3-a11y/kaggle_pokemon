@@ -1,0 +1,41 @@
+id: 852
+name: Beautifly
+expansion: ASC
+collection_no: '13'
+stage: STAGE_2
+category: Stage 2 Pokémon
+hp: 130
+type: GRASS
+weakness:
+- FIRE
+resistance: null
+retreat: 1
+previous_stage: Silcoon
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: stun_spore
+  name: Stun Spore
+  cost:
+  - type: GRASS
+    count: 1
+  effects:
+  - text: Flip a coin. If heads, your opponent’s Active Pokémon is now Paralyzed.
+    type: COIN_FLIP
+  base_damage: 40
+  damage_text: '40'
+- id: energy_straw
+  name: Energy Straw
+  cost:
+  - type: GRASS
+    count: 1
+  effects:
+  - text: Your opponent reveals their hand, and this attack does 80 damage for each
+      Energy card you find there.
+    type: DAMAGE
+    damage_value: 80
+  base_damage: 80
+  damage_modifier: ×
+  damage_text: 80×

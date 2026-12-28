@@ -1,0 +1,49 @@
+id: 192
+name: Iron Crown
+expansion: SSP
+collection_no: '132'
+stage: BASIC
+category: Basic Pokémon
+hp: 130
+type: METAL
+weakness:
+- FIRE
+resistance:
+- GRASS
+retreat: 2
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: Future
+attacks:
+- id: deleting_slash
+  name: Deleting Slash
+  cost:
+  - type: METAL
+    count: 1
+  - type: COLORLESS
+    count: 1
+  effects:
+  - type: CONDITIONAL
+    text: If your opponent has 3 or more Benched Pokémon, this attack does 80 more
+      damage.
+    condition:
+      type: TEXT
+      text: your opponent has 3 or more Benched Pokémon
+    then:
+    - text: this attack does 80 more damage.
+      type: DAMAGE
+    else: []
+  base_damage: 40
+  damage_text: '40'
+- id: slicing_blade
+  name: Slicing Blade
+  cost:
+  - type: METAL
+    count: 1
+  - type: COLORLESS
+    count: 2
+  effects: []
+  base_damage: 100
+  damage_text: '100'

@@ -1,0 +1,21 @@
+id: 1420
+name: Backtrack Badge
+expansion: PBL
+collection_no: '74'
+stage: TOOL
+category: Pokémon Tool
+hp: null
+type: null
+weakness: null
+resistance: null
+retreat: null
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+effects:
+- text: Once during your turn, after you flip any coins for an attack of the {C} Pokémon
+    this card is attached to, you may ignore all results of those coin flips and begin
+    flipping those coins again.
+  type: ATTACH

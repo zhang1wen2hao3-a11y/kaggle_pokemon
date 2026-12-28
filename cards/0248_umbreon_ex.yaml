@@ -1,0 +1,47 @@
+id: 248
+name: Umbreon ex
+expansion: PRE
+collection_no: '60'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 280
+type: DARKNESS
+weakness:
+- GRASS
+resistance: null
+retreat: 2
+previous_stage: Eevee
+species: null
+rule: Pokémon ex
+rule_box: Pokémon ex
+category_tag: Tera(Stellar)
+attacks:
+- id: moon_mirage
+  name: Moon Mirage
+  cost:
+  - type: DARKNESS
+    count: 1
+  - type: COLORLESS
+    count: 2
+  effects:
+  - text: Your opponent’s Active Pokémon is now Confused.
+    type: STATUS
+  base_damage: 160
+  damage_text: '160'
+- id: onyx
+  name: Onyx
+  cost:
+  - type: LIGHTNING
+    count: 1
+  - type: PSYCHIC
+    count: 1
+  - type: DARKNESS
+    count: 1
+  effects:
+  - text: Discard all Energy from this Pokémon, and take a Prize card.
+    type: DISCARD
+effects:
+- text: As long as this Pokémon is on your Bench, prevent all damage done to this
+    Pokémon by attacks (both yours and your opponent’s).
+  type: PREVENT
+  name: Tera

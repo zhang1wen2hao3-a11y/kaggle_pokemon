@@ -1,0 +1,38 @@
+id: 648
+name: Marnie's Grimmsnarl ex
+expansion: DRI
+collection_no: '136'
+stage: STAGE_2
+category: Stage 2 Pokémon
+hp: 320
+type: DARKNESS
+weakness:
+- GRASS
+resistance: null
+retreat: 2
+previous_stage: Marnie's Morgrem
+species: null
+rule: Pokémon ex
+rule_box: Pokémon ex
+category_tag: Trainer's Pokémon(Marnie)
+attacks:
+- id: shadow_bullet
+  name: Shadow Bullet
+  cost:
+  - type: DARKNESS
+    count: 2
+  effects:
+  - text: This attack also does 30 damage to 1 of your opponent’s Benched Pokémon.
+      (Don’t apply Weakness and Resistance for Benched Pokémon.)
+    type: DAMAGE
+    damage_value: 30
+  base_damage: 180
+  damage_text: '180'
+abilities:
+- id: punk_up
+  name: Punk Up
+  effects:
+  - text: When you play this Pokémon from your hand to evolve 1 of your Pokémon during
+      your turn, you may search your deck for up to 5 Basic {D} Energy cards and attach
+      them to your Marnie’s Pokémon in any way you like. Then, shuffle your deck.
+    type: SEARCH

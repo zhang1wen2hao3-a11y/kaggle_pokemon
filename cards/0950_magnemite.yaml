@@ -1,0 +1,26 @@
+id: 950
+name: Magnemite
+expansion: SSP
+collection_no: '58'
+stage: BASIC
+category: Basic Pokémon
+hp: 60
+type: LIGHTNING
+weakness:
+- FIGHTING
+resistance: null
+retreat: 1
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: lightning_ball
+  name: Lightning Ball
+  cost:
+  - type: LIGHTNING
+    count: 1
+  effects: []
+  base_damage: 20
+  damage_text: '20'

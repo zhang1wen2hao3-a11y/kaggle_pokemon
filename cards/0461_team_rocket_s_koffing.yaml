@@ -1,0 +1,46 @@
+id: 461
+name: Team Rocket's Koffing
+expansion: DRI
+collection_no: '125'
+stage: BASIC
+category: Basic Pokémon
+hp: 70
+type: DARKNESS
+weakness:
+- FIGHTING
+resistance: null
+retreat: 1
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: Trainer's Pokémon(Team Rocket)
+attacks:
+- id: leaking_gas
+  name: Leaking Gas
+  cost:
+  - type: DARKNESS
+    count: 1
+  - type: COLORLESS
+    count: 1
+  effects: []
+  base_damage: 30
+  damage_text: '30'
+abilities:
+- id: smog_signals
+  name: Smog Signals
+  effects:
+  - type: CONDITIONAL
+    text: If this Pokémon is in the Active Spot and is damaged by an attack from your
+      opponent’s Pokémon (even if this Pokémon is Knocked Out), search your deck for
+      up to 2 Pokémon that have “Koffing” in their name and put them onto your Bench.
+      Then, shuffle your deck.
+    condition:
+      type: TEXT
+      text: this Pokémon is in the Active Spot and is damaged by an attack from your
+        opponent’s Pokémon (even if this Pokémon is Knocked Out)
+    then:
+    - text: search your deck for up to 2 Pokémon that have “Koffing” in their name
+        and put them onto your Bench. Then, shuffle your deck.
+      type: SEARCH
+    else: []

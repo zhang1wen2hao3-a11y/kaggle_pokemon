@@ -1,0 +1,38 @@
+id: 297
+name: Magearna
+expansion: JTG
+collection_no: '107'
+stage: BASIC
+category: Basic Pokémon
+hp: 90
+type: METAL
+weakness:
+- FIRE
+resistance:
+- GRASS
+retreat: 1
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: spike_draw
+  name: Spike Draw
+  cost:
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: Draw 2 cards.
+    type: DRAW
+    draw_count: 2
+  base_damage: 20
+  damage_text: '20'
+abilities:
+- id: auto_heal
+  name: Auto Heal
+  effects:
+  - text: As long as this Pokémon is in the Active Spot, whenever you attach an Energy
+      card from your hand to 1 of your Pokémon, heal 90 damage from that Pokémon.
+    type: HEAL
+    heal_count: 90

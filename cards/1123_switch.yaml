@@ -1,0 +1,19 @@
+id: 1123
+name: Switch
+expansion: SVI
+collection_no: '194'
+stage: ITEM
+category: Item
+hp: null
+type: null
+weakness: null
+resistance: null
+retreat: null
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+effects:
+- text: Switch your Active Pokémon with 1 of your Benched Pokémon.
+  type: SWITCH

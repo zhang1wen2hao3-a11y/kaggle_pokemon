@@ -1,0 +1,29 @@
+id: 1151
+name: Antique Sail Fossil
+expansion: POR
+collection_no: '69'
+stage: ITEM
+category: Item
+hp: 60
+type: null
+weakness: null
+resistance: null
+retreat: null
+previous_stage: Evolve to Amaura
+species: null
+rule: null
+rule_box: null
+category_tag: Fossil
+abilities:
+- id: protective_sail
+  name: Protective Sail
+  effects:
+  - text: Whenever your opponent plays a Supporter card from their hand, prevent all
+      effects of that card done to this Pokémon.
+    type: PREVENT
+effects:
+- text: Play this card as if it were a 60-HP Basic {C} Pokémon. This card can’t be
+    affected by any Special Conditions and can’t retreat.
+  type: RESTRICTION
+- text: At any time during your turn, you may discard this card from play.
+  type: DISCARD

@@ -1,0 +1,35 @@
+id: 281
+name: Swinub
+expansion: JTG
+collection_no: '77'
+stage: BASIC
+category: Basic Pokémon
+hp: 70
+type: FIGHTING
+weakness:
+- GRASS
+resistance: null
+retreat: 2
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: call_for_family
+  name: Call for Family
+  cost:
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: Search your deck for up to 2 Basic Pokémon and put them onto your Bench.
+      Then, shuffle your deck.
+    type: SEARCH
+- id: lunge_out
+  name: Lunge Out
+  cost:
+  - type: FIGHTING
+    count: 1
+  effects: []
+  base_damage: 10
+  damage_text: '10'

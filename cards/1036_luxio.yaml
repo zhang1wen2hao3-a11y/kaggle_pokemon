@@ -1,0 +1,42 @@
+id: 1036
+name: Luxio
+expansion: POR
+collection_no: '27'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 90
+type: LIGHTNING
+weakness:
+- FIGHTING
+resistance: null
+retreat: 1
+previous_stage: Shinx
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: static_shock
+  name: Static Shock
+  cost:
+  - type: LIGHTNING
+    count: 1
+  - type: COLORLESS
+    count: 1
+  effects: []
+  base_damage: 40
+  damage_text: '40'
+abilities:
+- id: fighting_roar
+  name: Fighting Roar
+  effects:
+  - type: CONDITIONAL
+    text: If your opponent’s Active Pokémon is a Pokémon {ex}, this Pokémon can evolve
+      during your first turn or the turn you play it.
+    condition:
+      type: TEXT
+      text: your opponent’s Active Pokémon is a Pokémon {ex}
+    then:
+    - text: this Pokémon can evolve during your first turn or the turn you play it.
+      type: EVOLVE
+    else: []

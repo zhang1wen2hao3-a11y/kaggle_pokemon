@@ -1,0 +1,46 @@
+id: 258
+name: N’s Darmanitan
+expansion: JTG
+collection_no: '27'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 140
+type: FIRE
+weakness:
+- WATER
+resistance: null
+retreat: 3
+previous_stage: N’s Darumaka
+species: null
+rule: null
+rule_box: null
+category_tag: Trainer's Pokémon(N)
+attacks:
+- id: back_draft
+  name: Back Draft
+  cost:
+  - type: COLORLESS
+    count: 2
+  effects:
+  - text: This attack does 30 damage for each Basic Energy card in your opponent’s
+      discard pile.
+    type: DAMAGE
+    damage_value: 30
+  base_damage: 30
+  damage_modifier: ×
+  damage_text: 30×
+- id: flamebody_cannon
+  name: Flamebody Cannon
+  cost:
+  - type: FIRE
+    count: 2
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: Discard all Energy from this Pokémon, and this attack also does 90 damage
+      to 1 of your opponent’s Benched Pokémon. (Don’t apply Weakness and Resistance
+      for Benched Pokémon.)
+    type: DAMAGE
+    damage_value: 90
+  base_damage: 90
+  damage_text: '90'

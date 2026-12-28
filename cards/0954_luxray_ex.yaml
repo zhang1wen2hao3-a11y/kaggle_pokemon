@@ -1,0 +1,38 @@
+id: 954
+name: Luxray ex
+expansion: TWM
+collection_no: '68'
+stage: STAGE_2
+category: Stage 2 Pokémon
+hp: 310
+type: LIGHTNING
+weakness:
+- FIGHTING
+resistance: null
+retreat: 1
+previous_stage: Luxio
+species: null
+rule: Pokémon ex
+rule_box: Pokémon ex
+category_tag: null
+attacks:
+- id: piercing_gaze
+  name: Piercing Gaze
+  cost:
+  - type: COLORLESS
+    count: 2
+  effects:
+  - text: Your opponent reveals their hand, and you discard a card you find there.
+    type: DISCARD
+  base_damage: 120
+  damage_text: '120'
+- id: volt_strike
+  name: Volt Strike
+  cost:
+  - type: LIGHTNING
+    count: 2
+  effects:
+  - text: Discard all Energy from this Pokémon.
+    type: DISCARD
+  base_damage: 250
+  damage_text: '250'

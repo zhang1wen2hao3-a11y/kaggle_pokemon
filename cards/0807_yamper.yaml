@@ -1,0 +1,30 @@
+id: 807
+name: Yamper
+expansion: PFL
+collection_no: '30'
+stage: BASIC
+category: Basic Pokémon
+hp: 70
+type: LIGHTNING
+weakness:
+- FIGHTING
+resistance: null
+retreat: 1
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: play_rough
+  name: Play Rough
+  cost:
+  - type: LIGHTNING
+    count: 1
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: Flip a coin. If heads, this attack does 20 more damage.
+    type: COIN_FLIP
+  base_damage: 20
+  damage_text: '20'

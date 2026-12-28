@@ -1,0 +1,40 @@
+id: 837
+name: Bronzong
+expansion: PFL
+collection_no: '72'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 140
+type: METAL
+weakness:
+- FIRE
+resistance:
+- GRASS
+retreat: 3
+previous_stage: Bronzor
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: triple_draw
+  name: Triple Draw
+  cost:
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: Draw 3 cards.
+    type: DRAW
+    draw_count: 3
+- id: tool_drop
+  name: Tool Drop
+  cost:
+  - type: COLORLESS
+    count: 3
+  effects:
+  - text: This attack does 40 damage for each Pokémon Tool attached to all Pokémon.
+    type: DAMAGE
+    damage_value: 40
+  base_damage: 40
+  damage_modifier: ×
+  damage_text: 40×

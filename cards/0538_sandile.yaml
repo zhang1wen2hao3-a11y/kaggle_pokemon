@@ -1,0 +1,28 @@
+id: 538
+name: Sandile
+expansion: BLK
+collection_no: '57'
+stage: BASIC
+category: Basic Pokémon
+hp: 70
+type: DARKNESS
+weakness:
+- GRASS
+resistance: null
+retreat: 2
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: tighten_up
+  name: Tighten Up
+  cost:
+  - type: DARKNESS
+    count: 1
+  effects:
+  - text: Your opponent discards a card from their hand.
+    type: DISCARD
+  base_damage: 10
+  damage_text: '10'

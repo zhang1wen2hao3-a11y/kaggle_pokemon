@@ -1,0 +1,49 @@
+id: 1005
+name: Larry's Staraptor
+expansion: ASC
+collection_no: '170'
+stage: STAGE_2
+category: Stage 2 Pokémon
+hp: 150
+type: COLORLESS
+weakness:
+- LIGHTNING
+resistance:
+- FIGHTING
+retreat: 1
+previous_stage: Larry's Staravia
+species: null
+rule: null
+rule_box: null
+category_tag: Trainer's Pokémon(Larry)
+attacks:
+- id: facade
+  name: Facade
+  cost:
+  - type: COLORLESS
+    count: 1
+  effects:
+  - type: CONDITIONAL
+    text: If this Pokémon is Burned or Poisoned, this attack does 100 more damage.
+    condition:
+      type: TEXT
+      text: this Pokémon is Burned or Poisoned
+    then:
+    - text: this attack does 100 more damage.
+      type: DAMAGE
+    else: []
+  base_damage: 60
+  damage_text: '60'
+- id: feathery_strike
+  name: Feathery Strike
+  cost:
+  - type: COLORLESS
+    count: 3
+  effects:
+  - text: Discard 2 Energy from this Pokémon, and this attack also does 50 damage
+      to 1 of your opponent’s Benched Pokémon. (Don’t apply Weakness and Resistance
+      for Benched Pokémon.)
+    type: DAMAGE
+    damage_value: 50
+  base_damage: 150
+  damage_text: '150'

@@ -1,0 +1,42 @@
+id: 625
+name: Druddigon
+expansion: WHT
+collection_no: '71'
+stage: BASIC
+category: Basic Pokémon
+hp: 120
+type: DRAGON
+weakness: null
+resistance: null
+retreat: 2
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: shred
+  name: Shred
+  cost:
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: This attack’s damage isn’t affected by any effects on your opponent’s Active
+      Pokémon.
+    type: IMMUNITY
+  base_damage: 40
+  damage_text: '40'
+- id: ambush
+  name: Ambush
+  cost:
+  - type: FIRE
+    count: 1
+  - type: WATER
+    count: 1
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: Flip a coin. If heads, this attack does 60 more damage.
+    type: COIN_FLIP
+  base_damage: 90
+  damage_text: '90'

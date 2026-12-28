@@ -1,0 +1,39 @@
+id: 645
+name: Marnie's Scrafty
+expansion: DRI
+collection_no: '133'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 120
+type: DARKNESS
+weakness:
+- GRASS
+resistance: null
+retreat: 2
+previous_stage: Marnie's Scraggy
+species: null
+rule: null
+rule_box: null
+category_tag: Trainer's Pokémon(Marnie)
+attacks:
+- id: rear_kick
+  name: Rear Kick
+  cost:
+  - type: DARKNESS
+    count: 1
+  effects: []
+  base_damage: 40
+  damage_text: '40'
+- id: wild_tackle
+  name: Wild Tackle
+  cost:
+  - type: DARKNESS
+    count: 2
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: This Pokémon also does 30 damage to itself.
+    type: DAMAGE
+    damage_value: 30
+  base_damage: 160
+  damage_text: '160'

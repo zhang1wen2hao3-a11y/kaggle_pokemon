@@ -1,0 +1,36 @@
+id: 530
+name: Conkeldurr
+expansion: BLK
+collection_no: '49'
+stage: STAGE_2
+category: Stage 2 Pokémon
+hp: 140
+type: FIGHTING
+weakness:
+- PSYCHIC
+resistance: null
+retreat: 3
+previous_stage: Gurdurr
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: swing_around
+  name: Swing Around
+  cost:
+  - type: FIGHTING
+    count: 1
+  - type: COLORLESS
+    count: 3
+  effects:
+  - text: Flip 2 coins. This attack does 50 more damage for each heads.
+    type: COIN_FLIP
+  base_damage: 100
+  damage_text: '100'
+abilities:
+- id: craftsmanship
+  name: Craftsmanship
+  effects:
+  - text: This Pokémon gets +40 HP for each {F} Energy attached to it.
+    type: ATTACH

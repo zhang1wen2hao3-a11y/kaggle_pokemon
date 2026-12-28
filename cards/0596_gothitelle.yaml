@@ -1,0 +1,47 @@
+id: 596
+name: Gothitelle
+expansion: WHT
+collection_no: '43'
+stage: STAGE_2
+category: Stage 2 Pokémon
+hp: 150
+type: PSYCHIC
+weakness:
+- DARKNESS
+resistance:
+- FIGHTING
+retreat: 2
+previous_stage: Gothorita
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: synchro_shot
+  name: Synchro Shot
+  cost:
+  - type: PSYCHIC
+    count: 1
+  - type: COLORLESS
+    count: 1
+  effects:
+  - type: CONDITIONAL
+    text: If you have the same number of cards in your hand as your opponent, this
+      attack does 90 more damage.
+    condition:
+      type: TEXT
+      text: you have the same number of cards in your hand as your opponent
+    then:
+    - text: this attack does 90 more damage.
+      type: DAMAGE
+    else: []
+  base_damage: 90
+  damage_text: '90'
+abilities:
+- id: distorted_future
+  name: Distorted Future
+  effects:
+  - text: Once during your turn, if this Pokémon is in the Active Spot, you may have
+      your opponent shuffle their hand into their deck and draw 3 cards.
+    type: DRAW
+    draw_count: 3

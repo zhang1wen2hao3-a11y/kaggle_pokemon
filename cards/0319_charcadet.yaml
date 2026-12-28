@@ -1,0 +1,26 @@
+id: 319
+name: Charcadet
+expansion: SSP
+collection_no: '32'
+stage: BASIC
+category: Basic Pokémon
+hp: 70
+type: FIRE
+weakness:
+- WATER
+resistance: null
+retreat: 1
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: will_o_wisp
+  name: Will-O-Wisp
+  cost:
+  - type: FIRE
+    count: 1
+  effects: []
+  base_damage: 20
+  damage_text: '20'

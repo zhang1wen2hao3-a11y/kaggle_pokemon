@@ -1,0 +1,36 @@
+id: 1003
+name: Larry's Starly
+expansion: ASC
+collection_no: '168'
+stage: BASIC
+category: Basic Pokémon
+hp: 60
+type: COLORLESS
+weakness:
+- LIGHTNING
+resistance:
+- FIGHTING
+retreat: 1
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: Trainer's Pokémon(Larry)
+attacks:
+- id: minor_errand_running
+  name: Minor Errand-Running
+  cost:
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: Search your deck for up to 2 Basic Energy cards, reveal them, and put them
+      into your hand. Then, shuffle your deck.
+    type: SEARCH
+- id: glide
+  name: Glide
+  cost:
+  - type: COLORLESS
+    count: 1
+  effects: []
+  base_damage: 10
+  damage_text: '10'

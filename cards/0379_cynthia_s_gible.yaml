@@ -1,0 +1,28 @@
+id: 379
+name: Cynthia's Gible
+expansion: DRI
+collection_no: '102'
+stage: BASIC
+category: Basic Pokémon
+hp: 70
+type: FIGHTING
+weakness:
+- GRASS
+resistance: null
+retreat: 1
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: Trainer's Pokémon(Cynthia)
+attacks:
+- id: rock_hurl
+  name: Rock Hurl
+  cost:
+  - type: FIGHTING
+    count: 1
+  effects:
+  - text: This attack’s damage isn’t affected by Resistance.
+    type: IMMUNITY
+  base_damage: 20
+  damage_text: '20'

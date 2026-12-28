@@ -1,0 +1,21 @@
+id: 1208
+name: Iris’s Fighting Spirit
+expansion: JTG
+collection_no: '149'
+stage: SUPPORTER
+category: Supporter
+hp: null
+type: null
+weakness: null
+resistance: null
+retreat: null
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+effects:
+- text: You can use this card only if you discard another card from your hand.
+  type: DISCARD
+- text: Draw cards until you have 6 cards in your hand.
+  type: DRAW

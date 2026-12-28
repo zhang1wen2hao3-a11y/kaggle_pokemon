@@ -1,0 +1,36 @@
+id: 1412
+name: Bombirdier
+expansion: PBL
+collection_no: '71'
+stage: BASIC
+category: Basic Pokémon
+hp: 100
+type: COLORLESS
+weakness:
+- LIGHTNING
+resistance:
+- FIGHTING
+retreat: 1
+previous_stage: null
+species: Item Drop
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: challenging_delivery
+  name: Challenging Delivery
+  cost:
+  - type: COLORLESS
+    count: 2
+  effects:
+  - text: Flip 2 coins. If both of them are heads, search your deck for a Pokémon
+      and put it onto your Bench. Then, shuffle your deck.
+    type: COIN_FLIP
+- id: speed_wing
+  name: Speed Wing
+  cost:
+  - type: COLORLESS
+    count: 3
+  effects: []
+  base_damage: 100
+  damage_text: '100'

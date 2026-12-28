@@ -1,0 +1,35 @@
+id: 196
+name: Turtonator
+expansion: SSP
+collection_no: '137'
+stage: BASIC
+category: Basic Pokémon
+hp: 120
+type: DRAGON
+weakness: null
+resistance: null
+retreat: 3
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: fully_singe
+  name: Fully Singe
+  cost:
+  - type: FIRE
+    count: 1
+  effects:
+  - text: Discard an Energy from your opponent’s Active Pokémon {ex}.
+    type: DISCARD
+- id: steaming_stomp
+  name: Steaming Stomp
+  cost:
+  - type: FIGHTING
+    count: 1
+  - type: COLORLESS
+    count: 2
+  effects: []
+  base_damage: 100
+  damage_text: '100'

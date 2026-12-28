@@ -1,0 +1,38 @@
+id: 150
+name: Hydrapple ex
+expansion: SCR
+collection_no: '14'
+stage: STAGE_2
+category: Stage 2 Pokémon
+hp: 330
+type: GRASS
+weakness:
+- FIRE
+resistance: null
+retreat: 3
+previous_stage: Dipplin
+species: null
+rule: Pokémon ex
+rule_box: Pokémon ex
+category_tag: null
+attacks:
+- id: syrup_storm
+  name: Syrup Storm
+  cost:
+  - type: COLORLESS
+    count: 2
+  effects:
+  - text: This attack does 30 more damage for each {G} Energy attached to all of your
+      Pokémon.
+    type: DAMAGE
+  base_damage: 30
+  damage_text: '30'
+abilities:
+- id: ripening_charge
+  name: Ripening Charge
+  effects:
+  - text: Once during your turn, you may attach a Basic {G} Energy card from your
+      hand to 1 of your Pokémon. If you attached Energy to a Pokémon in this way,
+      heal 30 damage from that Pokémon.
+    type: HEAL
+    heal_count: 30

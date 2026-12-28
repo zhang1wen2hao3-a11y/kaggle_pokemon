@@ -1,0 +1,47 @@
+id: 223
+name: Palossand ex
+expansion: SSP
+collection_no: '91'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 280
+type: PSYCHIC
+weakness:
+- DARKNESS
+resistance:
+- FIGHTING
+retreat: 4
+previous_stage: Sandygast
+species: null
+rule: Pokémon ex
+rule_box: Pokémon ex
+category_tag: Tera(Stellar)
+attacks:
+- id: sand_tomb
+  name: Sand Tomb
+  cost:
+  - type: COLORLESS
+    count: 3
+  effects:
+  - text: During your opponent’s next turn, the Defending Pokémon can’t retreat.
+    type: RESTRICTION
+  base_damage: 160
+  damage_text: '160'
+- id: barite_jail
+  name: Barite Jail
+  cost:
+  - type: WATER
+    count: 1
+  - type: PSYCHIC
+    count: 1
+  - type: FIGHTING
+    count: 1
+  effects:
+  - text: Put damage counters on each of your opponent’s Benched Pokémon until its
+      remaining HP is 100.
+    type: DAMAGE
+effects:
+- text: As long as this Pokémon is on your Bench, prevent all damage done to this
+    Pokémon by attacks (both yours and your opponent’s).
+  type: PREVENT
+  name: Tera

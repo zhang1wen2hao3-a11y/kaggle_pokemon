@@ -1,0 +1,39 @@
+id: 620
+name: Ferrothorn
+expansion: WHT
+collection_no: '69'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 140
+type: METAL
+weakness:
+- FIRE
+resistance:
+- GRASS
+retreat: 3
+previous_stage: Ferroseed
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: power_whip
+  name: Power Whip
+  cost:
+  - type: METAL
+    count: 1
+  effects:
+  - text: This attack does 20 damage to 1 of your opponent’s Pokémon for each Energy
+      attached to this Pokémon. (Don’t apply Weakness and Resistance for Benched Pokémon.)
+    type: DAMAGE
+    damage_value: 20
+- id: metal_claw
+  name: Metal Claw
+  cost:
+  - type: METAL
+    count: 1
+  - type: COLORLESS
+    count: 3
+  effects: []
+  base_damage: 130
+  damage_text: '130'

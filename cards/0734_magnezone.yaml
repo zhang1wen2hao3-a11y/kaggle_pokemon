@@ -1,0 +1,46 @@
+id: 734
+name: Magnezone
+expansion: MEG
+collection_no: '47'
+stage: STAGE_2
+category: Stage 2 Pokémon
+hp: 160
+type: LIGHTNING
+weakness:
+- FIGHTING
+resistance: null
+retreat: 3
+previous_stage: Magneton
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: upper_spark
+  name: Upper Spark
+  cost:
+  - type: LIGHTNING
+    count: 1
+  effects:
+  - type: CONDITIONAL
+    text: If this Pokémon evolved from Magneton during this turn, this attack does
+      120 more damage.
+    condition:
+      type: TEXT
+      text: this Pokémon evolved from Magneton during this turn
+    then:
+    - text: this attack does 120 more damage.
+      type: DAMAGE
+    else: []
+  base_damage: 50
+  damage_text: '50'
+- id: flashing_bolt
+  name: Flashing Bolt
+  cost:
+  - type: LIGHTNING
+    count: 2
+  effects:
+  - text: During your next turn, this Pokémon can’t use Flashing Bolt.
+    type: RESTRICTION
+  base_damage: 160
+  damage_text: '160'

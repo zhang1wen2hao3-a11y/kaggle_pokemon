@@ -1,0 +1,45 @@
+id: 588
+name: Stunfisk
+expansion: WHT
+collection_no: '35'
+stage: BASIC
+category: Basic Pokémon
+hp: 110
+type: LIGHTNING
+weakness:
+- FIGHTING
+resistance: null
+retreat: 2
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: muddy_bolt
+  name: Muddy Bolt
+  cost:
+  - type: COLORLESS
+    count: 1
+  effects:
+  - type: CONDITIONAL
+    text: If this Pokémon has any {F} Energy attached, this attack does 20 more damage.
+    condition:
+      type: TEXT
+      text: this Pokémon has any {F} Energy attached
+    then:
+    - text: this attack does 20 more damage.
+      type: DAMAGE
+    else: []
+  base_damage: 20
+  damage_text: '20'
+- id: flop
+  name: Flop
+  cost:
+  - type: LIGHTNING
+    count: 1
+  - type: COLORLESS
+    count: 1
+  effects: []
+  base_damage: 50
+  damage_text: '50'

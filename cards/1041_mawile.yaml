@@ -1,0 +1,33 @@
+id: 1041
+name: Mawile
+expansion: POR
+collection_no: '32'
+stage: BASIC
+category: Basic Pokémon
+hp: 110
+type: PSYCHIC
+weakness:
+- METAL
+resistance: null
+retreat: 2
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: double_eater
+  name: Double Eater
+  cost:
+  - type: PSYCHIC
+    count: 1
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: Discard up to 2 Energy cards from your hand, and this attack does 60 damage
+      for each card you discarded in this way.
+    type: DAMAGE
+    damage_value: 60
+  base_damage: 60
+  damage_modifier: ×
+  damage_text: 60×

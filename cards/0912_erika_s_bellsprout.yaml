@@ -1,0 +1,26 @@
+id: 912
+name: Erika's Bellsprout
+expansion: ASC
+collection_no: '4'
+stage: BASIC
+category: Basic Pokémon
+hp: 60
+type: GRASS
+weakness:
+- FIRE
+resistance: null
+retreat: 1
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: Trainer's Pokémon(Erika)
+attacks:
+- id: vine_slap
+  name: Vine Slap
+  cost:
+  - type: GRASS
+    count: 1
+  effects: []
+  base_damage: 20
+  damage_text: '20'

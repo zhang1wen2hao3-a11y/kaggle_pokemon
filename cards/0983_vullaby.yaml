@@ -1,0 +1,27 @@
+id: 983
+name: Vullaby
+expansion: ASC
+collection_no: '138'
+stage: BASIC
+category: Basic Pokémon
+hp: 70
+type: DARKNESS
+weakness:
+- LIGHTNING
+resistance:
+- FIGHTING
+retreat: 1
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: flap
+  name: Flap
+  cost:
+  - type: COLORLESS
+    count: 2
+  effects: []
+  base_damage: 20
+  damage_text: '20'

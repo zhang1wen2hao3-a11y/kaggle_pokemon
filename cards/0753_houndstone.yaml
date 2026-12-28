@@ -1,0 +1,41 @@
+id: 753
+name: Houndstone
+expansion: MEG
+collection_no: '66'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 140
+type: PSYCHIC
+weakness:
+- DARKNESS
+resistance:
+- FIGHTING
+retreat: 3
+previous_stage: Greavard
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: horrifying_bite
+  name: Horrifying Bite
+  cost:
+  - type: PSYCHIC
+    count: 1
+  effects:
+  - text: Flip a coin until you get tails. For each heads, choose a random card from
+      your opponent’s hand. Your opponent reveals those cards and shuffles them into
+      their deck.
+    type: COIN_FLIP
+  base_damage: 30
+  damage_text: '30'
+- id: hammer_in
+  name: Hammer In
+  cost:
+  - type: PSYCHIC
+    count: 2
+  - type: COLORLESS
+    count: 1
+  effects: []
+  base_damage: 130
+  damage_text: '130'

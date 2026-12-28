@@ -1,0 +1,30 @@
+id: 185
+name: Flittle
+expansion: SSP
+collection_no: '94'
+stage: BASIC
+category: Basic Pokémon
+hp: 40
+type: PSYCHIC
+weakness:
+- DARKNESS
+resistance:
+- FIGHTING
+retreat: 1
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: splashing_dodge
+  name: Splashing Dodge
+  cost:
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: Flip a coin. If heads, during your opponent’s next turn, prevent all damage
+      from and effects of attacks done to this Pokémon.
+    type: COIN_FLIP
+  base_damage: 10
+  damage_text: '10'

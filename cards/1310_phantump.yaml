@@ -1,0 +1,37 @@
+id: 1310
+name: Phantump
+expansion: CRI
+collection_no: '38'
+stage: BASIC
+category: Basic Pokémon
+hp: 70
+type: PSYCHIC
+weakness:
+- DARKNESS
+resistance:
+- FIGHTING
+retreat: 2
+previous_stage: null
+species: Stump
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: mumble
+  name: Mumble
+  cost:
+  - type: PSYCHIC
+    count: 1
+  effects: []
+  base_damage: 10
+  damage_text: '10'
+abilities:
+- id: spiteful_evolution
+  name: Spiteful Evolution
+  effects:
+  - text: Once during your turn, you may use this Ability. Choose a card in your hand
+      that evolves from this Pokémon and put it onto this Pokémon to evolve it. If
+      you do, place 2 damage counters on the Pokémon you evolved in this way. You
+      can’t use this Ability during your first turn.
+    type: DAMAGE
+    damage_value: 2

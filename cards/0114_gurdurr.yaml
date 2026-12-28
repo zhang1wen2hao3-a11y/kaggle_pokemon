@@ -1,0 +1,40 @@
+id: 114
+name: Gurdurr
+expansion: TWM
+collection_no: '104'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 100
+type: FIGHTING
+weakness:
+- PSYCHIC
+resistance: null
+retreat: 2
+previous_stage: Timburr
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: knuckle_punch
+  name: Knuckle Punch
+  cost:
+  - type: FIGHTING
+    count: 1
+  effects: []
+  base_damage: 20
+  damage_text: '20'
+- id: superpower
+  name: Superpower
+  cost:
+  - type: FIGHTING
+    count: 1
+  - type: COLORLESS
+    count: 2
+  effects:
+  - text: You may do 30 more damage. If you do, this Pokémon also does 30 damage to
+      itself.
+    type: DAMAGE
+    damage_value: 30
+  base_damage: 50
+  damage_text: '50'

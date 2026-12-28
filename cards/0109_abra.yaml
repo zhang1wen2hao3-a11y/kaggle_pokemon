@@ -1,0 +1,34 @@
+id: 109
+name: Abra
+expansion: TWM
+collection_no: '80'
+stage: BASIC
+category: Basic Pokémon
+hp: 40
+type: PSYCHIC
+weakness:
+- DARKNESS
+resistance:
+- FIGHTING
+retreat: 1
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: beam
+  name: Beam
+  cost:
+  - type: PSYCHIC
+    count: 1
+  effects: []
+  base_damage: 10
+  damage_text: '10'
+abilities:
+- id: teleporter
+  name: Teleporter
+  effects:
+  - text: Once during your turn, if this Pokémon is in the Active Spot, you may shuffle
+      it and all attached cards into your deck.
+    type: ATTACH

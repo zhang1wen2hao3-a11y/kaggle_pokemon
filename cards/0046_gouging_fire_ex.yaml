@@ -1,0 +1,40 @@
+id: 46
+name: Gouging Fire ex
+expansion: TEF
+collection_no: '38'
+stage: BASIC
+category: Basic Pokémon
+hp: 230
+type: FIRE
+weakness:
+- WATER
+resistance: null
+retreat: 2
+previous_stage: null
+species: null
+rule: Pokémon ex
+rule_box: Pokémon ex
+category_tag: Ancient
+attacks:
+- id: heat_blast
+  name: Heat Blast
+  cost:
+  - type: FIRE
+    count: 1
+  - type: COLORLESS
+    count: 1
+  effects: []
+  base_damage: 60
+  damage_text: '60'
+- id: blaze_blitz
+  name: Blaze Blitz
+  cost:
+  - type: FIRE
+    count: 2
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: This Pokémon can’t use Blaze Blitz again until it leaves the Active Spot.
+    type: RESTRICTION
+  base_damage: 260
+  damage_text: '260'

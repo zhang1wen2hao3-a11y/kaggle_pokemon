@@ -1,0 +1,32 @@
+id: 217
+name: Azelf
+expansion: SSP
+collection_no: '80'
+stage: BASIC
+category: Basic Pokémon
+hp: 70
+type: PSYCHIC
+weakness:
+- DARKNESS
+resistance:
+- FIGHTING
+retreat: 1
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: neurokinesis
+  name: Neurokinesis
+  cost:
+  - type: PSYCHIC
+    count: 1
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: This attack does 10 more damage for each damage counter on all of your opponent’s
+      Pokémon.
+    type: DAMAGE
+  base_damage: 10
+  damage_text: '10'

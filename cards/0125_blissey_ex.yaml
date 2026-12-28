@@ -1,0 +1,35 @@
+id: 125
+name: Blissey ex
+expansion: TWM
+collection_no: '134'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 300
+type: COLORLESS
+weakness:
+- FIGHTING
+resistance: null
+retreat: 4
+previous_stage: Chansey
+species: null
+rule: Pokémon ex
+rule_box: Pokémon ex
+category_tag: null
+attacks:
+- id: return
+  name: Return
+  cost:
+  - type: COLORLESS
+    count: 3
+  effects:
+  - text: You may draw cards until you have 6 cards in your hand.
+    type: DRAW
+  base_damage: 180
+  damage_text: '180'
+abilities:
+- id: happy_switch
+  name: Happy Switch
+  effects:
+  - text: Once during your turn, you may move a Basic Energy from 1 of your Pokémon
+      to another of your Pokémon.
+    type: MOVE

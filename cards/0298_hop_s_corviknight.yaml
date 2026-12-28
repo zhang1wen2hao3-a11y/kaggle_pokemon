@@ -1,0 +1,44 @@
+id: 298
+name: Hop’s Corviknight
+expansion: JTG
+collection_no: '108'
+stage: STAGE_2
+category: Stage 2 Pokémon
+hp: 170
+type: METAL
+weakness:
+- LIGHTNING
+resistance:
+- FIGHTING
+retreat: 2
+previous_stage: Hop’s Corvisquire
+species: null
+rule: null
+rule_box: null
+category_tag: Trainer's Pokémon(Hop)
+attacks:
+- id: shoot_through
+  name: Shoot Through
+  cost:
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: This attack also does 50 damage to 1 of your opponent’s Benched Pokémon.
+      (Don’t apply Weakness and Resistance for Benched Pokémon.)
+    type: DAMAGE
+    damage_value: 50
+  base_damage: 50
+  damage_text: '50'
+- id: steel_wing
+  name: Steel Wing
+  cost:
+  - type: METAL
+    count: 2
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: During your opponent’s next turn, this Pokémon takes 60 less damage from
+      attacks (after applying Weakness and Resistance).
+    type: MODIFIER
+  base_damage: 150
+  damage_text: '150'

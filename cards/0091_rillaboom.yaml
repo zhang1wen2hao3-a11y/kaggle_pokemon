@@ -1,0 +1,40 @@
+id: 91
+name: Rillaboom
+expansion: TWM
+collection_no: '16'
+stage: STAGE_2
+category: Stage 2 Pokémon
+hp: 180
+type: GRASS
+weakness:
+- FIRE
+resistance: null
+retreat: 4
+previous_stage: Thwackey
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: drum_beating
+  name: Drum Beating
+  cost:
+  - type: GRASS
+    count: 1
+  effects:
+  - text: During your opponent’s next turn, attacks used by the Defending Pokémon
+      cost {C} more, and its Retreat Cost is {C} more.
+    type: MODIFIER
+  base_damage: 60
+  damage_text: '60'
+- id: wood_hammer
+  name: Wood Hammer
+  cost:
+  - type: GRASS
+    count: 2
+  effects:
+  - text: This Pokémon also does 50 damage to itself.
+    type: DAMAGE
+    damage_value: 50
+  base_damage: 180
+  damage_text: '180'

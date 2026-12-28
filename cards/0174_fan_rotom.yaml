@@ -1,0 +1,44 @@
+id: 174
+name: Fan Rotom
+expansion: SCR
+collection_no: '118'
+stage: BASIC
+category: Basic Pokémon
+hp: 70
+type: COLORLESS
+weakness:
+- LIGHTNING
+resistance:
+- FIGHTING
+retreat: 1
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: assault_landing
+  name: Assault Landing
+  cost:
+  - type: COLORLESS
+    count: 1
+  effects:
+  - type: CONDITIONAL
+    text: If there is no Stadium in play, this attack does nothing.
+    condition:
+      type: TEXT
+      text: there is no Stadium in play
+    then:
+    - text: this attack does nothing.
+      type: DAMAGE
+    else: []
+  base_damage: 70
+  damage_text: '70'
+abilities:
+- id: fan_call
+  name: Fan Call
+  effects:
+  - text: Once during your first turn, you may search your deck for up to 3 {C} Pokémon
+      with 100 HP or less, reveal them, and put them into your hand. Then, shuffle
+      your deck. You can’t use more than 1 Fan Call Ability during your turn.
+    type: SEARCH

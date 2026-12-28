@@ -1,0 +1,38 @@
+id: 1047
+name: Probopass
+expansion: POR
+collection_no: '38'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 140
+type: FIGHTING
+weakness:
+- GRASS
+resistance: null
+retreat: 3
+previous_stage: Nosepass
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: rolling_rocks
+  name: Rolling Rocks
+  cost:
+  - type: FIGHTING
+    count: 2
+  effects: []
+  base_damage: 60
+  damage_text: '60'
+- id: obliterating_nose
+  name: Obliterating Nose
+  cost:
+  - type: FIGHTING
+    count: 3
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: Discard 3 Energy from this Pokémon.
+    type: DISCARD
+  base_damage: 260
+  damage_text: '260'

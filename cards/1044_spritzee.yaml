@@ -1,0 +1,35 @@
+id: 1044
+name: Spritzee
+expansion: POR
+collection_no: '35'
+stage: BASIC
+category: Basic Pokémon
+hp: 70
+type: PSYCHIC
+weakness:
+- METAL
+resistance: null
+retreat: 1
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: sweet_scent
+  name: Sweet Scent
+  cost:
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: Heal 30 damage from 1 of your Pokémon.
+    type: HEAL
+    heal_count: 30
+- id: ram
+  name: Ram
+  cost:
+  - type: PSYCHIC
+    count: 1
+  effects: []
+  base_damage: 10
+  damage_text: '10'

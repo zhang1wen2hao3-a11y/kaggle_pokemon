@@ -1,0 +1,35 @@
+id: 542
+name: Mandibuzz
+expansion: WHT
+collection_no: '64'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 110
+type: DARKNESS
+weakness:
+- LIGHTNING
+resistance:
+- FIGHTING
+retreat: 1
+previous_stage: Vullaby
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: cutting_wind
+  name: Cutting Wind
+  cost:
+  - type: COLORLESS
+    count: 3
+  effects: []
+  base_damage: 90
+  damage_text: '90'
+abilities:
+- id: look_for_prey
+  name: Look for Prey
+  effects:
+  - text: Once during your turn, you may use this Ability. Your opponent reveals their
+      hand, and you put a Basic Pokémon with 70 HP or less that you find there onto
+      your opponent’s Bench.
+    type: REVEAL

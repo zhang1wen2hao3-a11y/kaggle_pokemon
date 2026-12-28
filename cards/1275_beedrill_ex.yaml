@@ -1,0 +1,31 @@
+id: 1275
+name: Beedrill ex
+expansion: CRI
+collection_no: '3'
+stage: STAGE_2
+category: Stage 2 Pokémon
+hp: 310
+type: GRASS
+weakness:
+- FIRE
+resistance: null
+retreat: 1
+previous_stage: Kakuna
+species: Poison Bee
+rule: Pokémon ex
+rule_box: Pokémon ex
+category_tag: null
+attacks:
+- id: rumbling_bees
+  name: Rumbling Bees
+  cost:
+  - type: GRASS
+    count: 1
+  effects:
+  - text: This attack does 110 damage for each of your Beedrill and Beedrill {ex}
+      in play.
+    type: DAMAGE
+    damage_value: 110
+  base_damage: 110
+  damage_modifier: ×
+  damage_text: 110×

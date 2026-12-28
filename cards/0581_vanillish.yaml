@@ -1,0 +1,38 @@
+id: 581
+name: Vanillish
+expansion: WHT
+collection_no: '28'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 90
+type: WATER
+weakness:
+- METAL
+resistance: null
+retreat: 2
+previous_stage: Vanillite
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: ram
+  name: Ram
+  cost:
+  - type: COLORLESS
+    count: 2
+  effects: []
+  base_damage: 30
+  damage_text: '30'
+- id: ice_beam
+  name: Ice Beam
+  cost:
+  - type: WATER
+    count: 1
+  - type: COLORLESS
+    count: 2
+  effects:
+  - text: Flip a coin. If heads, your opponent’s Active Pokémon is now Paralyzed.
+    type: COIN_FLIP
+  base_damage: 50
+  damage_text: '50'

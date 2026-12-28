@@ -1,0 +1,38 @@
+id: 765
+name: Meloetta
+expansion: PFL
+collection_no: '40'
+stage: BASIC
+category: Basic Pokémon
+hp: 90
+type: PSYCHIC
+weakness:
+- DARKNESS
+resistance:
+- FIGHTING
+retreat: 1
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: soothing_melody
+  name: Soothing Melody
+  cost:
+  - type: PSYCHIC
+    count: 1
+  effects:
+  - text: Heal 120 damage from 1 of your Benched {P} Pokémon.
+    type: HEAL
+    heal_count: 120
+- id: magical_shot
+  name: Magical Shot
+  cost:
+  - type: PSYCHIC
+    count: 1
+  - type: COLORLESS
+    count: 1
+  effects: []
+  base_damage: 50
+  damage_text: '50'

@@ -1,0 +1,46 @@
+id: 898
+name: Pecharunt
+expansion: ASC
+collection_no: '143'
+stage: BASIC
+category: Basic Pokémon
+hp: 80
+type: DARKNESS
+weakness:
+- FIGHTING
+resistance: null
+retreat: 1
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: mochi_rush
+  name: Mochi Rush
+  cost:
+  - type: DARKNESS
+    count: 1
+  effects:
+  - text: During your next turn, this Pokémon’s Mochi Rush attack does 50 more damage
+      (before applying Weakness and Resistance).
+    type: DAMAGE
+  base_damage: 20
+  damage_text: '20'
+abilities:
+- id: final_chain
+  name: Final Chain
+  effects:
+  - type: CONDITIONAL
+    text: If this Pokémon is Knocked Out by damage from an attack from your opponent’s
+      Pokémon, search your deck for a card and put it into your hand. Then, shuffle
+      your deck.
+    condition:
+      type: TEXT
+      text: this Pokémon is Knocked Out by damage from an attack from your opponent’s
+        Pokémon
+    then:
+    - text: search your deck for a card and put it into your hand. Then, shuffle your
+        deck.
+      type: SEARCH
+    else: []

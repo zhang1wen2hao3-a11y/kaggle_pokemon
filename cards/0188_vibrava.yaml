@@ -1,0 +1,37 @@
+id: 188
+name: Vibrava
+expansion: SSP
+collection_no: '105'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 90
+type: FIGHTING
+weakness:
+- GRASS
+resistance: null
+retreat: 1
+previous_stage: Trapinch
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: screech
+  name: Screech
+  cost:
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: During your next turn, the Defending Pokémon takes 50 more damage from attacks
+      (after applying Weakness and Resistance).
+    type: MODIFIER
+- id: cutting_wind
+  name: Cutting Wind
+  cost:
+  - type: FIGHTING
+    count: 1
+  - type: COLORLESS
+    count: 1
+  effects: []
+  base_damage: 50
+  damage_text: '50'

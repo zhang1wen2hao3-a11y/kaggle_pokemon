@@ -1,0 +1,35 @@
+id: 145
+name: Eevee
+expansion: SFA
+collection_no: '50'
+stage: BASIC
+category: Basic Pokémon
+hp: 70
+type: COLORLESS
+weakness:
+- FIGHTING
+resistance: null
+retreat: 1
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: colorful_catch
+  name: Colorful Catch
+  cost:
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: Search your deck for up to 3 Basic Energy cards of different types, reveal
+      them, and put them into your hand. Then, shuffle your deck.
+    type: SEARCH
+- id: headbutt
+  name: Headbutt
+  cost:
+  - type: COLORLESS
+    count: 2
+  effects: []
+  base_damage: 20
+  damage_text: '20'

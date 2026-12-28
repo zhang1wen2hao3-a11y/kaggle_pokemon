@@ -1,0 +1,36 @@
+id: 604
+name: Archeops
+expansion: WHT
+collection_no: '51'
+stage: STAGE_2
+category: Stage 2 Pokémon
+hp: 140
+type: FIGHTING
+weakness:
+- GRASS
+resistance: null
+retreat: 1
+previous_stage: Archen
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: rock_throw
+  name: Rock Throw
+  cost:
+  - type: FIGHTING
+    count: 1
+  - type: COLORLESS
+    count: 1
+  effects: []
+  base_damage: 100
+  damage_text: '100'
+abilities:
+- id: ancient_wing
+  name: Ancient Wing
+  effects:
+  - text: Once during your turn, if this Pokémon is in the Active Spot, you may devolve
+      1 of your opponent’s evolved Pokémon by putting the highest Stage Evolution
+      card on it into your opponent’s hand.
+    type: EVOLVE

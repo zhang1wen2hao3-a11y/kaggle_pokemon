@@ -1,0 +1,31 @@
+id: 474
+name: Team Rocket's Porygon2
+expansion: DRI
+collection_no: '154'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 90
+type: COLORLESS
+weakness:
+- FIGHTING
+resistance: null
+retreat: 1
+previous_stage: Team Rocket's Porygon
+species: null
+rule: null
+rule_box: null
+category_tag: Trainer's Pokémon(Team Rocket)
+attacks:
+- id: r_command
+  name: R Command
+  cost:
+  - type: COLORLESS
+    count: 3
+  effects:
+  - text: This attack does 20 damage for each Supporter card that has “Team Rocket”
+      in its name in your discard pile.
+    type: DAMAGE
+    damage_value: 20
+  base_damage: 20
+  damage_modifier: ×
+  damage_text: 20×

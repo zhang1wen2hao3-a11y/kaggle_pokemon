@@ -1,0 +1,47 @@
+id: 189
+name: Flygon ex
+expansion: SSP
+collection_no: '106'
+stage: STAGE_2
+category: Stage 2 Pokémon
+hp: 310
+type: FIGHTING
+weakness:
+- GRASS
+resistance: null
+retreat: 1
+previous_stage: Vibrava
+species: null
+rule: Pokémon ex
+rule_box: Pokémon ex
+category_tag: Tera(Stellar)
+attacks:
+- id: reversing_storm
+  name: Reversing Storm
+  cost:
+  - type: FIGHTING
+    count: 1
+  effects:
+  - text: You may switch this Pokémon with 1 of your Benched Pokémon.
+    type: SWITCH
+  base_damage: 130
+  damage_text: '130'
+- id: sonic_peridot
+  name: Sonic Peridot
+  cost:
+  - type: WATER
+    count: 1
+  - type: FIGHTING
+    count: 1
+  - type: METAL
+    count: 1
+  effects:
+  - text: This attack does 100 damage to each of your opponent’s Pokémon {ex} and
+      Pokémon {V}. This attack’s damage isn’t affected by Weakness or Resistance.
+    type: DAMAGE
+    damage_value: 100
+effects:
+- text: As long as this Pokémon is on your Bench, prevent all damage done to this
+    Pokémon by attacks (both yours and your opponent’s).
+  type: PREVENT
+  name: Tera

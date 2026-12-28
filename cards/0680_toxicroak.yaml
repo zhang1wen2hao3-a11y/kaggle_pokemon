@@ -1,0 +1,29 @@
+id: 680
+name: Toxicroak
+expansion: MEG
+collection_no: '79'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 130
+type: FIGHTING
+weakness:
+- PSYCHIC
+resistance: null
+retreat: 1
+previous_stage: Croagunk
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: reckless_charge
+  name: Reckless Charge
+  cost:
+  - type: FIGHTING
+    count: 1
+  effects:
+  - text: This Pokémon also does 20 damage to itself.
+    type: DAMAGE
+    damage_value: 20
+  base_damage: 70
+  damage_text: '70'

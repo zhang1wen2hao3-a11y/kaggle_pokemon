@@ -1,0 +1,30 @@
+id: 1321
+name: Golbat
+expansion: CRI
+collection_no: '50'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 80
+type: DARKNESS
+weakness:
+- LIGHTNING
+resistance:
+- FIGHTING
+retreat: 1
+previous_stage: Zubat
+species: Bat
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: covert_flight
+  name: Covert Flight
+  cost:
+  - type: DARKNESS
+    count: 1
+  effects:
+  - text: During your opponent’s next turn, prevent all damage done to this Pokémon
+      by attacks from Basic Pokémon.
+    type: PREVENT
+  base_damage: 30
+  damage_text: '30'

@@ -1,0 +1,22 @@
+id: 1121
+name: Ultra Ball
+expansion: SVI
+collection_no: '196'
+stage: ITEM
+category: Item
+hp: null
+type: null
+weakness: null
+resistance: null
+retreat: null
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+effects:
+- text: You can use this card only if you discard 2 other cards from your hand.
+  type: DISCARD
+- text: Search your deck for a Pokémon, reveal it, and put it into your hand. Then,
+    shuffle your deck.
+  type: SEARCH

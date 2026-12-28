@@ -1,0 +1,30 @@
+id: 936
+name: Crocalor
+expansion: SSP
+collection_no: '30'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 110
+type: FIRE
+weakness:
+- WATER
+resistance: null
+retreat: 3
+previous_stage: Fuecoco
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: heat_breath
+  name: Heat Breath
+  cost:
+  - type: FIRE
+    count: 1
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: Flip a coin. If heads, this attack does 50 more damage.
+    type: COIN_FLIP
+  base_damage: 30
+  damage_text: '30'

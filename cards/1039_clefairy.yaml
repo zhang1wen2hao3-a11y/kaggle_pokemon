@@ -1,0 +1,34 @@
+id: 1039
+name: Clefairy
+expansion: POR
+collection_no: '30'
+stage: BASIC
+category: Basic Pokémon
+hp: 70
+type: PSYCHIC
+weakness:
+- METAL
+resistance: null
+retreat: 1
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: follow_me
+  name: Follow Me
+  cost:
+  - type: PSYCHIC
+    count: 1
+  effects:
+  - text: Switch in 1 of your opponent’s Benched Pokémon to the Active Spot.
+    type: SWITCH
+- id: flop
+  name: Flop
+  cost:
+  - type: PSYCHIC
+    count: 2
+  effects: []
+  base_damage: 30
+  damage_text: '30'

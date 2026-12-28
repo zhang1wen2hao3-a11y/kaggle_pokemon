@@ -1,0 +1,28 @@
+id: 628
+name: Lillipup
+expansion: WHT
+collection_no: '74'
+stage: BASIC
+category: Basic Pokémon
+hp: 60
+type: COLORLESS
+weakness:
+- FIGHTING
+resistance: null
+retreat: 1
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: play_rough
+  name: Play Rough
+  cost:
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: Flip a coin. If heads, this attack does 20 more damage.
+    type: COIN_FLIP
+  base_damage: 10
+  damage_text: '10'

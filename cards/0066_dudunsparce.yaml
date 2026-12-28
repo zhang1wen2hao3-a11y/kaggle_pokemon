@@ -1,0 +1,34 @@
+id: 66
+name: Dudunsparce
+expansion: TEF
+collection_no: '129'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 140
+type: COLORLESS
+weakness:
+- FIGHTING
+resistance: null
+retreat: 3
+previous_stage: Dunsparce
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: land_crush
+  name: Land Crush
+  cost:
+  - type: COLORLESS
+    count: 3
+  effects: []
+  base_damage: 90
+  damage_text: '90'
+abilities:
+- id: run_away_draw
+  name: Run Away Draw
+  effects:
+  - text: Once during your turn, you may draw 3 cards. If you drew any cards in this
+      way, shuffle this Pokémon and all attached cards into your deck.
+    type: DRAW
+    draw_count: 3

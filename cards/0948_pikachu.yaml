@@ -1,0 +1,36 @@
+id: 948
+name: Pikachu
+expansion: ASC
+collection_no: '55'
+stage: BASIC
+category: Basic Pokémon
+hp: 70
+type: LIGHTNING
+weakness:
+- FIGHTING
+resistance: null
+retreat: 1
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: tail_smack
+  name: Tail Smack
+  cost:
+  - type: LIGHTNING
+    count: 1
+  effects: []
+  base_damage: 10
+  damage_text: '10'
+- id: tiny_bolt
+  name: Tiny Bolt
+  cost:
+  - type: LIGHTNING
+    count: 1
+  - type: COLORLESS
+    count: 1
+  effects: []
+  base_damage: 30
+  damage_text: '30'

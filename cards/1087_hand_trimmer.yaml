@@ -1,0 +1,21 @@
+id: 1087
+name: Hand Trimmer
+expansion: TEF
+collection_no: '150'
+stage: ITEM
+category: Item
+hp: null
+type: null
+weakness: null
+resistance: null
+retreat: null
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+effects:
+- text: Each player discards cards from their hand until they have 5 cards in their
+    hand. Your opponent discards first. (If a player has 5 or fewer cards in their
+    hand, they do not discard.)
+  type: DISCARD

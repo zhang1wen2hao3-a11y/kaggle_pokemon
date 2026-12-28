@@ -1,0 +1,41 @@
+id: 363
+name: Misty's Gyarados
+expansion: DRI
+collection_no: '49'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 180
+type: WATER
+weakness:
+- LIGHTNING
+resistance: null
+retreat: 4
+previous_stage: Misty's Magikarp
+species: null
+rule: null
+rule_box: null
+category_tag: Trainer's Pokémon(Misty)
+attacks:
+- id: splashing_panic
+  name: Splashing Panic
+  cost:
+  - type: WATER
+    count: 1
+  effects:
+  - text: Discard the top 7 cards of your deck, and this attack does 70 damage for
+      each Misty’s Pokémon that you discarded in this way.
+    type: DAMAGE
+    damage_value: 70
+  base_damage: 70
+  damage_modifier: ×
+  damage_text: 70×
+- id: waterfall
+  name: Waterfall
+  cost:
+  - type: WATER
+    count: 2
+  - type: COLORLESS
+    count: 1
+  effects: []
+  base_damage: 120
+  damage_text: '120'

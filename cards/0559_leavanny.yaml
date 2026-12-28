@@ -1,0 +1,39 @@
+id: 559
+name: Leavanny
+expansion: WHT
+collection_no: '3'
+stage: STAGE_2
+category: Stage 2 Pokémon
+hp: 130
+type: GRASS
+weakness:
+- FIRE
+resistance: null
+retreat: 1
+previous_stage: Swadloon
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: healing_wrapping
+  name: Healing Wrapping
+  cost:
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: Heal 100 damage from each of your Basic Pokémon.
+    type: HEAL
+    heal_count: 100
+- id: x_scissor
+  name: X-Scissor
+  cost:
+  - type: GRASS
+    count: 1
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: Flip a coin. If heads, this attack does 40 more damage.
+    type: COIN_FLIP
+  base_damage: 90
+  damage_text: '90'

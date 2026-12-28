@@ -1,0 +1,38 @@
+id: 700
+name: Gholdengo
+expansion: MEG
+collection_no: '99'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 130
+type: METAL
+weakness:
+- FIRE
+resistance:
+- GRASS
+retreat: 2
+previous_stage: Gimmighoul
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: all_you_can_grab
+  name: All-You-Can-Grab
+  cost:
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: Flip a coin until you get tails. Search your deck for a number of cards
+      up to the number of heads and put them into your hand. Then, shuffle your deck.
+    type: COIN_FLIP
+- id: speed_attack
+  name: Speed Attack
+  cost:
+  - type: METAL
+    count: 1
+  - type: COLORLESS
+    count: 2
+  effects: []
+  base_damage: 100
+  damage_text: '100'

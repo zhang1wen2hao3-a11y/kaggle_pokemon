@@ -1,0 +1,36 @@
+id: 745
+name: Ralts
+expansion: MEG
+collection_no: '58'
+stage: BASIC
+category: Basic Pokémon
+hp: 70
+type: PSYCHIC
+weakness:
+- DARKNESS
+resistance:
+- FIGHTING
+retreat: 1
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: collect
+  name: Collect
+  cost:
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: Draw a card.
+    type: DRAW
+    draw_count: 1
+- id: headbutt
+  name: Headbutt
+  cost:
+  - type: PSYCHIC
+    count: 1
+  effects: []
+  base_damage: 10
+  damage_text: '10'

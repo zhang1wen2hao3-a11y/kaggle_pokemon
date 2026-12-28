@@ -1,0 +1,36 @@
+id: 1358
+name: Wailord ex
+expansion: PBL
+collection_no: '16'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 380
+type: WATER
+weakness:
+- LIGHTNING
+resistance: null
+retreat: 4
+previous_stage: Wailmer
+species: Float Whale
+rule: Pokémon ex
+rule_box: Pokémon ex
+category_tag: null
+attacks:
+- id: surf
+  name: Surf
+  cost:
+  - type: WATER
+    count: 3
+  effects: []
+  base_damage: 120
+  damage_text: '120'
+- id: falling_down
+  name: Falling Down
+  cost:
+  - type: WATER
+    count: 5
+  effects:
+  - text: This Pokémon is now Asleep.
+    type: STATUS
+  base_damage: 270
+  damage_text: '270'

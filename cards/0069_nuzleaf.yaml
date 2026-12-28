@@ -1,0 +1,37 @@
+id: 69
+name: Nuzleaf
+expansion: TEF
+collection_no: '4'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 90
+type: GRASS
+weakness:
+- FIRE
+resistance: null
+retreat: 1
+previous_stage: Seedot
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: corkscrew_punch
+  name: Corkscrew Punch
+  cost:
+  - type: GRASS
+    count: 1
+  effects: []
+  base_damage: 20
+  damage_text: '20'
+- id: comet_slap
+  name: Comet Slap
+  cost:
+  - type: COLORLESS
+    count: 2
+  effects:
+  - text: Flip 3 coins. This attack does 30 damage for each heads.
+    type: COIN_FLIP
+  base_damage: 30
+  damage_modifier: ×
+  damage_text: 30×

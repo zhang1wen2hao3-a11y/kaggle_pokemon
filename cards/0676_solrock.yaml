@@ -1,0 +1,37 @@
+id: 676
+name: Solrock
+expansion: MEG
+collection_no: '75'
+stage: BASIC
+category: Basic Pokémon
+hp: 110
+type: FIGHTING
+weakness:
+- GRASS
+resistance: null
+retreat: 1
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: cosmic_beam
+  name: Cosmic Beam
+  cost:
+  - type: FIGHTING
+    count: 1
+  effects:
+  - type: CONDITIONAL
+    text: If you don’t have Lunatone on your Bench, this attack does nothing. This
+      attack’s damage isn’t affected by Weakness or Resistance.
+    condition:
+      type: TEXT
+      text: you don’t have Lunatone on your Bench
+    then:
+    - text: this attack does nothing. This attack’s damage isn’t affected by Weakness
+        or Resistance.
+      type: DAMAGE
+    else: []
+  base_damage: 70
+  damage_text: '70'

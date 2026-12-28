@@ -1,0 +1,37 @@
+id: 398
+name: Lurantis
+expansion: DRI
+collection_no: '14'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 120
+type: GRASS
+weakness:
+- FIRE
+resistance: null
+retreat: 1
+previous_stage: Fomantis
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: razor_leaf
+  name: Razor Leaf
+  cost:
+  - type: COLORLESS
+    count: 1
+  effects: []
+  base_damage: 30
+  damage_text: '30'
+- id: petal_blade_dance
+  name: Petal Blade Dance
+  cost:
+  - type: GRASS
+    count: 1
+  effects:
+  - text: Discard 2 Basic {G} Energy cards from your hand. If you can’t discard 2
+      cards in this way, this attack does nothing.
+    type: DISCARD
+  base_damage: 130
+  damage_text: '130'

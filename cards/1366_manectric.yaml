@@ -1,0 +1,40 @@
+id: 1366
+name: Manectric
+expansion: PBL
+collection_no: '24'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 120
+type: LIGHTNING
+weakness:
+- FIGHTING
+resistance: null
+retreat: 1
+previous_stage: Electrike
+species: Discharge
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: flashing_barrier
+  name: Flashing Barrier
+  cost:
+  - type: LIGHTNING
+    count: 2
+  effects:
+  - text: During your opponent’s next turn, prevent all damage done to this Pokémon
+      by attacks from Evolution Pokémon.
+    type: PREVENT
+  base_damage: 50
+  damage_text: '50'
+- id: sonic_edge
+  name: Sonic Edge
+  cost:
+  - type: LIGHTNING
+    count: 3
+  effects:
+  - text: This attack’s damage isn’t affected by any effects on your opponent’s Active
+      Pokémon.
+    type: IMMUNITY
+  base_damage: 110
+  damage_text: '110'

@@ -1,0 +1,29 @@
+id: 469
+name: Team Rocket's Raticate
+expansion: DRI
+collection_no: '148'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 90
+type: COLORLESS
+weakness:
+- FIGHTING
+resistance: null
+retreat: 1
+previous_stage: Team Rocket's Rattata
+species: null
+rule: null
+rule_box: null
+category_tag: Trainer's Pokémon(Team Rocket)
+attacks:
+- id: reckless_abandon
+  name: Reckless Abandon
+  cost:
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: Flip 2 coins. If both of them are tails, this Pokémon also does 90 damage
+      to itself.
+    type: COIN_FLIP
+  base_damage: 90
+  damage_text: '90'

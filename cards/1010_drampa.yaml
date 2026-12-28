@@ -1,0 +1,36 @@
+id: 1010
+name: Drampa
+expansion: ASC
+collection_no: '176'
+stage: BASIC
+category: Basic Pokémon
+hp: 130
+type: COLORLESS
+weakness:
+- FIGHTING
+resistance: null
+retreat: 2
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: gentle_slap
+  name: Gentle Slap
+  cost:
+  - type: COLORLESS
+    count: 2
+  effects: []
+  base_damage: 50
+  damage_text: '50'
+- id: dragon_strike
+  name: Dragon Strike
+  cost:
+  - type: COLORLESS
+    count: 3
+  effects:
+  - text: During your next turn, this Pokémon can’t use Dragon Strike.
+    type: RESTRICTION
+  base_damage: 120
+  damage_text: '120'

@@ -1,0 +1,46 @@
+id: 447
+name: Regirock ex
+expansion: DRI
+collection_no: '101'
+stage: BASIC
+category: Basic Pokémon
+hp: 230
+type: FIGHTING
+weakness:
+- GRASS
+resistance: null
+retreat: 3
+previous_stage: null
+species: null
+rule: Pokémon ex
+rule_box: Pokémon ex
+category_tag: null
+attacks:
+- id: regi_charge
+  name: Regi Charge
+  cost:
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: Attach up to 2 Basic {F} Energy cards from your discard pile to this Pokémon.
+    type: DISCARD
+- id: giant_rock
+  name: Giant Rock
+  cost:
+  - type: FIGHTING
+    count: 1
+  - type: COLORLESS
+    count: 3
+  effects:
+  - type: CONDITIONAL
+    text: If your opponent’s Active Pokémon is a Stage 2 Pokémon, this attack does
+      140 more damage.
+    condition:
+      type: TEXT
+      text: your opponent’s Active Pokémon is a Stage 2 Pokémon
+    then:
+    - text: this attack does 140 more damage.
+      type: DAMAGE
+    else: []
+  base_damage: 140
+  damage_text: '140'

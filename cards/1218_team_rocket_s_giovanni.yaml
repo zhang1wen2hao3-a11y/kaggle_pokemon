@@ -1,0 +1,21 @@
+id: 1218
+name: Team Rocket's Giovanni
+expansion: DRI
+collection_no: '174'
+stage: SUPPORTER
+category: Supporter
+hp: null
+type: null
+weakness: null
+resistance: null
+retreat: null
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+effects:
+- text: Switch your Active Team Rocket’s Pokémon with 1 of your Benched Team Rocket’s
+    Pokémon. If you do, switch in 1 of your opponent’s Benched Pokémon to the Active
+    Spot.
+  type: SWITCH

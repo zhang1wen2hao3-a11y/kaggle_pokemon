@@ -1,0 +1,32 @@
+id: 1309
+name: Meowstic
+expansion: CRI
+collection_no: '37'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 100
+type: PSYCHIC
+weakness:
+- DARKNESS
+resistance:
+- FIGHTING
+retreat: 1
+previous_stage: Espurr
+species: Constraint
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: tricky_steps
+  name: Tricky Steps
+  cost:
+  - type: PSYCHIC
+    count: 1
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: You may move an Energy from your opponent’s Active Pokémon to 1 of their
+      Benched Pokémon.
+    type: MOVE
+  base_damage: 80
+  damage_text: '80'

@@ -1,0 +1,43 @@
+id: 721
+name: Kyogre
+expansion: MEG
+collection_no: '34'
+stage: BASIC
+category: Basic Pokémon
+hp: 150
+type: WATER
+weakness:
+- LIGHTNING
+resistance: null
+retreat: 3
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: riptide
+  name: Riptide
+  cost:
+  - type: WATER
+    count: 1
+  effects:
+  - text: This attack does 20 damage for each Basic {W} Energy card in your discard
+      pile. Then, shuffle those cards into your deck.
+    type: DAMAGE
+    damage_value: 20
+  base_damage: 20
+  damage_modifier: ×
+  damage_text: 20×
+- id: swirling_waves
+  name: Swirling Waves
+  cost:
+  - type: WATER
+    count: 2
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: Discard 2 Energy from this Pokémon.
+    type: DISCARD
+  base_damage: 130
+  damage_text: '130'

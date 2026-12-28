@@ -1,0 +1,51 @@
+id: 130
+name: Revavroom ex
+expansion: SFA
+collection_no: '15'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 280
+type: LIGHTNING
+weakness:
+- FIGHTING
+resistance: null
+retreat: 1
+previous_stage: Varoom
+species: null
+rule: Pokémon ex
+rule_box: Pokémon ex
+category_tag: Tera(Lightning)
+attacks:
+- id: accelerator_flash
+  name: Accelerator Flash
+  cost:
+  - type: METAL
+    count: 1
+  effects:
+  - type: CONDITIONAL
+    text: If this Pokémon moved from your Bench to the Active Spot this turn, this
+      attack does 120 more damage.
+    condition:
+      type: TEXT
+      text: this Pokémon moved from your Bench to the Active Spot this turn
+    then:
+    - text: this attack does 120 more damage.
+      type: DAMAGE
+    else: []
+  base_damage: 20
+  damage_text: '20'
+- id: shattering_speed
+  name: Shattering Speed
+  cost:
+  - type: METAL
+    count: 3
+  effects:
+  - text: Discard this Pokémon and all attached cards.
+    type: DISCARD
+  base_damage: 250
+  damage_text: '250'
+effects:
+- text: As long as this Pokémon is on your Bench, prevent all damage done to this
+    Pokémon by attacks (both yours and your opponent’s).
+  type: PREVENT
+  name: Tera

@@ -1,0 +1,40 @@
+id: 301
+name: Shelgon
+expansion: JTG
+collection_no: '113'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 100
+type: DRAGON
+weakness: null
+resistance: null
+retreat: 2
+previous_stage: Bagon
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: guard_press
+  name: Guard Press
+  cost:
+  - type: COLORLESS
+    count: 2
+  effects:
+  - text: During your opponent’s next turn, this Pokémon takes 30 less damage from
+      attacks (after applying Weakness and Resistance).
+    type: MODIFIER
+  base_damage: 30
+  damage_text: '30'
+- id: heavy_impact
+  name: Heavy Impact
+  cost:
+  - type: FIRE
+    count: 1
+  - type: WATER
+    count: 1
+  - type: COLORLESS
+    count: 1
+  effects: []
+  base_damage: 80
+  damage_text: '80'

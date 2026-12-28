@@ -1,0 +1,35 @@
+id: 1283
+name: Fennekin
+expansion: CRI
+collection_no: '11'
+stage: BASIC
+category: Basic Pokémon
+hp: 70
+type: FIRE
+weakness:
+- WATER
+resistance: null
+retreat: 1
+previous_stage: null
+species: Fox
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: call_for_family
+  name: Call for Family
+  cost:
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: Search your deck for up to 2 Basic Pokémon and put them onto your Bench.
+      Then, shuffle your deck.
+    type: SEARCH
+- id: steady_firebreathing
+  name: Steady Firebreathing
+  cost:
+  - type: FIRE
+    count: 1
+  effects: []
+  base_damage: 10
+  damage_text: '10'

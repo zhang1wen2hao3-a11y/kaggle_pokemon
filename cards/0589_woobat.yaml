@@ -1,0 +1,27 @@
+id: 589
+name: Woobat
+expansion: WHT
+collection_no: '36'
+stage: BASIC
+category: Basic Pokémon
+hp: 60
+type: PSYCHIC
+weakness:
+- LIGHTNING
+resistance:
+- FIGHTING
+retreat: 1
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: heart_stamp
+  name: Heart Stamp
+  cost:
+  - type: COLORLESS
+    count: 1
+  effects: []
+  base_damage: 10
+  damage_text: '10'

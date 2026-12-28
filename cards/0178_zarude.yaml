@@ -1,0 +1,42 @@
+id: 178
+name: Zarude
+expansion: SSP
+collection_no: '11'
+stage: BASIC
+category: Basic Pokémon
+hp: 120
+type: GRASS
+weakness:
+- FIRE
+resistance: null
+retreat: 1
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: leaf_drain
+  name: Leaf Drain
+  cost:
+  - type: GRASS
+    count: 1
+  effects:
+  - text: Heal 20 damage from this Pokémon.
+    type: HEAL
+    heal_count: 20
+  base_damage: 20
+  damage_text: '20'
+- id: jungle_whip
+  name: Jungle Whip
+  cost:
+  - type: GRASS
+    count: 2
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: You may put all Energy attached to this Pokémon into your hand to have this
+      attack do 80 more damage.
+    type: DAMAGE
+  base_damage: 80
+  damage_text: '80'

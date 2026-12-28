@@ -1,0 +1,39 @@
+id: 358
+name: Hearthflame Mask Ogerpon
+expansion: DRI
+collection_no: '44'
+stage: BASIC
+category: Basic Pokémon
+hp: 110
+type: FIRE
+weakness:
+- WATER
+resistance: null
+retreat: 1
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: fire_kagura
+  name: Fire Kagura
+  cost:
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: Search your deck for a Basic {R} Energy card and attach it to 1 of your
+      Pokémon. Then, shuffle your deck.
+    type: SEARCH
+- id: searing_flame
+  name: Searing Flame
+  cost:
+  - type: FIRE
+    count: 2
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: Your opponent’s Active Pokémon is now Burned.
+    type: STATUS
+  base_damage: 80
+  damage_text: '80'

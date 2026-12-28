@@ -1,0 +1,40 @@
+id: 1373
+name: Jynx
+expansion: PBL
+collection_no: '32'
+stage: BASIC
+category: Basic Pokémon
+hp: 100
+type: PSYCHIC
+weakness:
+- DARKNESS
+resistance:
+- FIGHTING
+retreat: 1
+previous_stage: null
+species: Human Shape
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: intense_kiss
+  name: Intense Kiss
+  cost:
+  - type: PSYCHIC
+    count: 1
+  effects:
+  - text: At the end of your opponent’s next turn, discard the Defending Pokémon and
+      all attached cards.
+    type: DISCARD
+- id: psy_bolt
+  name: Psy Bolt
+  cost:
+  - type: PSYCHIC
+    count: 1
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: Flip a coin. If heads, your opponent’s Active Pokémon is now Paralyzed.
+    type: COIN_FLIP
+  base_damage: 50
+  damage_text: '50'

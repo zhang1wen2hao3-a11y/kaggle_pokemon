@@ -1,0 +1,37 @@
+id: 290
+name: Tyranitar
+expansion: JTG
+collection_no: '95'
+stage: STAGE_2
+category: Stage 2 Pokémon
+hp: 190
+type: DARKNESS
+weakness:
+- GRASS
+resistance: null
+retreat: 3
+previous_stage: Pupitar
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: cracking_stomp
+  name: Cracking Stomp
+  cost:
+  - type: DARKNESS
+    count: 1
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: Discard the top 2 cards of your opponent’s deck.
+    type: DISCARD
+  base_damage: 150
+  damage_text: '150'
+abilities:
+- id: daunting_gaze
+  name: Daunting Gaze
+  effects:
+  - text: As long as this Pokémon is in the Active Spot, your opponent can’t play
+      any Item cards from their hand.
+    type: RESTRICTION

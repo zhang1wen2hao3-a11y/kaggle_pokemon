@@ -1,0 +1,26 @@
+id: 535
+name: Venipede
+expansion: BLK
+collection_no: '54'
+stage: BASIC
+category: Basic Pokémon
+hp: 80
+type: DARKNESS
+weakness:
+- FIGHTING
+resistance: null
+retreat: 3
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: poison_spray
+  name: Poison Spray
+  cost:
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: Your opponent’s Active Pokémon is now Poisoned.
+    type: STATUS

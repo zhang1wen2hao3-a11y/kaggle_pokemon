@@ -1,0 +1,36 @@
+id: 104
+name: Froslass
+expansion: TWM
+collection_no: '53'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 90
+type: WATER
+weakness:
+- METAL
+resistance: null
+retreat: 1
+previous_stage: Snorunt
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: frost_smash
+  name: Frost Smash
+  cost:
+  - type: WATER
+    count: 1
+  - type: COLORLESS
+    count: 1
+  effects: []
+  base_damage: 60
+  damage_text: '60'
+abilities:
+- id: freezing_shroud
+  name: Freezing Shroud
+  effects:
+  - text: During Pokémon Checkup, put 1 damage counter on each Pokémon that has an
+      Ability (both yours and your opponent’s), except any Froslass.
+    type: DAMAGE
+    damage_value: 1

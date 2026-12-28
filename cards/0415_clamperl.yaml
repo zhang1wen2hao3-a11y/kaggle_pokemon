@@ -1,0 +1,29 @@
+id: 415
+name: Clamperl
+expansion: DRI
+collection_no: '54'
+stage: BASIC
+category: Basic Pokémon
+hp: 60
+type: WATER
+weakness:
+- LIGHTNING
+resistance: null
+retreat: 2
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: shell_press
+  name: Shell Press
+  cost:
+  - type: WATER
+    count: 1
+  effects:
+  - text: During your opponent’s next turn, this Pokémon takes 10 less damage from
+      attacks (after applying Weakness and Resistance).
+    type: MODIFIER
+  base_damage: 10
+  damage_text: '10'

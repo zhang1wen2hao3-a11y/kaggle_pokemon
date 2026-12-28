@@ -1,0 +1,34 @@
+id: 293
+name: N’s Zoroark ex
+expansion: JTG
+collection_no: '98'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 280
+type: DARKNESS
+weakness:
+- GRASS
+resistance: null
+retreat: 2
+previous_stage: N’s Zorua
+species: null
+rule: Pokémon ex
+rule_box: Pokémon ex
+category_tag: Trainer's Pokémon(N)
+attacks:
+- id: night_joker
+  name: Night Joker
+  cost:
+  - type: DARKNESS
+    count: 2
+  effects:
+  - text: Choose 1 of your Benched N’s Pokémon’s attacks and use it as this attack.
+    type: CHOICE
+abilities:
+- id: trade
+  name: Trade
+  effects:
+  - text: You must discard a card from your hand in order to use this Ability. Once
+      during your turn, you may draw 2 cards.
+    type: DISCARD
+    draw_count: 2

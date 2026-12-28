@@ -1,0 +1,45 @@
+id: 780
+name: Vileplume
+expansion: PFL
+collection_no: '3'
+stage: STAGE_2
+category: Stage 2 Pokémon
+hp: 150
+type: GRASS
+weakness:
+- FIRE
+resistance: null
+retreat: 2
+previous_stage: Gloom
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: pollen_bomb
+  name: Pollen Bomb
+  cost:
+  - type: GRASS
+    count: 1
+  effects:
+  - text: Your opponent’s Active Pokémon is now Asleep and Poisoned.
+    type: STATUS
+  base_damage: 30
+  damage_text: '30'
+- id: lively_flower
+  name: Lively Flower
+  cost:
+  - type: GRASS
+    count: 1
+  effects:
+  - type: CONDITIONAL
+    text: If this Pokémon was healed during this turn, this attack does 120 more damage.
+    condition:
+      type: TEXT
+      text: this Pokémon was healed during this turn
+    then:
+    - text: this attack does 120 more damage.
+      type: DAMAGE
+    else: []
+  base_damage: 60
+  damage_text: '60'

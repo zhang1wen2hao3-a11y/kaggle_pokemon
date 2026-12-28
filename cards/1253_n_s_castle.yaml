@@ -1,0 +1,19 @@
+id: 1253
+name: N’s Castle
+expansion: JTG
+collection_no: '152'
+stage: STADIUM
+category: Stadium
+hp: null
+type: null
+weakness: null
+resistance: null
+retreat: null
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+effects:
+- text: N’s Pokémon in play (both yours and your opponent’s) have no Retreat Cost.
+  type: MODIFIER

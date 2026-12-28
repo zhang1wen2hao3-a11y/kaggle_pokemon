@@ -1,0 +1,21 @@
+id: 1421
+name: AZ’s Tranquility
+expansion: CRI
+collection_no: '76'
+stage: SUPPORTER
+category: Supporter
+hp: null
+type: null
+weakness: null
+resistance: null
+retreat: null
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+effects:
+- text: Switch your Active Pokémon with 1 of your Benched Pokémon. If you moved a
+    Pokémon {ex} to your Bench in this way, heal 80 damage from that Pokémon.
+  type: HEAL
+  heal_count: 80

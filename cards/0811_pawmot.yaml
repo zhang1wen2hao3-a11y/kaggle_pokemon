@@ -1,0 +1,30 @@
+id: 811
+name: Pawmot
+expansion: PFL
+collection_no: '34'
+stage: STAGE_2
+category: Stage 2 Pokémon
+hp: 140
+type: LIGHTNING
+weakness:
+- FIGHTING
+resistance: null
+retreat: 1
+previous_stage: Pawmo
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: voltaic_fist
+  name: Voltaic Fist
+  cost:
+  - type: LIGHTNING
+    count: 2
+  effects:
+  - text: You may have this Pokémon also do 60 damage to itself and make your opponent’s
+      Active Pokémon Paralyzed.
+    type: DAMAGE
+    damage_value: 60
+  base_damage: 130
+  damage_text: '130'

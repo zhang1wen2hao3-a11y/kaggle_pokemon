@@ -1,0 +1,26 @@
+id: 408
+name: Team Rocket's Houndour
+expansion: DRI
+collection_no: '37'
+stage: BASIC
+category: Basic Pokémon
+hp: 70
+type: FIRE
+weakness:
+- WATER
+resistance: null
+retreat: 1
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: Trainer's Pokémon(Team Rocket)
+attacks:
+- id: steady_firebreathing
+  name: Steady Firebreathing
+  cost:
+  - type: FIRE
+    count: 1
+  effects: []
+  base_damage: 20
+  damage_text: '20'

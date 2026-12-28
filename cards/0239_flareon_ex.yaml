@@ -1,0 +1,50 @@
+id: 239
+name: Flareon ex
+expansion: PRE
+collection_no: '14'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 270
+type: FIRE
+weakness:
+- WATER
+resistance: null
+retreat: 2
+previous_stage: Eevee
+species: null
+rule: Pokémon ex
+rule_box: Pokémon ex
+category_tag: Tera(Stellar)
+attacks:
+- id: burning_charge
+  name: Burning Charge
+  cost:
+  - type: FIRE
+    count: 1
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: Search your deck for up to 2 Basic Energy cards and attach them to 1 of
+      your Pokémon. Then, shuffle your deck.
+    type: SEARCH
+  base_damage: 130
+  damage_text: '130'
+- id: carnelian
+  name: Carnelian
+  cost:
+  - type: FIRE
+    count: 1
+  - type: WATER
+    count: 1
+  - type: LIGHTNING
+    count: 1
+  effects:
+  - text: During your next turn, this Pokémon can’t use attacks.
+    type: RESTRICTION
+  base_damage: 280
+  damage_text: '280'
+effects:
+- text: As long as this Pokémon is on your Bench, prevent all damage done to this
+    Pokémon by attacks (both yours and your opponent’s).
+  type: PREVENT
+  name: Tera

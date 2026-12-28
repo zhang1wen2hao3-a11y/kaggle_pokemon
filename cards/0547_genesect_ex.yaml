@@ -1,0 +1,39 @@
+id: 547
+name: Genesect ex
+expansion: BLK
+collection_no: '67'
+stage: BASIC
+category: Basic Pokémon
+hp: 220
+type: METAL
+weakness:
+- FIRE
+resistance:
+- GRASS
+retreat: 2
+previous_stage: null
+species: null
+rule: Pokémon ex
+rule_box: Pokémon ex
+category_tag: null
+attacks:
+- id: protect_charge
+  name: Protect Charge
+  cost:
+  - type: METAL
+    count: 2
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: During your opponent’s next turn, this Pokémon takes 30 less damage from
+      attacks (after applying Weakness and Resistance).
+    type: MODIFIER
+  base_damage: 150
+  damage_text: '150'
+abilities:
+- id: metallic_signal
+  name: Metallic Signal
+  effects:
+  - text: Once during your turn, you may search your deck for up to 2 Evolution {M}
+      Pokémon, reveal them, and put them into your hand. Then, shuffle your deck.
+    type: SEARCH

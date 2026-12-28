@@ -1,0 +1,26 @@
+id: 853
+name: Cascoon
+expansion: ASC
+collection_no: '14'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 90
+type: GRASS
+weakness:
+- FIRE
+resistance: null
+retreat: 3
+previous_stage: Wurmple
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: trading_places
+  name: Trading Places
+  cost:
+  - type: GRASS
+    count: 1
+  effects:
+  - text: Switch this Pokémon with 1 of your Benched Pokémon.
+    type: SWITCH

@@ -1,0 +1,28 @@
+id: 360
+name: Misty's Staryu
+expansion: DRI
+collection_no: '46'
+stage: BASIC
+category: Basic Pokémon
+hp: 70
+type: WATER
+weakness:
+- LIGHTNING
+resistance: null
+retreat: 1
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: Trainer's Pokémon(Misty)
+attacks:
+- id: bubble_beam
+  name: Bubble Beam
+  cost:
+  - type: WATER
+    count: 1
+  effects:
+  - text: Flip a coin. If heads, your opponent’s Active Pokémon is now Paralyzed.
+    type: COIN_FLIP
+  base_damage: 20
+  damage_text: '20'

@@ -1,0 +1,30 @@
+id: 931
+name: Pignite
+expansion: ASC
+collection_no: '30'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 110
+type: FIRE
+weakness:
+- WATER
+resistance: null
+retreat: 3
+previous_stage: Tepig
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: super_singe
+  name: Super Singe
+  cost:
+  - type: FIRE
+    count: 2
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: Your opponent’s Active Pokémon is now Burned.
+    type: STATUS
+  base_damage: 70
+  damage_text: '70'

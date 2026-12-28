@@ -1,0 +1,31 @@
+id: 790
+name: Mega Charizard X ex
+expansion: PFL
+collection_no: '13'
+stage: STAGE_2
+category: Stage 2 Pokémon
+hp: 360
+type: FIRE
+weakness:
+- WATER
+resistance: null
+retreat: 2
+previous_stage: Charmeleon
+species: null
+rule: Mega Pokémon ex
+rule_box: Mega Pokémon ex
+category_tag: null
+attacks:
+- id: inferno_x
+  name: Inferno X
+  cost:
+  - type: FIRE
+    count: 2
+  effects:
+  - text: Discard any amount of {R} Energy from among your Pokémon, and this attack
+      does 90 damage for each card you discarded in this way.
+    type: DAMAGE
+    damage_value: 90
+  base_damage: 90
+  damage_modifier: ×
+  damage_text: 90×

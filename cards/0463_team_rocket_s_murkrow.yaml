@@ -1,0 +1,41 @@
+id: 463
+name: Team Rocket's Murkrow
+expansion: DRI
+collection_no: '127'
+stage: BASIC
+category: Basic Pokémon
+hp: 80
+type: DARKNESS
+weakness:
+- LIGHTNING
+resistance:
+- FIGHTING
+retreat: 1
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: Trainer's Pokémon(Team Rocket)
+attacks:
+- id: deceit
+  name: Deceit
+  cost:
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: Search your deck for a Supporter card, reveal it, and put it into your hand.
+      Then, shuffle your deck.
+    type: SEARCH
+- id: torment
+  name: Torment
+  cost:
+  - type: DARKNESS
+    count: 1
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: Choose 1 of your opponent’s Active Pokémon’s attacks. During your opponent’s
+      next turn, that Pokémon can’t use that attack.
+    type: RESTRICTION
+  base_damage: 30
+  damage_text: '30'

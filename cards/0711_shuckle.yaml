@@ -1,0 +1,36 @@
+id: 711
+name: Shuckle
+expansion: MEG
+collection_no: '11'
+stage: BASIC
+category: Basic Pokémon
+hp: 80
+type: GRASS
+weakness:
+- FIRE
+resistance: null
+retreat: 1
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: rollout
+  name: Rollout
+  cost:
+  - type: GRASS
+    count: 1
+  - type: COLORLESS
+    count: 1
+  effects: []
+  base_damage: 30
+  damage_text: '30'
+abilities:
+- id: fermented_juice
+  name: Fermented Juice
+  effects:
+  - text: Once during your turn, if this Pokémon has any {G} Energy attached, you
+      may use this Ability. Heal 30 damage from 1 of your Pokémon.
+    type: HEAL
+    heal_count: 30

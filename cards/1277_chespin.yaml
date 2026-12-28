@@ -1,0 +1,34 @@
+id: 1277
+name: Chespin
+expansion: CRI
+collection_no: '5'
+stage: BASIC
+category: Basic Pokémon
+hp: 70
+type: GRASS
+weakness:
+- FIRE
+resistance: null
+retreat: 2
+previous_stage: null
+species: Spiny Nut
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: beat
+  name: Beat
+  cost:
+  - type: GRASS
+    count: 1
+  effects: []
+  base_damage: 10
+  damage_text: '10'
+- id: spike_sting
+  name: Spike Sting
+  cost:
+  - type: GRASS
+    count: 2
+  effects: []
+  base_damage: 30
+  damage_text: '30'

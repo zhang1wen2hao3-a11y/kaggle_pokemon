@@ -1,0 +1,26 @@
+id: 823
+name: Vibrava
+expansion: PFL
+collection_no: '52'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 90
+type: FIGHTING
+weakness:
+- GRASS
+resistance: null
+retreat: 1
+previous_stage: Trapinch
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: super_vibration
+  name: Super Vibration
+  cost:
+  - type: FIGHTING
+    count: 2
+  effects: []
+  base_damage: 60
+  damage_text: '60'

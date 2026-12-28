@@ -1,0 +1,42 @@
+id: 1289
+name: Octillery
+expansion: CRI
+collection_no: '17'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 110
+type: WATER
+weakness:
+- LIGHTNING
+resistance: null
+retreat: 2
+previous_stage: Remoraid
+species: Jet
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: jet_of_ink
+  name: Jet of Ink
+  cost:
+  - type: WATER
+    count: 1
+  effects:
+  - text: During your opponent’s next turn, if the Defending Pokémon tries to use
+      an attack, your opponent flips 2 coins. If either of them is tails, that attack
+      doesn’t happen.
+    type: COIN_FLIP
+  base_damage: 30
+  damage_text: '30'
+- id: tantrum
+  name: Tantrum
+  cost:
+  - type: WATER
+    count: 1
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: This Pokémon is now Confused.
+    type: STATUS
+  base_damage: 120
+  damage_text: '120'

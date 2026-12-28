@@ -1,0 +1,35 @@
+id: 803
+name: Suicune
+expansion: PFL
+collection_no: '26'
+stage: BASIC
+category: Basic Pokémon
+hp: 130
+type: WATER
+weakness:
+- LIGHTNING
+resistance: null
+retreat: 2
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: crystal_fall
+  name: Crystal Fall
+  cost:
+  - type: WATER
+    count: 2
+  effects:
+  - type: CONDITIONAL
+    text: If you have at least 4 {W} Energy in play, this attack does 90 more damage.
+    condition:
+      type: TEXT
+      text: you have at least 4 {W} Energy in play
+    then:
+    - text: this attack does 90 more damage.
+      type: DAMAGE
+    else: []
+  base_damage: 30
+  damage_text: '30'

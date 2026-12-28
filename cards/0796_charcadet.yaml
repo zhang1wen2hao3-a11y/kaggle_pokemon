@@ -1,0 +1,35 @@
+id: 796
+name: Charcadet
+expansion: PFL
+collection_no: '19'
+stage: BASIC
+category: Basic Pokémon
+hp: 70
+type: FIRE
+weakness:
+- WATER
+resistance: null
+retreat: 2
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: gather_strength
+  name: Gather Strength
+  cost:
+  - type: FIRE
+    count: 1
+  effects:
+  - text: Search your deck for up to 2 Basic Energy cards, reveal them, and put them
+      into your hand. Then, shuffle your deck.
+    type: SEARCH
+- id: chop
+  name: Chop
+  cost:
+  - type: FIRE
+    count: 1
+  effects: []
+  base_damage: 10
+  damage_text: '10'

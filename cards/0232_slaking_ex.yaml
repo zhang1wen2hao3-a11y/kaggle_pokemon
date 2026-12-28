@@ -1,0 +1,42 @@
+id: 232
+name: Slaking ex
+expansion: SSP
+collection_no: '147'
+stage: STAGE_2
+category: Stage 2 Pokémon
+hp: 340
+type: COLORLESS
+weakness:
+- FIGHTING
+resistance: null
+retreat: 4
+previous_stage: Vigoroth
+species: null
+rule: Pokémon ex
+rule_box: Pokémon ex
+category_tag: null
+attacks:
+- id: great_swing
+  name: Great Swing
+  cost:
+  - type: COLORLESS
+    count: 2
+  effects:
+  - text: Discard an Energy from this Pokémon.
+    type: DISCARD
+  base_damage: 280
+  damage_text: '280'
+abilities:
+- id: born_to_slack
+  name: Born to Slack
+  effects:
+  - type: CONDITIONAL
+    text: If your opponent has no Pokémon {ex} or Pokémon {V} in play, this Pokémon
+      can’t attack.
+    condition:
+      type: TEXT
+      text: your opponent has no Pokémon {ex} or Pokémon {V} in play
+    then:
+    - text: this Pokémon can’t attack.
+      type: RESTRICTION
+    else: []

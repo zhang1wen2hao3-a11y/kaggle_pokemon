@@ -1,0 +1,32 @@
+id: 417
+name: Gorebyss
+expansion: DRI
+collection_no: '56'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 90
+type: WATER
+weakness:
+- LIGHTNING
+resistance: null
+retreat: 1
+previous_stage: Clamperl
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: crescendo_wave
+  name: Crescendo Wave
+  cost:
+  - type: WATER
+    count: 1
+  effects:
+  - text: This attack does 30 damage for each {W} Energy attached to this Pokémon.
+      Before doing damage, you may attach any number of Basic {W} Energy cards from
+      your hand to this Pokémon.
+    type: DAMAGE
+    damage_value: 30
+  base_damage: 30
+  damage_modifier: ×
+  damage_text: 30×

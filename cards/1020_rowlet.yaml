@@ -1,0 +1,35 @@
+id: 1020
+name: Rowlet
+expansion: POR
+collection_no: '10'
+stage: BASIC
+category: Basic Pokémon
+hp: 80
+type: GRASS
+weakness:
+- FIRE
+resistance: null
+retreat: 2
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: find_a_friend
+  name: Find a Friend
+  cost:
+  - type: GRASS
+    count: 1
+  effects:
+  - text: Search your deck for a Pokémon, reveal it, and put it into your hand. Then,
+      shuffle your deck.
+    type: SEARCH
+- id: tackle
+  name: Tackle
+  cost:
+  - type: COLORLESS
+    count: 3
+  effects: []
+  base_damage: 30
+  damage_text: '30'

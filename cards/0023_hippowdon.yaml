@@ -1,0 +1,41 @@
+id: 23
+name: Hippowdon
+expansion: DRI
+collection_no: '106'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 160
+type: FIGHTING
+weakness:
+- GRASS
+resistance: null
+retreat: 4
+previous_stage: Hippopotas
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: ram
+  name: Ram
+  cost:
+  - type: FIGHTING
+    count: 2
+  effects: []
+  base_damage: 60
+  damage_text: '60'
+- id: super_sandstorm
+  name: Super Sandstorm
+  cost:
+  - type: FIGHTING
+    count: 2
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: This attack also does 40 damage to each Benched Pokémon that has any damage
+      counters on it (both yours and your opponent’s). (Don’t apply Weakness and Resistance
+      for Benched Pokémon.)
+    type: DAMAGE
+    damage_value: 40
+  base_damage: 150
+  damage_text: '150'

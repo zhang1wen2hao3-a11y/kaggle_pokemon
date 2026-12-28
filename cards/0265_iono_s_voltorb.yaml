@@ -1,0 +1,29 @@
+id: 265
+name: Iono’s Voltorb
+expansion: JTG
+collection_no: '47'
+stage: BASIC
+category: Basic Pokémon
+hp: 70
+type: LIGHTNING
+weakness:
+- FIGHTING
+resistance: null
+retreat: 1
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: Trainer's Pokémon(Iono)
+attacks:
+- id: voltaic_chain
+  name: Voltaic Chain
+  cost:
+  - type: COLORLESS
+    count: 2
+  effects:
+  - text: This attack does 20 more damage for each {L} Energy attached to all of your
+      Iono’s Pokémon.
+    type: DAMAGE
+  base_damage: 20
+  damage_text: '20'

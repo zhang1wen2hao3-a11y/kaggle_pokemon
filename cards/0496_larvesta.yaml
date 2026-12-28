@@ -1,0 +1,29 @@
+id: 496
+name: Larvesta
+expansion: BLK
+collection_no: '15'
+stage: BASIC
+category: Basic Pokémon
+hp: 60
+type: FIRE
+weakness:
+- WATER
+resistance: null
+retreat: 1
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: peck_off
+  name: Peck Off
+  cost:
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: Before doing damage, discard all Pokémon Tools from your opponent’s Active
+      Pokémon.
+    type: DISCARD
+  base_damage: 10
+  damage_text: '10'

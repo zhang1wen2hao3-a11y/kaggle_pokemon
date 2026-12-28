@@ -1,0 +1,35 @@
+id: 710
+name: Meganium
+expansion: MEG
+collection_no: '10'
+stage: STAGE_2
+category: Stage 2 Pokémon
+hp: 160
+type: GRASS
+weakness:
+- FIRE
+resistance: null
+retreat: 2
+previous_stage: Bayleef
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: solar_beam
+  name: Solar Beam
+  cost:
+  - type: GRASS
+    count: 2
+  - type: COLORLESS
+    count: 2
+  effects: []
+  base_damage: 140
+  damage_text: '140'
+abilities:
+- id: wild_growth
+  name: Wild Growth
+  effects:
+  - text: Each Basic {G} Energy attached to all of your Pokémon provides {G}{G} Energy.
+      The effect of Wild Growth doesn’t stack.
+    type: ATTACH

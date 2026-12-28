@@ -1,0 +1,28 @@
+id: 284
+name: Larvitar
+expansion: JTG
+collection_no: '80'
+stage: BASIC
+category: Basic Pokémon
+hp: 70
+type: FIGHTING
+weakness:
+- GRASS
+resistance: null
+retreat: 1
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: crunch
+  name: Crunch
+  cost:
+  - type: COLORLESS
+    count: 2
+  effects:
+  - text: Flip a coin. If heads, discard an Energy from your opponent’s Active Pokémon.
+    type: COIN_FLIP
+  base_damage: 20
+  damage_text: '20'

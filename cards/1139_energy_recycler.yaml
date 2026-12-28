@@ -1,0 +1,19 @@
+id: 1139
+name: Energy Recycler
+expansion: DRI
+collection_no: '164'
+stage: ITEM
+category: Item
+hp: null
+type: null
+weakness: null
+resistance: null
+retreat: null
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+effects:
+- text: Shuffle up to 5 Basic Energy cards from your discard pile into your deck.
+  type: DISCARD

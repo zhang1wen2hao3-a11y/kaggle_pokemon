@@ -1,0 +1,40 @@
+id: 85
+name: Beldum
+expansion: TEF
+collection_no: '113'
+stage: BASIC
+category: Basic Pokémon
+hp: 70
+type: METAL
+weakness:
+- FIRE
+resistance:
+- GRASS
+retreat: 1
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: dig_claws
+  name: Dig Claws
+  cost:
+  - type: METAL
+    count: 1
+  effects: []
+  base_damage: 10
+  damage_text: '10'
+- id: iron_tackle
+  name: Iron Tackle
+  cost:
+  - type: METAL
+    count: 1
+  - type: COLORLESS
+    count: 2
+  effects:
+  - text: This Pokémon also does 10 damage to itself.
+    type: DAMAGE
+    damage_value: 10
+  base_damage: 50
+  damage_text: '50'

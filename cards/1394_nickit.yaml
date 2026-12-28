@@ -1,0 +1,36 @@
+id: 1394
+name: Nickit
+expansion: PBL
+collection_no: '53'
+stage: BASIC
+category: Basic Pokémon
+hp: 70
+type: DARKNESS
+weakness:
+- GRASS
+resistance: null
+retreat: 1
+previous_stage: null
+species: Fox
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: gnaw
+  name: Gnaw
+  cost:
+  - type: DARKNESS
+    count: 1
+  effects: []
+  base_damage: 10
+  damage_text: '10'
+- id: rear_kick
+  name: Rear Kick
+  cost:
+  - type: DARKNESS
+    count: 1
+  - type: COLORLESS
+    count: 1
+  effects: []
+  base_damage: 30
+  damage_text: '30'

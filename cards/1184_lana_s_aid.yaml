@@ -1,0 +1,21 @@
+id: 1184
+name: Lana’s Aid
+expansion: TWM
+collection_no: '155'
+stage: SUPPORTER
+category: Supporter
+hp: null
+type: null
+weakness: null
+resistance: null
+retreat: null
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+effects:
+- text: Put up to 3 in any combination of Pokémon that don’t have a Rule Box and Basic
+    Energy cards from your discard pile into your hand. (Pokémon {ex}, Pokémon {V},
+    etc. have Rule Boxes.)
+  type: DISCARD

@@ -1,0 +1,37 @@
+id: 633
+name: Braviary
+expansion: BLK
+collection_no: '78'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 140
+type: COLORLESS
+weakness:
+- LIGHTNING
+resistance:
+- FIGHTING
+retreat: 1
+previous_stage: Rufflet
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: aerial_ace
+  name: Aerial Ace
+  cost:
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: Flip a coin. If heads, this attack does 40 more damage.
+    type: COIN_FLIP
+  base_damage: 40
+  damage_text: '40'
+- id: speed_wing
+  name: Speed Wing
+  cost:
+  - type: COLORLESS
+    count: 4
+  effects: []
+  base_damage: 130
+  damage_text: '130'

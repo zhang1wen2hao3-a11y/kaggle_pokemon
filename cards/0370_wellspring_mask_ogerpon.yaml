@@ -1,0 +1,40 @@
+id: 370
+name: Wellspring Mask Ogerpon
+expansion: DRI
+collection_no: '67'
+stage: BASIC
+category: Basic Pokémon
+hp: 110
+type: WATER
+weakness:
+- LIGHTNING
+resistance: null
+retreat: 1
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: water_kagura
+  name: Water Kagura
+  cost:
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: Search your deck for a Basic {W} Energy card and attach it to 1 of your
+      Pokémon. Then, shuffle your deck.
+    type: SEARCH
+- id: bubble_drain
+  name: Bubble Drain
+  cost:
+  - type: WATER
+    count: 2
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: Heal 30 damage from this Pokémon.
+    type: HEAL
+    heal_count: 30
+  base_damage: 100
+  damage_text: '100'

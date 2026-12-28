@@ -1,0 +1,41 @@
+id: 507
+name: Beartic
+expansion: BLK
+collection_no: '26'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 150
+type: WATER
+weakness:
+- METAL
+resistance: null
+retreat: 3
+previous_stage: Cubchoo
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: continuous_headbutt
+  name: Continuous Headbutt
+  cost:
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: Flip a coin until you get tails. This attack does 50 damage for each heads.
+    type: COIN_FLIP
+  base_damage: 50
+  damage_modifier: ×
+  damage_text: 50×
+- id: sheer_cold
+  name: Sheer Cold
+  cost:
+  - type: WATER
+    count: 3
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: During your opponent’s next turn, the Defending Pokémon can’t use attacks.
+    type: RESTRICTION
+  base_damage: 150
+  damage_text: '150'

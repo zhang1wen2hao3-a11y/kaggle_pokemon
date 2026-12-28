@@ -1,0 +1,39 @@
+id: 354
+name: Ethan's Typhlosion
+expansion: DRI
+collection_no: '34'
+stage: STAGE_2
+category: Stage 2 Pokémon
+hp: 170
+type: FIRE
+weakness:
+- WATER
+resistance: null
+retreat: 2
+previous_stage: Ethan's Quilava
+species: null
+rule: null
+rule_box: null
+category_tag: Trainer's Pokémon(Ethan)
+attacks:
+- id: buddy_blast
+  name: Buddy Blast
+  cost:
+  - type: FIRE
+    count: 1
+  effects:
+  - text: This attack does 60 more damage for each Ethan’s Adventure card in your
+      discard pile.
+    type: DAMAGE
+  base_damage: 40
+  damage_text: '40'
+- id: steam_artillery
+  name: Steam Artillery
+  cost:
+  - type: FIRE
+    count: 2
+  - type: COLORLESS
+    count: 1
+  effects: []
+  base_damage: 160
+  damage_text: '160'

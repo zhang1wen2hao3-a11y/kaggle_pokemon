@@ -1,0 +1,20 @@
+id: 1142
+name: Fighting Gong
+expansion: MEG
+collection_no: '116'
+stage: ITEM
+category: Item
+hp: null
+type: null
+weakness: null
+resistance: null
+retreat: null
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+effects:
+- text: Search your deck for a Basic {F} Energy card or a Basic {F} Pokémon, reveal
+    it, and put it into your hand. Then, shuffle your deck.
+  type: SEARCH

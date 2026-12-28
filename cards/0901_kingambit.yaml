@@ -1,0 +1,38 @@
+id: 901
+name: Kingambit
+expansion: ASC
+collection_no: '148'
+stage: STAGE_2
+category: Stage 2 Pokémon
+hp: 170
+type: METAL
+weakness:
+- FIRE
+resistance:
+- GRASS
+retreat: 3
+previous_stage: Bisharp
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: double_edged_slash
+  name: Double-Edged Slash
+  cost:
+  - type: METAL
+    count: 2
+  effects:
+  - text: This Pokémon also does 50 damage to itself.
+    type: DAMAGE
+    damage_value: 50
+  base_damage: 180
+  damage_text: '180'
+abilities:
+- id: supreme_overlord
+  name: Supreme Overlord
+  effects:
+  - text: Attacks used by this Pokémon do 30 more damage to your opponent’s Active
+      Pokémon for each Prize card your opponent has taken (before applying Weakness
+      and Resistance).
+    type: DAMAGE

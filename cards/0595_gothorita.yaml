@@ -1,0 +1,38 @@
+id: 595
+name: Gothorita
+expansion: WHT
+collection_no: '42'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 90
+type: PSYCHIC
+weakness:
+- DARKNESS
+resistance:
+- FIGHTING
+retreat: 1
+previous_stage: Gothita
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: fortunate_eye
+  name: Fortunate Eye
+  cost:
+  - type: PSYCHIC
+    count: 1
+  effects:
+  - text: Look at the top 5 cards of your opponent’s deck and put them back in any
+      order.
+    type: LOOK
+- id: psyshot
+  name: Psyshot
+  cost:
+  - type: PSYCHIC
+    count: 1
+  - type: COLORLESS
+    count: 1
+  effects: []
+  base_damage: 40
+  damage_text: '40'

@@ -1,0 +1,39 @@
+id: 82
+name: Excadrill
+expansion: TEF
+collection_no: '86'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 130
+type: FIGHTING
+weakness:
+- GRASS
+resistance: null
+retreat: 2
+previous_stage: Drilbur
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: mud_shot
+  name: Mud Shot
+  cost:
+  - type: COLORLESS
+    count: 1
+  effects: []
+  base_damage: 20
+  damage_text: '20'
+- id: wild_tackle
+  name: Wild Tackle
+  cost:
+  - type: FIGHTING
+    count: 2
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: This Pokémon also does 50 damage to itself.
+    type: DAMAGE
+    damage_value: 50
+  base_damage: 180
+  damage_text: '180'

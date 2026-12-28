@@ -1,0 +1,31 @@
+id: 989
+name: Bronzor
+expansion: SSP
+collection_no: '126'
+stage: BASIC
+category: Basic Pokémon
+hp: 60
+type: METAL
+weakness:
+- FIRE
+resistance:
+- GRASS
+retreat: 1
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: shield_attack
+  name: Shield Attack
+  cost:
+  - type: METAL
+    count: 1
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: Flip a coin. If heads, this attack does 20 more damage.
+    type: COIN_FLIP
+  base_damage: 20
+  damage_text: '20'

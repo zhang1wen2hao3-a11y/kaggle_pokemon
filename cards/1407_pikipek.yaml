@@ -1,0 +1,30 @@
+id: 1407
+name: Pikipek
+expansion: PBL
+collection_no: '66'
+stage: BASIC
+category: Basic Pokémon
+hp: 70
+type: COLORLESS
+weakness:
+- LIGHTNING
+resistance:
+- FIGHTING
+retreat: 1
+previous_stage: null
+species: Woodpecker
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: double_stab
+  name: Double Stab
+  cost:
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: Flip 2 coins. This attack does 10 damage for each heads.
+    type: COIN_FLIP
+  base_damage: 10
+  damage_modifier: ×
+  damage_text: 10×

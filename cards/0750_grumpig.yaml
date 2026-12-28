@@ -1,0 +1,38 @@
+id: 750
+name: Grumpig
+expansion: MEG
+collection_no: '63'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 120
+type: PSYCHIC
+weakness:
+- DARKNESS
+resistance:
+- FIGHTING
+retreat: 2
+previous_stage: Spoink
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: psychic_sphere
+  name: Psychic Sphere
+  cost:
+  - type: PSYCHIC
+    count: 1
+  - type: COLORLESS
+    count: 2
+  effects: []
+  base_damage: 60
+  damage_text: '60'
+abilities:
+- id: energized_steps
+  name: Energized Steps
+  effects:
+  - text: Once during your turn, when you play this Pokémon from your hand to evolve
+      1 of your Pokémon, you may use this Ability. Look at the top 4 cards of your
+      deck and attach any number of Basic Energy cards you find there to your Pokémon
+      in any way you like. Shuffle the other cards back into your deck.
+    type: ATTACH

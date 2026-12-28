@@ -1,0 +1,28 @@
+id: 947
+name: Quaxly
+expansion: null
+collection_no: '50'
+stage: BASIC
+category: Basic Pokémon
+hp: 60
+type: WATER
+weakness:
+- LIGHTNING
+resistance: null
+retreat: 1
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: aerial_ace
+  name: Aerial Ace
+  cost:
+  - type: WATER
+    count: 1
+  effects:
+  - text: Flip a coin. If heads, this attack does 20 more damage.
+    type: COIN_FLIP
+  base_damage: 10
+  damage_text: '10'

@@ -1,0 +1,31 @@
+id: 1300
+name: Flaaffy
+expansion: CRI
+collection_no: '28'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 90
+type: LIGHTNING
+weakness:
+- FIGHTING
+resistance: null
+retreat: 2
+previous_stage: Mareep
+species: Wool
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: disconnect
+  name: Disconnect
+  cost:
+  - type: LIGHTNING
+    count: 1
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: During your opponent’s next turn, they can’t play any Item cards from their
+      hand.
+    type: RESTRICTION
+  base_damage: 40
+  damage_text: '40'

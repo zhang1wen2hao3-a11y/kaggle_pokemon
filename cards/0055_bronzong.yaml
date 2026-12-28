@@ -1,0 +1,40 @@
+id: 55
+name: Bronzong
+expansion: TEF
+collection_no: '69'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 110
+type: PSYCHIC
+weakness:
+- DARKNESS
+resistance:
+- FIGHTING
+retreat: 3
+previous_stage: Bronzor
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: evolution_jammer
+  name: Evolution Jammer
+  cost:
+  - type: PSYCHIC
+    count: 1
+  effects:
+  - text: During your opponent’s next turn, they can’t play any Pokémon from their
+      hand to evolve their Pokémon.
+    type: EVOLVE
+  base_damage: 30
+  damage_text: '30'
+- id: super_psy_bolt
+  name: Super Psy Bolt
+  cost:
+  - type: PSYCHIC
+    count: 1
+  - type: COLORLESS
+    count: 2
+  effects: []
+  base_damage: 100
+  damage_text: '100'

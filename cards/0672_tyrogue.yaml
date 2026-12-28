@@ -1,0 +1,30 @@
+id: 672
+name: Tyrogue
+expansion: MEG
+collection_no: '71'
+stage: BASIC
+category: Basic Pokémon
+hp: 30
+type: FIGHTING
+weakness:
+- PSYCHIC
+resistance: null
+retreat: null
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: pow_pow_punching
+  name: Pow-Pow Punching
+  cost:
+  - type: UNKNOWN
+    count: 1
+    raw: No cost
+  effects:
+  - text: Flip a coin until you get tails. This attack does 30 more damage for each
+      heads.
+    type: COIN_FLIP
+  base_damage: 10
+  damage_text: '10'

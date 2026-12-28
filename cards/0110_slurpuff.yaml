@@ -1,0 +1,32 @@
+id: 110
+name: Slurpuff
+expansion: TWM
+collection_no: '90'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 120
+type: PSYCHIC
+weakness:
+- METAL
+resistance: null
+retreat: 2
+previous_stage: Swirlix
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: slurp_slurp
+  name: Slurp Slurp
+  cost:
+  - type: PSYCHIC
+    count: 1
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: Flip 2 coins. This attack does 90 damage for each heads. If both of them
+      are tails, your opponent’s Active Pokémon is now Confused.
+    type: COIN_FLIP
+  base_damage: 90
+  damage_modifier: ×
+  damage_text: 90×

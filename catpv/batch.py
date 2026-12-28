@@ -34,3 +34,6 @@ class TokenBatch:
     edge_dst: torch.Tensor  # [B, E] long
     edge_type: torch.Tensor  # [B, E] long
     edge_mask: torch.Tensor  # [B, E] bool
+    # Optional host-contract constraints for the policy decoder.
+    min_count: torch.Tensor | None = None  # [B] long
+    max_count: torch.Tensor | None = None  # [B] long

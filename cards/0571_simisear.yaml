@@ -1,0 +1,26 @@
+id: 571
+name: Simisear
+expansion: WHT
+collection_no: '15'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 100
+type: FIRE
+weakness:
+- WATER
+resistance: null
+retreat: 1
+previous_stage: Pansear
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: gentle_slap
+  name: Gentle Slap
+  cost:
+  - type: COLORLESS
+    count: 2
+  effects: []
+  base_damage: 70
+  damage_text: '70'

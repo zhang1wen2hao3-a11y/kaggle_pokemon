@@ -1,0 +1,35 @@
+id: 1076
+name: Furfrou
+expansion: POR
+collection_no: '67'
+stage: BASIC
+category: Basic Pokémon
+hp: 90
+type: COLORLESS
+weakness:
+- FIGHTING
+resistance: null
+retreat: 1
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: hand_trim
+  name: Hand Trim
+  cost:
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: Discard random cards from your opponent’s hand until they have 5 cards in
+      their hand.
+    type: DISCARD
+- id: headbutt
+  name: Headbutt
+  cost:
+  - type: COLORLESS
+    count: 1
+  effects: []
+  base_damage: 30
+  damage_text: '30'

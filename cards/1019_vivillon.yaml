@@ -1,0 +1,44 @@
+id: 1019
+name: Vivillon
+expansion: POR
+collection_no: '9'
+stage: STAGE_2
+category: Stage 2 Pokémon
+hp: 120
+type: GRASS
+weakness:
+- FIRE
+resistance: null
+retreat: 1
+previous_stage: Spewpa
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: blow_through
+  name: Blow Through
+  cost:
+  - type: GRASS
+    count: 1
+  effects:
+  - type: CONDITIONAL
+    text: If a Stadium is in play, this attack does 60 more damage.
+    condition:
+      type: TEXT
+      text: a Stadium is in play
+    then:
+    - text: this attack does 60 more damage.
+      type: DAMAGE
+    else: []
+  base_damage: 60
+  damage_text: '60'
+abilities:
+- id: grand_wing
+  name: Grand Wing
+  effects:
+  - text: Once during your turn, you may use this Ability. Your opponent shuffles
+      their hand and puts it on the bottom of their deck. If they put any cards on
+      the bottom of their deck in this way, they draw 4 cards.
+    type: DRAW
+    draw_count: 4

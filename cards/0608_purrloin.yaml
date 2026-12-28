@@ -1,0 +1,27 @@
+id: 608
+name: Purrloin
+expansion: WHT
+collection_no: '55'
+stage: BASIC
+category: Basic Pokémon
+hp: 60
+type: DARKNESS
+weakness:
+- GRASS
+resistance: null
+retreat: 1
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: invite_evil
+  name: Invite Evil
+  cost:
+  - type: DARKNESS
+    count: 1
+  effects:
+  - text: Search your deck for up to 3 {D} Pokémon, reveal them, and put them into
+      your hand. Then, shuffle your deck.
+    type: SEARCH

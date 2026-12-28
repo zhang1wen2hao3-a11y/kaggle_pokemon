@@ -1,0 +1,43 @@
+id: 299
+name: Hop’s Zacian ex
+expansion: JTG
+collection_no: '111'
+stage: BASIC
+category: Basic Pokémon
+hp: 230
+type: METAL
+weakness:
+- FIRE
+resistance:
+- GRASS
+retreat: 2
+previous_stage: null
+species: null
+rule: Pokémon ex
+rule_box: Pokémon ex
+category_tag: Trainer's Pokémon(Hop)
+attacks:
+- id: insta_strike
+  name: Insta-Strike
+  cost:
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: This attack also does 30 damage to 1 of your opponent’s Benched Pokémon.
+      (Don’t apply Weakness and Resistance for Benched Pokémon.)
+    type: DAMAGE
+    damage_value: 30
+  base_damage: 30
+  damage_text: '30'
+- id: brave_slash
+  name: Brave Slash
+  cost:
+  - type: METAL
+    count: 3
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: During your next turn, this Pokémon can’t use Brave Slash.
+    type: RESTRICTION
+  base_damage: 240
+  damage_text: '240'

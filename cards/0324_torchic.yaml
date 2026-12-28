@@ -1,0 +1,28 @@
+id: 324
+name: Torchic
+expansion: JTG
+collection_no: '22'
+stage: BASIC
+category: Basic Pokémon
+hp: 60
+type: FIRE
+weakness:
+- WATER
+resistance: null
+retreat: 1
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: scratch
+  name: Scratch
+  cost:
+  - type: FIRE
+    count: 1
+  - type: COLORLESS
+    count: 1
+  effects: []
+  base_damage: 30
+  damage_text: '30'

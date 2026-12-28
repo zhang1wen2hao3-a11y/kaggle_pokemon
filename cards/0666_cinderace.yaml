@@ -1,0 +1,43 @@
+id: 666
+name: Cinderace
+expansion: MEG
+collection_no: '28'
+stage: STAGE_2
+category: Stage 2 Pokémon
+hp: 160
+type: FIRE
+weakness:
+- WATER
+resistance: null
+retreat: null
+previous_stage: Raboot
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: turbo_flare
+  name: Turbo Flare
+  cost:
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: Search your deck for up to 3 Basic Energy cards and attach them to your
+      Benched Pokémon in any way you like. Then, shuffle your deck.
+    type: SEARCH
+  base_damage: 50
+  damage_text: '50'
+abilities:
+- id: explosiveness
+  name: Explosiveness
+  effects:
+  - type: CONDITIONAL
+    text: If this Pokémon is in your hand when you are setting up to play, you may
+      put it face down in the Active Spot.
+    condition:
+      type: TEXT
+      text: this Pokémon is in your hand when you are setting up to play
+    then:
+    - text: you may put it face down in the Active Spot.
+      type: TEXT
+    else: []

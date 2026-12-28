@@ -1,0 +1,28 @@
+id: 733
+name: Magneton
+expansion: MEG
+collection_no: '46'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 90
+type: LIGHTNING
+weakness:
+- FIGHTING
+resistance: null
+retreat: 2
+previous_stage: Magnemite
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: thunder_shock
+  name: Thunder Shock
+  cost:
+  - type: LIGHTNING
+    count: 1
+  effects:
+  - text: Flip a coin. If heads, your opponent’s Active Pokémon is now Paralyzed.
+    type: COIN_FLIP
+  base_damage: 30
+  damage_text: '30'

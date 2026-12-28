@@ -1,0 +1,45 @@
+id: 995
+name: Haxorus
+expansion: SFA
+collection_no: '46'
+stage: STAGE_2
+category: Stage 2 Pokémon
+hp: 170
+type: DRAGON
+weakness: null
+resistance: null
+retreat: 2
+previous_stage: Fraxure
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: bring_down_the_axe
+  name: Bring Down the Axe
+  cost:
+  - type: FIGHTING
+    count: 1
+  effects:
+  - type: CONDITIONAL
+    text: If your opponent’s Active Pokémon has any Special Energy attached, it is
+      Knocked Out.
+    condition:
+      type: TEXT
+      text: your opponent’s Active Pokémon has any Special Energy attached
+    then:
+    - text: it is Knocked Out.
+      type: KNOCKOUT
+    else: []
+- id: dragon_pulse
+  name: Dragon Pulse
+  cost:
+  - type: FIGHTING
+    count: 1
+  - type: METAL
+    count: 1
+  effects:
+  - text: Discard the top 3 cards of your deck.
+    type: DISCARD
+  base_damage: 230
+  damage_text: '230'

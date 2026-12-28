@@ -1,0 +1,26 @@
+id: 208
+name: Shellos
+expansion: SSP
+collection_no: '46'
+stage: BASIC
+category: Basic Pokémon
+hp: 70
+type: WATER
+weakness:
+- LIGHTNING
+resistance: null
+retreat: 2
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: sprinkle_water
+  name: Sprinkle Water
+  cost:
+  - type: COLORLESS
+    count: 2
+  effects: []
+  base_damage: 30
+  damage_text: '30'

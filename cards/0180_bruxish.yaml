@@ -1,0 +1,47 @@
+id: 180
+name: Bruxish
+expansion: SSP
+collection_no: '49'
+stage: BASIC
+category: Basic Pokémon
+hp: 110
+type: WATER
+weakness:
+- LIGHTNING
+resistance: null
+retreat: 1
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: big_bite
+  name: Big Bite
+  cost:
+  - type: WATER
+    count: 1
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: During your opponent’s next turn, the Defending Pokémon can’t retreat.
+    type: RESTRICTION
+  base_damage: 50
+  damage_text: '50'
+abilities:
+- id: counterattack
+  name: Counterattack
+  effects:
+  - type: CONDITIONAL
+    text: If this Pokémon is in the Active Spot and is damaged by an attack from your
+      opponent’s Pokémon (even if this Pokémon is Knocked Out), put 3 damage counters
+      on the Attacking Pokémon.
+    condition:
+      type: TEXT
+      text: this Pokémon is in the Active Spot and is damaged by an attack from your
+        opponent’s Pokémon (even if this Pokémon is Knocked Out)
+    then:
+    - text: put 3 damage counters on the Attacking Pokémon.
+      type: DAMAGE
+      damage_value: 3
+    else: []

@@ -1,0 +1,29 @@
+id: 773
+name: Murkrow
+expansion: PFL
+collection_no: '57'
+stage: BASIC
+category: Basic Pokémon
+hp: 60
+type: DARKNESS
+weakness:
+- LIGHTNING
+resistance:
+- FIGHTING
+retreat: 1
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: ambush
+  name: Ambush
+  cost:
+  - type: DARKNESS
+    count: 1
+  effects:
+  - text: Flip a coin. If heads, this attack does 20 more damage.
+    type: COIN_FLIP
+  base_damage: 10
+  damage_text: '10'

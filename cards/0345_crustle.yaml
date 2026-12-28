@@ -1,0 +1,38 @@
+id: 345
+name: Crustle
+expansion: DRI
+collection_no: '12'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 150
+type: GRASS
+weakness:
+- FIRE
+resistance: null
+retreat: 3
+previous_stage: Dwebble
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: superb_scissors
+  name: Superb Scissors
+  cost:
+  - type: GRASS
+    count: 1
+  - type: COLORLESS
+    count: 2
+  effects:
+  - text: This attack’s damage isn’t affected by any effects on your opponent’s Active
+      Pokémon.
+    type: IMMUNITY
+  base_damage: 120
+  damage_text: '120'
+abilities:
+- id: mysterious_rock_inn
+  name: Mysterious Rock Inn
+  effects:
+  - text: Prevent all damage done to this Pokémon by attacks from your opponent’s
+      Pokémon {ex}.
+    type: PREVENT

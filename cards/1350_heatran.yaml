@@ -1,0 +1,39 @@
+id: 1350
+name: Heatran
+expansion: PBL
+collection_no: '7'
+stage: BASIC
+category: Basic Pokémon
+hp: 140
+type: FIRE
+weakness:
+- WATER
+resistance: null
+retreat: 4
+previous_stage: null
+species: Lava Dome
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: singe
+  name: Singe
+  cost:
+  - type: FIRE
+    count: 1
+  effects:
+  - text: Your opponent’s Active Pokémon is now Burned.
+    type: STATUS
+- id: lava_wall
+  name: Lava Wall
+  cost:
+  - type: FIRE
+    count: 2
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: During your opponent’s next turn, prevent all damage done to this Pokémon
+      by attacks from Burned Pokémon.
+    type: PREVENT
+  base_damage: 120
+  damage_text: '120'

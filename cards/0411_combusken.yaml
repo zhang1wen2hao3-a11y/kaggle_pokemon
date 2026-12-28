@@ -1,0 +1,39 @@
+id: 411
+name: Combusken
+expansion: DRI
+collection_no: '41'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 100
+type: FIRE
+weakness:
+- WATER
+resistance: null
+retreat: 2
+previous_stage: Torchic
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: combustion
+  name: Combustion
+  cost:
+  - type: COLORLESS
+    count: 1
+  effects: []
+  base_damage: 20
+  damage_text: '20'
+- id: double_kick
+  name: Double Kick
+  cost:
+  - type: FIRE
+    count: 1
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: Flip 2 coins. This attack does 40 damage for each heads.
+    type: COIN_FLIP
+  base_damage: 40
+  damage_modifier: ×
+  damage_text: 40×

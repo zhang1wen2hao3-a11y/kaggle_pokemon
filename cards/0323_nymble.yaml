@@ -1,0 +1,26 @@
+id: 323
+name: Nymble
+expansion: JTG
+collection_no: '19'
+stage: BASIC
+category: Basic Pokémon
+hp: 50
+type: GRASS
+weakness:
+- FIRE
+resistance: null
+retreat: 1
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: rear_kick
+  name: Rear Kick
+  cost:
+  - type: COLORLESS
+    count: 1
+  effects: []
+  base_damage: 20
+  damage_text: '20'

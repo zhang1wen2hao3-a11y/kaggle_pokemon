@@ -1,0 +1,44 @@
+id: 533
+name: Crustle
+expansion: BLK
+collection_no: '52'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 150
+type: FIGHTING
+weakness:
+- GRASS
+resistance: null
+retreat: 3
+previous_stage: Dwebble
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: stone_edge
+  name: Stone Edge
+  cost:
+  - type: FIGHTING
+    count: 1
+  - type: COLORLESS
+    count: 2
+  effects:
+  - text: Flip a coin. If heads, this attack does 60 more damage.
+    type: COIN_FLIP
+  base_damage: 80
+  damage_text: '80'
+abilities:
+- id: sturdy
+  name: Sturdy
+  effects:
+  - type: CONDITIONAL
+    text: If this Pokémon has full HP and would be Knocked Out by damage from an attack,
+      it is not Knocked Out, and its remaining HP becomes 10.
+    condition:
+      type: TEXT
+      text: this Pokémon has full HP and would be Knocked Out by damage from an attack
+    then:
+    - text: it is not Knocked Out, and its remaining HP becomes 10.
+      type: KNOCKOUT
+    else: []

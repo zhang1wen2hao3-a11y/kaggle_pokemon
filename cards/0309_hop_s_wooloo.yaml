@@ -1,0 +1,26 @@
+id: 309
+name: Hop’s Wooloo
+expansion: JTG
+collection_no: '135'
+stage: BASIC
+category: Basic Pokémon
+hp: 70
+type: COLORLESS
+weakness:
+- FIGHTING
+resistance: null
+retreat: 1
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: Trainer's Pokémon(Hop)
+attacks:
+- id: smash_kick
+  name: Smash Kick
+  cost:
+  - type: COLORLESS
+    count: 3
+  effects: []
+  base_damage: 50
+  damage_text: '50'

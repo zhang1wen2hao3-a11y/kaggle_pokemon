@@ -1,0 +1,45 @@
+id: 1382
+name: Annihilape
+expansion: PBL
+collection_no: '41'
+stage: STAGE_2
+category: Stage 2 Pokémon
+hp: 150
+type: PSYCHIC
+weakness:
+- DARKNESS
+resistance:
+- FIGHTING
+retreat: 2
+previous_stage: Primeape
+species: Rage Monkey
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: ghostly_blow
+  name: Ghostly Blow
+  cost:
+  - type: PSYCHIC
+    count: 2
+  effects:
+  - text: Place 5 damage counters on 1 of your opponent’s Benched Pokémon.
+    type: DAMAGE
+    damage_value: 5
+  base_damage: 100
+  damage_text: '100'
+abilities:
+- id: durable_body
+  name: Durable Body
+  effects:
+  - type: CONDITIONAL
+    text: If this Pokémon would be Knocked Out by damage from an attack, flip a coin.
+      If heads, this Pokémon is not Knocked Out, and its remaining HP becomes 10.
+    condition:
+      type: TEXT
+      text: this Pokémon would be Knocked Out by damage from an attack
+    then:
+    - text: flip a coin. If heads, this Pokémon is not Knocked Out, and its remaining
+        HP becomes 10.
+      type: COIN_FLIP
+    else: []

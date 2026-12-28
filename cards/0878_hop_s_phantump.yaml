@@ -1,0 +1,30 @@
+id: 878
+name: Hop's Phantump
+expansion: ASC
+collection_no: '95'
+stage: BASIC
+category: Basic Pokémon
+hp: 70
+type: PSYCHIC
+weakness:
+- DARKNESS
+resistance:
+- FIGHTING
+retreat: 2
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: Trainer's Pokémon(Hop)
+attacks:
+- id: splashing_dodge
+  name: Splashing Dodge
+  cost:
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: Flip a coin. If heads, during your opponent’s next turn, prevent all damage
+      from and effects of attacks done to this Pokémon.
+    type: COIN_FLIP
+  base_damage: 10
+  damage_text: '10'

@@ -1,0 +1,35 @@
+id: 569
+name: Emboar
+expansion: WHT
+collection_no: '13'
+stage: STAGE_2
+category: Stage 2 Pokémon
+hp: 180
+type: FIRE
+weakness:
+- WATER
+resistance: null
+retreat: 4
+previous_stage: Pignite
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: heat_crash
+  name: Heat Crash
+  cost:
+  - type: FIRE
+    count: 3
+  - type: COLORLESS
+    count: 1
+  effects: []
+  base_damage: 120
+  damage_text: '120'
+abilities:
+- id: inferno_fandango
+  name: Inferno Fandango
+  effects:
+  - text: As often as you like during your turn, you may attach a Basic {R} Energy
+      card from your hand to 1 of your Pokémon.
+    type: ATTACH

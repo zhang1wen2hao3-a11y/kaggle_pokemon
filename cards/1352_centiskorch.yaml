@@ -1,0 +1,39 @@
+id: 1352
+name: Centiskorch
+expansion: PBL
+collection_no: '10'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 140
+type: FIRE
+weakness:
+- WATER
+resistance: null
+retreat: 3
+previous_stage: Sizzlipede
+species: Radiator
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: controlled_burn
+  name: Controlled Burn
+  cost:
+  - type: FIRE
+    count: 1
+  effects:
+  - text: Discard the top 2 cards of your opponent’s deck.
+    type: DISCARD
+- id: heat_tackle
+  name: Heat Tackle
+  cost:
+  - type: FIRE
+    count: 1
+  - type: COLORLESS
+    count: 3
+  effects:
+  - text: This Pokémon also does 30 damage to itself.
+    type: DAMAGE
+    damage_value: 30
+  base_damage: 160
+  damage_text: '160'

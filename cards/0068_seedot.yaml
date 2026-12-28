@@ -1,0 +1,35 @@
+id: 68
+name: Seedot
+expansion: TEF
+collection_no: '3'
+stage: BASIC
+category: Basic Pokémon
+hp: 60
+type: GRASS
+weakness:
+- FIRE
+resistance: null
+retreat: 1
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: rigidify
+  name: Rigidify
+  cost:
+  - type: GRASS
+    count: 1
+  effects:
+  - text: During your opponent’s next turn, this Pokémon takes 30 less damage from
+      attacks (after applying Weakness and Resistance).
+    type: MODIFIER
+- id: hang_down
+  name: Hang Down
+  cost:
+  - type: COLORLESS
+    count: 2
+  effects: []
+  base_damage: 20
+  damage_text: '20'

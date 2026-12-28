@@ -1,0 +1,40 @@
+id: 988
+name: Registeel ex
+expansion: ASC
+collection_no: '145'
+stage: BASIC
+category: Basic Pokémon
+hp: 230
+type: METAL
+weakness:
+- FIRE
+resistance:
+- GRASS
+retreat: 3
+previous_stage: null
+species: null
+rule: Pokémon ex
+rule_box: Pokémon ex
+category_tag: null
+attacks:
+- id: regi_charge
+  name: Regi Charge
+  cost:
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: Attach up to 2 Basic {M} Energy cards from your discard pile to this Pokémon.
+    type: DISCARD
+- id: protecting_steel
+  name: Protecting Steel
+  cost:
+  - type: METAL
+    count: 1
+  - type: COLORLESS
+    count: 3
+  effects:
+  - text: During your opponent’s next turn, this Pokémon takes 50 less damage from
+      attacks (after applying Weakness and Resistance).
+    type: MODIFIER
+  base_damage: 140
+  damage_text: '140'

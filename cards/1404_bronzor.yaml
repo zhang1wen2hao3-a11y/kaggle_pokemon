@@ -1,0 +1,37 @@
+id: 1404
+name: Bronzor
+expansion: PBL
+collection_no: '63'
+stage: BASIC
+category: Basic Pokémon
+hp: 80
+type: METAL
+weakness:
+- FIRE
+resistance:
+- GRASS
+retreat: 3
+previous_stage: null
+species: Bronze
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: mirror_attack
+  name: Mirror Attack
+  cost:
+  - type: METAL
+    count: 1
+  effects:
+  - type: CONDITIONAL
+    text: If your opponent’s Active Pokémon is a {M} Pokémon, this attack does 30
+      more damage.
+    condition:
+      type: TEXT
+      text: your opponent’s Active Pokémon is a {M} Pokémon
+    then:
+    - text: this attack does 30 more damage.
+      type: DAMAGE
+    else: []
+  base_damage: 10
+  damage_text: '10'

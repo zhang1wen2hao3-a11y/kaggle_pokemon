@@ -1,0 +1,40 @@
+id: 32
+name: Glaceon
+expansion: TWM
+collection_no: '54'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 120
+type: WATER
+weakness:
+- METAL
+resistance: null
+retreat: 1
+previous_stage: Eevee
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: permeating_chill
+  name: Permeating Chill
+  cost:
+  - type: WATER
+    count: 1
+  effects:
+  - text: At the end of your opponent’s next turn, put 9 damage counters on the Defending
+      Pokémon.
+    type: DAMAGE
+    damage_value: 9
+  base_damage: 30
+  damage_text: '30'
+- id: icicle_missile
+  name: Icicle Missile
+  cost:
+  - type: WATER
+    count: 1
+  - type: COLORLESS
+    count: 1
+  effects: []
+  base_damage: 70
+  damage_text: '70'

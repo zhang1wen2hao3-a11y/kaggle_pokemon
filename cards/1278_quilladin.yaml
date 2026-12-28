@@ -1,0 +1,39 @@
+id: 1278
+name: Quilladin
+expansion: CRI
+collection_no: '6'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 100
+type: GRASS
+weakness:
+- FIRE
+resistance: null
+retreat: 3
+previous_stage: Chespin
+species: Spiny Armor
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: leafy_charge
+  name: Leafy Charge
+  cost:
+  - type: GRASS
+    count: 1
+  effects:
+  - text: Search your deck for a Basic {G} Energy card and attach it to this Pokémon.
+      Then, shuffle your deck.
+    type: SEARCH
+  base_damage: 20
+  damage_text: '20'
+- id: vine_whip
+  name: Vine Whip
+  cost:
+  - type: GRASS
+    count: 2
+  - type: COLORLESS
+    count: 1
+  effects: []
+  base_damage: 80
+  damage_text: '80'

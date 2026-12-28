@@ -1,0 +1,29 @@
+id: 197
+name: Swablu
+expansion: SSP
+collection_no: '148'
+stage: BASIC
+category: Basic Pokémon
+hp: 50
+type: COLORLESS
+weakness:
+- LIGHTNING
+resistance:
+- FIGHTING
+retreat: 1
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: disarming_voice
+  name: Disarming Voice
+  cost:
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: Your opponent’s Active Pokémon is now Confused.
+    type: STATUS
+  base_damage: 10
+  damage_text: '10'

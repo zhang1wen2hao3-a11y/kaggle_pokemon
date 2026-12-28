@@ -1,0 +1,28 @@
+id: 494
+name: Lampent
+expansion: WHT
+collection_no: '17'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 80
+type: FIRE
+weakness:
+- WATER
+resistance: null
+retreat: 1
+previous_stage: Litwick
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: fire_blast
+  name: Fire Blast
+  cost:
+  - type: FIRE
+    count: 1
+  effects:
+  - text: Discard an Energy from this Pokémon.
+    type: DISCARD
+  base_damage: 50
+  damage_text: '50'

@@ -1,0 +1,20 @@
+id: 1104
+name: Megaton Blower
+expansion: SSP
+collection_no: '182'
+stage: ITEM
+category: Item
+hp: null
+type: null
+weakness: null
+resistance: null
+retreat: null
+previous_stage: null
+species: null
+rule: ACE SPEC
+rule_box: ACE SPEC
+category_tag: null
+effects:
+- text: Discard all Pokémon Tools and Special Energy from all of your opponent’s Pokémon,
+    and discard a Stadium in play.
+  type: DISCARD

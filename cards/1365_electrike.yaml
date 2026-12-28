@@ -1,0 +1,35 @@
+id: 1365
+name: Electrike
+expansion: PBL
+collection_no: '23'
+stage: BASIC
+category: Basic Pokémon
+hp: 70
+type: LIGHTNING
+weakness:
+- FIGHTING
+resistance: null
+retreat: 1
+previous_stage: null
+species: Lightning
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: collect
+  name: Collect
+  cost:
+  - type: LIGHTNING
+    count: 1
+  effects:
+  - text: Draw a card.
+    type: DRAW
+    draw_count: 1
+- id: tackle
+  name: Tackle
+  cost:
+  - type: LIGHTNING
+    count: 2
+  effects: []
+  base_damage: 30
+  damage_text: '30'

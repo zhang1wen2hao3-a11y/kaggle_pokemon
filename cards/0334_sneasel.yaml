@@ -1,0 +1,26 @@
+id: 334
+name: Sneasel
+expansion: PRE
+collection_no: '61'
+stage: BASIC
+category: Basic Pokémon
+hp: 60
+type: DARKNESS
+weakness:
+- GRASS
+resistance: null
+retreat: null
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: claw_slash
+  name: Claw Slash
+  cost:
+  - type: DARKNESS
+    count: 1
+  effects: []
+  base_damage: 20
+  damage_text: '20'

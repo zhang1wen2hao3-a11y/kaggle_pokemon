@@ -1,0 +1,39 @@
+id: 1334
+name: Cobalion ex
+expansion: CRI
+collection_no: '64'
+stage: BASIC
+category: Basic Pokémon
+hp: 210
+type: METAL
+weakness:
+- FIRE
+resistance:
+- GRASS
+retreat: 2
+previous_stage: null
+species: Iron Will
+rule: Pokémon ex
+rule_box: Pokémon ex
+category_tag: null
+attacks:
+- id: power_tackle
+  name: Power Tackle
+  cost:
+  - type: METAL
+    count: 2
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: During your next turn, this Pokémon can’t use attacks.
+    type: RESTRICTION
+  base_damage: 200
+  damage_text: '200'
+abilities:
+- id: metal_road
+  name: Metal Road
+  effects:
+  - text: Once during your turn, when this Pokémon moves from your Bench to the Active
+      Spot, you may use this Ability. Move any amount of {M} Energy from your other
+      Pokémon to this Pokémon.
+    type: MOVE

@@ -1,0 +1,46 @@
+id: 419
+name: Abomasnow
+expansion: DRI
+collection_no: '60'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 150
+type: WATER
+weakness:
+- METAL
+resistance: null
+retreat: 4
+previous_stage: Snover
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: lunge_out
+  name: Lunge Out
+  cost:
+  - type: COLORLESS
+    count: 3
+  effects: []
+  base_damage: 90
+  damage_text: '90'
+- id: frozen_wood
+  name: Frozen Wood
+  cost:
+  - type: WATER
+    count: 3
+  - type: COLORLESS
+    count: 1
+  effects:
+  - type: CONDITIONAL
+    text: If this Pokémon has 2 or more {G} Energy attached, this attack does 120
+      more damage.
+    condition:
+      type: TEXT
+      text: this Pokémon has 2 or more {G} Energy attached
+    then:
+    - text: this attack does 120 more damage.
+      type: DAMAGE
+    else: []
+  base_damage: 120
+  damage_text: '120'

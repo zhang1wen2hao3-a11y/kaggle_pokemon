@@ -1,0 +1,28 @@
+id: 433
+name: Team Rocket's Chingling
+expansion: DRI
+collection_no: '85'
+stage: BASIC
+category: Basic Pokémon
+hp: 30
+type: PSYCHIC
+weakness:
+- DARKNESS
+resistance:
+- FIGHTING
+retreat: null
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: Trainer's Pokémon(Team Rocket)
+attacks:
+- id: chiming_commotion
+  name: Chiming Commotion
+  cost:
+  - type: UNKNOWN
+    count: 1
+    raw: No cost
+  effects:
+  - text: Discard a random card from your opponent’s hand.
+    type: DISCARD

@@ -1,0 +1,21 @@
+id: 1202
+name: Drayton
+expansion: SSP
+collection_no: '174'
+stage: SUPPORTER
+category: Supporter
+hp: null
+type: null
+weakness: null
+resistance: null
+retreat: null
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+effects:
+- text: Look at the top 7 cards of your deck. You may reveal a Pokémon and a Trainer
+    card you find there and put them into your hand. Shuffle the other cards back
+    into your deck.
+  type: LOOK

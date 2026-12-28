@@ -1,0 +1,37 @@
+id: 287
+name: Lycanroc
+expansion: JTG
+collection_no: '85'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 120
+type: FIGHTING
+weakness:
+- GRASS
+resistance: null
+retreat: 2
+previous_stage: Rockruff
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: clamping_fangs
+  name: Clamping Fangs
+  cost:
+  - type: COLORLESS
+    count: 3
+  effects:
+  - text: This attack does 40 more damage for each damage counter on your opponent’s
+      Active Pokémon.
+    type: DAMAGE
+  base_damage: 40
+  damage_text: '40'
+abilities:
+- id: spike_clad
+  name: Spike-Clad
+  effects:
+  - text: When you play this Pokémon from your hand to evolve 1 of your Pokémon during
+      your turn, you may attach up to 2 Spiky Energy cards from your discard pile
+      to this Pokémon.
+    type: DISCARD

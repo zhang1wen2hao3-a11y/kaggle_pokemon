@@ -1,0 +1,37 @@
+id: 992
+name: Duraludon
+expansion: null
+collection_no: '129'
+stage: BASIC
+category: Basic Pokémon
+hp: 130
+type: METAL
+weakness:
+- FIRE
+resistance:
+- GRASS
+retreat: 2
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: confront
+  name: Confront
+  cost:
+  - type: METAL
+    count: 2
+  effects: []
+  base_damage: 50
+  damage_text: '50'
+- id: duralubeam
+  name: Duralubeam
+  cost:
+  - type: METAL
+    count: 3
+  effects:
+  - text: Discard 2 Energy from this Pokémon.
+    type: DISCARD
+  base_damage: 130
+  damage_text: '130'

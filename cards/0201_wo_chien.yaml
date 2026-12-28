@@ -1,0 +1,53 @@
+id: 201
+name: Wo-Chien
+expansion: SSP
+collection_no: '15'
+stage: BASIC
+category: Basic Pokémon
+hp: 130
+type: GRASS
+weakness:
+- FIRE
+resistance: null
+retreat: 3
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: hazardous_greed
+  name: Hazardous Greed
+  cost:
+  - type: GRASS
+    count: 1
+  - type: COLORLESS
+    count: 1
+  effects:
+  - type: CONDITIONAL
+    text: If there are 3 or fewer cards in your deck, this attack also does 120 damage
+      to 2 of your opponent’s Benched Pokémon. (Don’t apply Weakness and Resistance
+      for Benched Pokémon.)
+    condition:
+      type: TEXT
+      text: there are 3 or fewer cards in your deck
+    then:
+    - text: this attack also does 120 damage to 2 of your opponent’s Benched Pokémon.
+        (Don’t apply Weakness and Resistance for Benched Pokémon.)
+      type: DAMAGE
+      damage_value: 120
+    else: []
+  base_damage: 20
+  damage_text: '20'
+- id: entangling_whip
+  name: Entangling Whip
+  cost:
+  - type: GRASS
+    count: 2
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: Discard the top 3 cards of your deck.
+    type: DISCARD
+  base_damage: 130
+  damage_text: '130'

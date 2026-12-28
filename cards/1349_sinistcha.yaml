@@ -1,0 +1,43 @@
+id: 1349
+name: Sinistcha
+expansion: PBL
+collection_no: '6'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 60
+type: GRASS
+weakness:
+- FIRE
+resistance: null
+retreat: 1
+previous_stage: Poltchageist
+species: Matcha
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: matcha_spin
+  name: Matcha Spin
+  cost:
+  - type: COLORLESS
+    count: 1
+  effects:
+  - type: CONDITIONAL
+    text: If you have 6 or more Pokémon that have the Hide ’n’ Sneak Ability in your
+      discard pile, place 4 damage counters on each of your opponent’s Pokémon.
+    condition:
+      type: TEXT
+      text: you have 6 or more Pokémon that have the Hide ’n’ Sneak Ability in your
+        discard pile
+    then:
+    - text: place 4 damage counters on each of your opponent’s Pokémon.
+      type: DAMAGE
+      damage_value: 4
+    else: []
+abilities:
+- id: hide_n_sneak
+  name: Hide ’n’ Sneak
+  effects:
+  - text: Prevent all effects of your opponent’s Pokémon’s attacks and Abilities done
+      to this Pokémon. (Damage is not an effect.)
+    type: PREVENT

@@ -1,0 +1,35 @@
+id: 512
+name: Eelektrik
+expansion: BLK
+collection_no: '31'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 90
+type: LIGHTNING
+weakness:
+- FIGHTING
+resistance: null
+retreat: 2
+previous_stage: Tynamo
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: electric_ball
+  name: Electric Ball
+  cost:
+  - type: LIGHTNING
+    count: 2
+  - type: COLORLESS
+    count: 1
+  effects: []
+  base_damage: 50
+  damage_text: '50'
+abilities:
+- id: dynamotor
+  name: Dynamotor
+  effects:
+  - text: Once during your turn, you may attach a Basic {L} Energy card from your
+      discard pile to 1 of your Benched Pokémon.
+    type: DISCARD

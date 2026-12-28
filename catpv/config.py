@@ -16,9 +16,9 @@ DEFAULT_RELATION_TYPES = (
 )
 
 COUNT_HEADS = (
-    "opp_hand_unknown",
-    "opp_deck_unknown",
-    "opp_prize",
+    "opp_hand_counts",
+    "opp_deck_counts",
+    "opp_prize_counts",
 )
 ALL_PREDICTION_HEADS = COUNT_HEADS + ("opp_next_action_type", "threat")
 VALID_INJECTIONS = ("off", "stopgrad", "joint")
@@ -46,8 +46,8 @@ class ModelConfig:
     max_prefix_len: int = 65
 
     # prediction heads / belief interface
-    vocab_size: int = 1300
-    num_option_types: int = 16
+    vocab_size: int = 1432  # card IDs are 1..1431; 0 is padding/unknown
+    num_option_types: int = 17  # cg.api OptionType 0..16
     card_embed_dim: int = 128
     action_type_embed_dim: int = 64
     prediction_heads: tuple[str, ...] = ALL_PREDICTION_HEADS

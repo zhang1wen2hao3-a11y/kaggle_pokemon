@@ -1,0 +1,40 @@
+id: 874
+name: Team Rocket's Exeggutor
+expansion: ASC
+collection_no: '78'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 140
+type: PSYCHIC
+weakness:
+- DARKNESS
+resistance:
+- FIGHTING
+retreat: 3
+previous_stage: Team Rocket's Exeggcute
+species: null
+rule: null
+rule_box: null
+category_tag: Trainer's Pokémon(Team Rocket)
+attacks:
+- id: tri_kinesis
+  name: Tri Kinesis
+  cost:
+  - type: COLORLESS
+    count: 2
+  effects:
+  - text: Flip 3 coins. If all of them are heads, Knock Out 1 of your opponent’s Pokémon.
+    type: COIN_FLIP
+- id: double_edge
+  name: Double-Edge
+  cost:
+  - type: PSYCHIC
+    count: 1
+  - type: COLORLESS
+    count: 2
+  effects:
+  - text: This Pokémon also does 30 damage to itself.
+    type: DAMAGE
+    damage_value: 30
+  base_damage: 150
+  damage_text: '150'

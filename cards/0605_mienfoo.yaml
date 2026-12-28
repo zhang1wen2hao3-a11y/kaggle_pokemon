@@ -1,0 +1,26 @@
+id: 605
+name: Mienfoo
+expansion: WHT
+collection_no: '52'
+stage: BASIC
+category: Basic Pokémon
+hp: 60
+type: FIGHTING
+weakness:
+- PSYCHIC
+resistance: null
+retreat: 1
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: kick
+  name: Kick
+  cost:
+  - type: FIGHTING
+    count: 1
+  effects: []
+  base_damage: 20
+  damage_text: '20'

@@ -1,0 +1,28 @@
+id: 77
+name: Litten
+expansion: TEF
+collection_no: '32'
+stage: BASIC
+category: Basic Pokémon
+hp: 70
+type: FIRE
+weakness:
+- WATER
+resistance: null
+retreat: 2
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: fake_out
+  name: Fake Out
+  cost:
+  - type: FIRE
+    count: 1
+  effects:
+  - text: Flip a coin. If heads, your opponent’s Active Pokémon is now Paralyzed.
+    type: COIN_FLIP
+  base_damage: 10
+  damage_text: '10'

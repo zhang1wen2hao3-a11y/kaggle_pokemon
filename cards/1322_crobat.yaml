@@ -1,0 +1,37 @@
+id: 1322
+name: Crobat
+expansion: CRI
+collection_no: '51'
+stage: STAGE_2
+category: Stage 2 Pokémon
+hp: 130
+type: DARKNESS
+weakness:
+- LIGHTNING
+resistance:
+- FIGHTING
+retreat: 1
+previous_stage: Golbat
+species: Bat
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: poison_sound_wave
+  name: Poison Sound Wave
+  cost:
+  - type: DARKNESS
+    count: 1
+  effects:
+  - text: Your opponent’s Active Pokémon is now Confused and Poisoned.
+    type: STATUS
+  base_damage: 80
+  damage_text: '80'
+abilities:
+- id: nighttime_maneuvers
+  name: Nighttime Maneuvers
+  effects:
+  - text: Once during your turn, if this Pokémon is in the Active Spot, you may use
+      this Ability. Search your deck for a card. Shuffle your deck, then put that
+      card on top of it.
+    type: SEARCH

@@ -1,0 +1,28 @@
+id: 793
+name: Darmanitan
+expansion: PFL
+collection_no: '16'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 150
+type: FIRE
+weakness:
+- WATER
+resistance: null
+retreat: 3
+previous_stage: Darumaka
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: blaze_ball
+  name: Blaze Ball
+  cost:
+  - type: COLORLESS
+    count: 4
+  effects:
+  - text: This attack does 40 more damage for each {R} Energy attached to this Pokémon.
+    type: DAMAGE
+  base_damage: 40
+  damage_text: '40'

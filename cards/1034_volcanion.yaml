@@ -1,0 +1,42 @@
+id: 1034
+name: Volcanion
+expansion: POR
+collection_no: '25'
+stage: BASIC
+category: Basic Pokémon
+hp: 130
+type: WATER
+weakness:
+- LIGHTNING
+resistance: null
+retreat: 3
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: strength
+  name: Strength
+  cost:
+  - type: WATER
+    count: 1
+  - type: COLORLESS
+    count: 1
+  effects: []
+  base_damage: 50
+  damage_text: '50'
+- id: powerful_steam
+  name: Powerful Steam
+  cost:
+  - type: WATER
+    count: 2
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: Flip a coin for each {W} Energy attached to this Pokémon. This attack does
+      90 damage for each heads.
+    type: COIN_FLIP
+  base_damage: 90
+  damage_modifier: ×
+  damage_text: 90×

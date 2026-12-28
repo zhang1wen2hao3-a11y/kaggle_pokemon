@@ -1,0 +1,30 @@
+id: 899
+name: Pawniard
+expansion: ASC
+collection_no: '146'
+stage: BASIC
+category: Basic Pokémon
+hp: 70
+type: METAL
+weakness:
+- FIRE
+resistance:
+- GRASS
+retreat: 1
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: push_down
+  name: Push Down
+  cost:
+  - type: METAL
+    count: 1
+  effects:
+  - text: Switch out your opponent’s Active Pokémon to the Bench. (Your opponent chooses
+      the new Active Pokémon.)
+    type: SWITCH
+  base_damage: 10
+  damage_text: '10'

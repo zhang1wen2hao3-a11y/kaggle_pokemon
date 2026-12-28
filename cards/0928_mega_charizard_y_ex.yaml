@@ -1,0 +1,31 @@
+id: 928
+name: Mega Charizard Y ex
+expansion: ASC
+collection_no: '22'
+stage: STAGE_2
+category: Stage 2 Pokémon
+hp: 360
+type: FIRE
+weakness:
+- WATER
+resistance: null
+retreat: 1
+previous_stage: Charmeleon
+species: null
+rule: Mega Pokémon ex
+rule_box: Mega Pokémon ex
+category_tag: null
+attacks:
+- id: explosion_y
+  name: Explosion Y
+  cost:
+  - type: FIRE
+    count: 2
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: Discard 3 Energy from this Pokémon, and this attack does 280 damage to 1
+      of your opponent’s Pokémon. (Don’t apply Weakness and Resistance for Benched
+      Pokémon.)
+    type: DAMAGE
+    damage_value: 280

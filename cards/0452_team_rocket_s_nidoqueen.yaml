@@ -1,0 +1,44 @@
+id: 452
+name: Team Rocket's Nidoqueen
+expansion: DRI
+collection_no: '116'
+stage: STAGE_2
+category: Stage 2 Pokémon
+hp: 170
+type: DARKNESS
+weakness:
+- FIGHTING
+resistance: null
+retreat: 3
+previous_stage: Team Rocket's Nidorina
+species: null
+rule: null
+rule_box: null
+category_tag: Trainer's Pokémon(Team Rocket)
+attacks:
+- id: love_impact
+  name: Love Impact
+  cost:
+  - type: DARKNESS
+    count: 1
+  effects:
+  - type: CONDITIONAL
+    text: If a Pokémon that has "Nidoking" in its name is on your Bench, this attack
+      does 120 more damage.
+    condition:
+      type: TEXT
+      text: a Pokémon that has "Nidoking" in its name is on your Bench
+    then:
+    - text: this attack does 120 more damage.
+      type: DAMAGE
+    else: []
+  base_damage: 60
+  damage_text: '60'
+- id: mega_kick
+  name: Mega Kick
+  cost:
+  - type: DARKNESS
+    count: 2
+  effects: []
+  base_damage: 130
+  damage_text: '130'

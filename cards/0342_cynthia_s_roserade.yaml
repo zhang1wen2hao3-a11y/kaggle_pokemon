@@ -1,0 +1,35 @@
+id: 342
+name: Cynthia's Roserade
+expansion: DRI
+collection_no: '8'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 130
+type: GRASS
+weakness:
+- FIRE
+resistance: null
+retreat: 1
+previous_stage: Cynthia's Roselia
+species: null
+rule: null
+rule_box: null
+category_tag: Trainer's Pokémon(Cynthia)
+attacks:
+- id: leaf_step
+  name: Leaf Step
+  cost:
+  - type: GRASS
+    count: 1
+  - type: COLORLESS
+    count: 2
+  effects: []
+  base_damage: 80
+  damage_text: '80'
+abilities:
+- id: cheer_on_to_glory
+  name: Cheer On to Glory
+  effects:
+  - text: Attacks used by your Cynthia’s Pokémon do 30 more damage to your opponent’s
+      Active Pokémon (before applying Weakness and Resistance).
+    type: DAMAGE

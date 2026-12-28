@@ -1,0 +1,48 @@
+id: 318
+name: Ho-Oh
+expansion: SSP
+collection_no: '19'
+stage: BASIC
+category: Basic Pokémon
+hp: 130
+type: FIRE
+weakness:
+- LIGHTNING
+resistance:
+- FIGHTING
+retreat: 2
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: flap
+  name: Flap
+  cost:
+  - type: FIRE
+    count: 1
+  - type: COLORLESS
+    count: 1
+  effects: []
+  base_damage: 50
+  damage_text: '50'
+- id: shining_blaze
+  name: Shining Blaze
+  cost:
+  - type: FIRE
+    count: 2
+  - type: COLORLESS
+    count: 1
+  effects:
+  - type: CONDITIONAL
+    text: If you have any Tera Pokémon on your Bench, this attack does 100 more damage.
+    condition:
+      type: TEXT
+      text: you have any Tera Pokémon on your Bench
+    then:
+    - text: this attack does 100 more damage.
+      type: DAMAGE
+    else: []
+  base_damage: 100
+  damage_text: '100'

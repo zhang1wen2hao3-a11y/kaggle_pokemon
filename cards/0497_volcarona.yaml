@@ -1,0 +1,36 @@
+id: 497
+name: Volcarona
+expansion: BLK
+collection_no: '16'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 120
+type: FIRE
+weakness:
+- WATER
+resistance: null
+retreat: 1
+previous_stage: Larvesta
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: fire_wing
+  name: Fire Wing
+  cost:
+  - type: FIRE
+    count: 1
+  - type: COLORLESS
+    count: 2
+  effects: []
+  base_damage: 70
+  damage_text: '70'
+abilities:
+- id: torrid_scales
+  name: Torrid Scales
+  effects:
+  - text: You must discard a Basic {R} Energy card from your hand in order to use
+      this Ability. Once during your turn, you may make your opponent’s Active Pokémon
+      Burned.
+    type: DISCARD

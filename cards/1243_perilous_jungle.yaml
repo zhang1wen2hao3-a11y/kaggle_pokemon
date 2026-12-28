@@ -1,0 +1,20 @@
+id: 1243
+name: Perilous Jungle
+expansion: TEF
+collection_no: '156'
+stage: STADIUM
+category: Stadium
+hp: null
+type: null
+weakness: null
+resistance: null
+retreat: null
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+effects:
+- text: During Pokémon Checkup, put 2 more damage counters on each Poisoned non-{D}
+    Pokémon (both yours and your opponent’s).
+  type: DAMAGE

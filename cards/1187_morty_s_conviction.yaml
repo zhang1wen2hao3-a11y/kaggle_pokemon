@@ -1,0 +1,22 @@
+id: 1187
+name: Morty’s Conviction
+expansion: TEF
+collection_no: '155'
+stage: SUPPORTER
+category: Supporter
+hp: null
+type: null
+weakness: null
+resistance: null
+retreat: null
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+effects:
+- text: You can use this card only if you discard another card from your hand.
+  type: DISCARD
+- text: Draw a card for each of your opponent’s Benched Pokémon.
+  type: DRAW
+  draw_count: 1

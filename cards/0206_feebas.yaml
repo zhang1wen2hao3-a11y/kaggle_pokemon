@@ -1,0 +1,26 @@
+id: 206
+name: Feebas
+expansion: SSP
+collection_no: '41'
+stage: BASIC
+category: Basic Pokémon
+hp: 30
+type: WATER
+weakness:
+- LIGHTNING
+resistance: null
+retreat: 1
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: leap_out
+  name: Leap Out
+  cost:
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: Switch this Pokémon with 1 of your Benched Pokémon.
+    type: SWITCH

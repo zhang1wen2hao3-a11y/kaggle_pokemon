@@ -1,0 +1,28 @@
+id: 60
+name: Haunter
+expansion: TEF
+collection_no: '103'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 90
+type: DARKNESS
+weakness:
+- FIGHTING
+resistance: null
+retreat: 1
+previous_stage: Gastly
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: super_poison_breath
+  name: Super Poison Breath
+  cost:
+  - type: DARKNESS
+    count: 2
+  effects:
+  - text: Your opponent’s Active Pokémon is now Poisoned.
+    type: STATUS
+  base_damage: 30
+  damage_text: '30'

@@ -1,0 +1,30 @@
+id: 935
+name: Fuecoco
+expansion: SSP
+collection_no: '29'
+stage: BASIC
+category: Basic Pokémon
+hp: 80
+type: FIRE
+weakness:
+- WATER
+resistance: null
+retreat: 2
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: heat_burn
+  name: Heat Burn
+  cost:
+  - type: FIRE
+    count: 1
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: Your opponent’s Active Pokémon is now Burned.
+    type: STATUS
+  base_damage: 20
+  damage_text: '20'

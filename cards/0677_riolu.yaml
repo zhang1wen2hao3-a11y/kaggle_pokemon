@@ -1,0 +1,28 @@
+id: 677
+name: Riolu
+expansion: MEG
+collection_no: '76'
+stage: BASIC
+category: Basic Pokémon
+hp: 80
+type: FIGHTING
+weakness:
+- PSYCHIC
+resistance: null
+retreat: 2
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: accelerating_stab
+  name: Accelerating Stab
+  cost:
+  - type: FIGHTING
+    count: 1
+  effects:
+  - text: During your next turn, this Pokémon can’t use Accelerating Stab.
+    type: RESTRICTION
+  base_damage: 30
+  damage_text: '30'

@@ -1,0 +1,23 @@
+id: 1413
+name: Special Red Card
+expansion: CRI
+collection_no: '82'
+stage: ITEM
+category: Item
+hp: null
+type: null
+weakness: null
+resistance: null
+retreat: null
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+effects:
+- text: You can use this card only if your opponent has 3 or fewer Prize cards remaining.
+  type: PLAY_CONDITION
+- text: Your opponent shuffles their hand and puts it on the bottom of their deck.
+    If they put any cards on the bottom of their deck in this way, they draw 3 cards.
+  type: DRAW
+  draw_count: 3

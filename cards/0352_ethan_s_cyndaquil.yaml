@@ -1,0 +1,28 @@
+id: 352
+name: Ethan's Cyndaquil
+expansion: DRI
+collection_no: '32'
+stage: BASIC
+category: Basic Pokémon
+hp: 70
+type: FIRE
+weakness:
+- WATER
+resistance: null
+retreat: 1
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: Trainer's Pokémon(Ethan)
+attacks:
+- id: ember
+  name: Ember
+  cost:
+  - type: FIRE
+    count: 1
+  effects:
+  - text: Discard an Energy from this Pokémon.
+    type: DISCARD
+  base_damage: 30
+  damage_text: '30'

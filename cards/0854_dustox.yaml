@@ -1,0 +1,35 @@
+id: 854
+name: Dustox
+expansion: ASC
+collection_no: '15'
+stage: STAGE_2
+category: Stage 2 Pokémon
+hp: 140
+type: GRASS
+weakness:
+- FIRE
+resistance: null
+retreat: 1
+previous_stage: Cascoon
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: twilight_poison
+  name: Twilight Poison
+  cost:
+  - type: GRASS
+    count: 2
+  effects:
+  - text: Your opponent’s Active Pokémon is now Asleep and Poisoned.
+    type: STATUS
+  base_damage: 100
+  damage_text: '100'
+abilities:
+- id: boisterous_wind
+  name: Boisterous Wind
+  effects:
+  - text: Once during your turn, you may use this Ability. Flip a coin. If heads,
+      put an Energy attached to your opponent’s Active Pokémon into their hand.
+    type: COIN_FLIP

@@ -1,0 +1,38 @@
+id: 1026
+name: Salazzle ex
+expansion: POR
+collection_no: '16'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 260
+type: FIRE
+weakness:
+- WATER
+resistance: null
+retreat: 1
+previous_stage: Salandit
+species: null
+rule: Pokémon ex
+rule_box: Pokémon ex
+category_tag: null
+attacks:
+- id: nasty_plot
+  name: Nasty Plot
+  cost:
+  - type: FIRE
+    count: 1
+  effects:
+  - text: Search your deck for up to 2 cards and put them into your hand. Then, shuffle
+      your deck.
+    type: SEARCH
+- id: dire_nails
+  name: Dire Nails
+  cost:
+  - type: FIRE
+    count: 2
+  effects:
+  - text: Your opponent’s Active Pokémon is now Burned and Poisoned. Switch this Pokémon
+      with 1 of your Benched Pokémon.
+    type: SWITCH
+  base_damage: 100
+  damage_text: '100'

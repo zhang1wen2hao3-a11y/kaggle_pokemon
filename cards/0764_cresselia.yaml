@@ -1,0 +1,38 @@
+id: 764
+name: Cresselia
+expansion: PFL
+collection_no: '39'
+stage: BASIC
+category: Basic Pokémon
+hp: 120
+type: PSYCHIC
+weakness:
+- DARKNESS
+resistance:
+- FIGHTING
+retreat: 1
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: swelling_light
+  name: Swelling Light
+  cost:
+  - type: PSYCHIC
+    count: 1
+  effects:
+  - text: Search your deck for up to 2 Basic {P} Energy cards and attach them to this
+      Pokémon. Then, shuffle your deck.
+    type: SEARCH
+- id: aurora_beam
+  name: Aurora Beam
+  cost:
+  - type: PSYCHIC
+    count: 2
+  - type: COLORLESS
+    count: 1
+  effects: []
+  base_damage: 90
+  damage_text: '90'

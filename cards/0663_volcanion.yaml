@@ -1,0 +1,38 @@
+id: 663
+name: Volcanion
+expansion: MEG
+collection_no: '25'
+stage: BASIC
+category: Basic Pokémon
+hp: 130
+type: FIRE
+weakness:
+- WATER
+resistance: null
+retreat: 2
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: singe
+  name: Singe
+  cost:
+  - type: FIRE
+    count: 1
+  effects:
+  - text: Your opponent’s Active Pokémon is now Burned.
+    type: STATUS
+- id: backfire
+  name: Backfire
+  cost:
+  - type: FIRE
+    count: 2
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: Put 2 {R} Energy attached to this Pokémon into your hand.
+    type: ATTACH
+  base_damage: 130
+  damage_text: '130'

@@ -1,0 +1,21 @@
+id: 1207
+name: Amarys
+expansion: PRE
+collection_no: '93'
+stage: SUPPORTER
+category: Supporter
+hp: null
+type: null
+weakness: null
+resistance: null
+retreat: null
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+effects:
+- text: Draw 4 cards. At the end of this turn, if you have 5 or more cards in your
+    hand, discard your hand.
+  type: DISCARD
+  draw_count: 4

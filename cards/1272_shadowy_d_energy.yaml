@@ -1,0 +1,22 @@
+id: 1272
+name: Shadowy {D} Energy
+expansion: PBL
+collection_no: '83'
+stage: SPECIAL_ENERGY
+category: Special Energy
+hp: null
+type: DARKNESS
+weakness: null
+resistance: null
+retreat: null
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+effects:
+- text: As long as this card is attached to a Pokémon, it provides {D} Energy.
+  type: ATTACH
+- text: As long as the {D} Pokémon this card is attached to is on your Bench, prevent
+    all damage done to it by attacks from your opponent’s Pokémon.
+  type: ATTACH

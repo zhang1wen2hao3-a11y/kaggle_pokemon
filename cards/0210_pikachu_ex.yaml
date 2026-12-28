@@ -1,0 +1,51 @@
+id: 210
+name: Pikachu ex
+expansion: SSP
+collection_no: '57'
+stage: BASIC
+category: Basic Pokémon
+hp: 200
+type: LIGHTNING
+weakness:
+- FIGHTING
+resistance: null
+retreat: 1
+previous_stage: null
+species: null
+rule: Pokémon ex
+rule_box: Pokémon ex
+category_tag: Tera(Stellar)
+attacks:
+- id: topaz_bolt
+  name: Topaz Bolt
+  cost:
+  - type: GRASS
+    count: 1
+  - type: LIGHTNING
+    count: 1
+  - type: METAL
+    count: 1
+  effects:
+  - text: Discard 3 Energy from this Pokémon.
+    type: DISCARD
+  base_damage: 300
+  damage_text: '300'
+abilities:
+- id: resolute_heart
+  name: Resolute Heart
+  effects:
+  - type: CONDITIONAL
+    text: If this Pokémon has full HP and would be Knocked Out by damage from an attack,
+      it is not Knocked Out, and its remaining HP becomes 10.
+    condition:
+      type: TEXT
+      text: this Pokémon has full HP and would be Knocked Out by damage from an attack
+    then:
+    - text: it is not Knocked Out, and its remaining HP becomes 10.
+      type: KNOCKOUT
+    else: []
+effects:
+- text: As long as this Pokémon is on your Bench, prevent all damage done to this
+    Pokémon by attacks (both yours and your opponent’s).
+  type: PREVENT
+  name: Tera

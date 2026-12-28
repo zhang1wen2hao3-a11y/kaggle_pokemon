@@ -1,0 +1,28 @@
+id: 160
+name: Joltik
+expansion: SCR
+collection_no: '50'
+stage: BASIC
+category: Basic Pokémon
+hp: 30
+type: LIGHTNING
+weakness:
+- FIGHTING
+resistance: null
+retreat: 1
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: jolting_charge
+  name: Jolting Charge
+  cost:
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: Search your deck for up to 2 Basic {G} Energy cards and up to 2 Basic {L}
+      Energy cards and attach them to your Pokémon in any way you like. Then, shuffle
+      your deck.
+    type: SEARCH

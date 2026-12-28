@@ -1,0 +1,40 @@
+id: 1008
+name: Larry's Braviary
+expansion: ASC
+collection_no: '174'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 130
+type: COLORLESS
+weakness:
+- LIGHTNING
+resistance:
+- FIGHTING
+retreat: 1
+previous_stage: Larry's Rufflet
+species: null
+rule: null
+rule_box: null
+category_tag: Trainer's Pokémon(Larry)
+attacks:
+- id: clutch
+  name: Clutch
+  cost:
+  - type: COLORLESS
+    count: 2
+  effects:
+  - text: During your opponent’s next turn, the Defending Pokémon can’t retreat.
+    type: RESTRICTION
+  base_damage: 50
+  damage_text: '50'
+- id: brave_bird
+  name: Brave Bird
+  cost:
+  - type: COLORLESS
+    count: 3
+  effects:
+  - text: This Pokémon also does 30 damage to itself.
+    type: DAMAGE
+    damage_value: 30
+  base_damage: 120
+  damage_text: '120'

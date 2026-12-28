@@ -1,0 +1,38 @@
+id: 1325
+name: Skuntank
+expansion: CRI
+collection_no: '54'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 110
+type: DARKNESS
+weakness:
+- FIGHTING
+resistance: null
+retreat: 2
+previous_stage: Stunky
+species: Skunk
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: rear_kick
+  name: Rear Kick
+  cost:
+  - type: DARKNESS
+    count: 1
+  effects: []
+  base_damage: 40
+  damage_text: '40'
+- id: smash_turn
+  name: Smash Turn
+  cost:
+  - type: DARKNESS
+    count: 2
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: Switch this Pokémon with 1 of your Benched Pokémon.
+    type: SWITCH
+  base_damage: 100
+  damage_text: '100'

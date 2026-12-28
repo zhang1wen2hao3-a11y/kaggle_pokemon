@@ -1,0 +1,42 @@
+id: 829
+name: Seviper
+expansion: PFL
+collection_no: '62'
+stage: BASIC
+category: Basic Pokémon
+hp: 120
+type: DARKNESS
+weakness:
+- FIGHTING
+resistance: null
+retreat: 1
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: pitch_black_fangs
+  name: Pitch-Black Fangs
+  cost:
+  - type: DARKNESS
+    count: 3
+  effects: []
+  base_damage: 120
+  damage_text: '120'
+abilities:
+- id: excited_power
+  name: Excited Power
+  effects:
+  - type: CONDITIONAL
+    text: If you have any {D} Mega Evolution Pokémon {ex} in play, attacks used by
+      this Pokémon do 120 more damage to your opponent’s Active Pokémon (before applying
+      Weakness and Resistance).
+    condition:
+      type: TEXT
+      text: you have any {D} Mega Evolution Pokémon {ex} in play
+    then:
+    - text: attacks used by this Pokémon do 120 more damage to your opponent’s Active
+        Pokémon (before applying Weakness and Resistance).
+      type: DAMAGE
+    else: []

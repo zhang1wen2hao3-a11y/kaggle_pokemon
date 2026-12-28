@@ -1,0 +1,28 @@
+id: 565
+name: Accelgor
+expansion: WHT
+collection_no: '9'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 100
+type: GRASS
+weakness:
+- FIRE
+resistance: null
+retreat: 1
+previous_stage: Shelmet
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: acid_spray
+  name: Acid Spray
+  cost:
+  - type: GRASS
+    count: 1
+  effects:
+  - text: Flip a coin. If heads, discard an Energy from your opponent’s Active Pokémon.
+    type: COIN_FLIP
+  base_damage: 50
+  damage_text: '50'

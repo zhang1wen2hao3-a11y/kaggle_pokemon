@@ -1,0 +1,55 @@
+id: 99
+name: Hearthflame Mask Ogerpon ex
+expansion: TWM
+collection_no: '40'
+stage: BASIC
+category: Basic Pokémon
+hp: 210
+type: FIRE
+weakness:
+- WATER
+resistance: null
+retreat: 1
+previous_stage: null
+species: null
+rule: Pokémon ex
+rule_box: Pokémon ex
+category_tag: Tera(Fire)
+attacks:
+- id: wrathful_hearth
+  name: Wrathful Hearth
+  cost:
+  - type: FIRE
+    count: 1
+  - type: COLORLESS
+    count: 2
+  effects:
+  - text: This attack does 20 damage for each damage counter on this Pokémon.
+    type: DAMAGE
+    damage_value: 20
+  base_damage: 20
+  damage_modifier: ×
+  damage_text: 20×
+- id: dynamic_blaze
+  name: Dynamic Blaze
+  cost:
+  - type: FIRE
+    count: 3
+  effects:
+  - type: CONDITIONAL
+    text: If your opponent’s Active Pokémon is an Evolution Pokémon, this attack does
+      140 more damage, and discard all Energy from this Pokémon.
+    condition:
+      type: TEXT
+      text: your opponent’s Active Pokémon is an Evolution Pokémon
+    then:
+    - text: this attack does 140 more damage, and discard all Energy from this Pokémon.
+      type: DAMAGE
+    else: []
+  base_damage: 140
+  damage_text: '140'
+effects:
+- text: As long as this Pokémon is on your Bench, prevent all damage done to this
+    Pokémon by attacks (both yours and your opponent’s).
+  type: PREVENT
+  name: Tera

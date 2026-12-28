@@ -1,0 +1,42 @@
+id: 1070
+name: Raticate
+expansion: POR
+collection_no: '61'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 90
+type: COLORLESS
+weakness:
+- FIGHTING
+resistance: null
+retreat: 1
+previous_stage: Rattata
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: scrape_off
+  name: Scrape Off
+  cost:
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: Before doing damage, discard all Pokémon Tools from your opponent’s Active
+      Pokémon.
+    type: DISCARD
+  base_damage: 20
+  damage_text: '20'
+- id: retaliatory_incisors
+  name: Retaliatory Incisors
+  cost:
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: This attack does 40 damage for each damage counter on all of your Benched
+      Rattata.
+    type: DAMAGE
+    damage_value: 40
+  base_damage: 40
+  damage_modifier: ×
+  damage_text: 40×

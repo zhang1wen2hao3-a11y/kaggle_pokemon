@@ -1,0 +1,30 @@
+id: 692
+name: Shroodle
+expansion: MEG
+collection_no: '91'
+stage: BASIC
+category: Basic Pokémon
+hp: 60
+type: DARKNESS
+weakness:
+- FIGHTING
+resistance: null
+retreat: 1
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: poison_jab
+  name: Poison Jab
+  cost:
+  - type: DARKNESS
+    count: 1
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: Your opponent’s Active Pokémon is now Poisoned.
+    type: STATUS
+  base_damage: 20
+  damage_text: '20'

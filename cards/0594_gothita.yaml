@@ -1,0 +1,27 @@
+id: 594
+name: Gothita
+expansion: WHT
+collection_no: '41'
+stage: BASIC
+category: Basic Pokémon
+hp: 70
+type: PSYCHIC
+weakness:
+- DARKNESS
+resistance:
+- FIGHTING
+retreat: 1
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: super_psy_bolt
+  name: Super Psy Bolt
+  cost:
+  - type: PSYCHIC
+    count: 1
+  effects: []
+  base_damage: 20
+  damage_text: '20'

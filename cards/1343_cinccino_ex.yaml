@@ -1,0 +1,44 @@
+id: 1343
+name: Cinccino ex
+expansion: CRI
+collection_no: '73'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 240
+type: COLORLESS
+weakness:
+- FIGHTING
+resistance: null
+retreat: 1
+previous_stage: Minccino
+species: Scarf
+rule: Pokémon ex
+rule_box: Pokémon ex
+category_tag: null
+attacks:
+- id: energized_slap
+  name: Energized Slap
+  cost:
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: This attack does 40 damage for each Energy attached to this Pokémon.
+    type: DAMAGE
+    damage_value: 40
+  base_damage: 40
+  damage_modifier: ×
+  damage_text: 40×
+abilities:
+- id: smooth_coat
+  name: Smooth Coat
+  effects:
+  - type: CONDITIONAL
+    text: If any damage is done to this Pokémon by attacks, flip a coin. If heads,
+      prevent that damage.
+    condition:
+      type: TEXT
+      text: any damage is done to this Pokémon by attacks
+    then:
+    - text: flip a coin. If heads, prevent that damage.
+      type: COIN_FLIP
+    else: []

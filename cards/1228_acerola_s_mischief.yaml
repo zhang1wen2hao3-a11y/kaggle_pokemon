@@ -1,0 +1,23 @@
+id: 1228
+name: Acerola's Mischief
+expansion: MEG
+collection_no: '113'
+stage: SUPPORTER
+category: Supporter
+hp: null
+type: null
+weakness: null
+resistance: null
+retreat: null
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+effects:
+- text: You can use this card only if your opponent has 2 or fewer Prize cards remaining.
+  type: PLAY_CONDITION
+- text: Choose 1 of your Pokémon in play. During your opponent’s next turn, prevent
+    all damage from and effects of attacks done to that Pokémon by your opponent’s
+    Pokémon {ex}.
+  type: PREVENT

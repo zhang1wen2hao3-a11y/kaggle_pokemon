@@ -1,0 +1,29 @@
+id: 841
+name: Jigglypuff
+expansion: PFL
+collection_no: '76'
+stage: BASIC
+category: Basic Pokémon
+hp: 70
+type: COLORLESS
+weakness:
+- FIGHTING
+resistance: null
+retreat: 1
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: ball_roll
+  name: Ball Roll
+  cost:
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: Flip a coin until you get tails. This attack does 20 damage for each heads.
+    type: COIN_FLIP
+  base_damage: 20
+  damage_modifier: ×
+  damage_text: 20×

@@ -1,0 +1,39 @@
+id: 658
+name: Shiftry
+expansion: MEG
+collection_no: '15'
+stage: STAGE_2
+category: Stage 2 Pokémon
+hp: 160
+type: GRASS
+weakness:
+- FIRE
+resistance: null
+retreat: 2
+previous_stage: Nuzleaf
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: reversing_gust
+  name: Reversing Gust
+  cost:
+  - type: GRASS
+    count: 1
+  effects:
+  - text: Flip a coin. If heads, choose 1 of your opponent’s Pokémon. Shuffle that
+      Pokémon and all attached cards into their deck.
+    type: COIN_FLIP
+- id: perplex
+  name: Perplex
+  cost:
+  - type: GRASS
+    count: 1
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: Your opponent’s Active Pokémon is now Confused.
+    type: STATUS
+  base_damage: 100
+  damage_text: '100'

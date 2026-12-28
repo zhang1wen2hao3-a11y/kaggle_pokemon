@@ -1,0 +1,39 @@
+id: 219
+name: Cofagrigus
+expansion: SSP
+collection_no: '83'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 120
+type: PSYCHIC
+weakness:
+- DARKNESS
+resistance:
+- FIGHTING
+retreat: 2
+previous_stage: Yamask
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: law_of_the_underworld
+  name: Law of the Underworld
+  cost:
+  - type: PSYCHIC
+    count: 1
+  effects:
+  - text: Put 6 damage counters on each Pokémon that has an Ability (both yours and
+      your opponent’s).
+    type: DAMAGE
+    damage_value: 6
+- id: spooky_shot
+  name: Spooky Shot
+  cost:
+  - type: PSYCHIC
+    count: 1
+  - type: COLORLESS
+    count: 2
+  effects: []
+  base_damage: 100
+  damage_text: '100'

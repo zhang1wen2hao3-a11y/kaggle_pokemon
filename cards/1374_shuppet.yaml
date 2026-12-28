@@ -1,0 +1,34 @@
+id: 1374
+name: Shuppet
+expansion: PBL
+collection_no: '33'
+stage: BASIC
+category: Basic Pokémon
+hp: 50
+type: PSYCHIC
+weakness:
+- DARKNESS
+resistance:
+- FIGHTING
+retreat: 1
+previous_stage: null
+species: Puppet
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: hang_down
+  name: Hang Down
+  cost:
+  - type: PSYCHIC
+    count: 1
+  effects: []
+  base_damage: 10
+  damage_text: '10'
+abilities:
+- id: hide_n_sneak
+  name: Hide ’n’ Sneak
+  effects:
+  - text: Prevent all effects of your opponent’s Pokémon’s attacks and Abilities done
+      to this Pokémon. (Damage is not an effect.)
+    type: PREVENT

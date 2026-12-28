@@ -1,0 +1,35 @@
+id: 44
+name: Bloodmoon Ursaluna ex
+expansion: TWM
+collection_no: '141'
+stage: BASIC
+category: Basic Pokémon
+hp: 260
+type: COLORLESS
+weakness:
+- FIGHTING
+resistance: null
+retreat: 3
+previous_stage: null
+species: null
+rule: Pokémon ex
+rule_box: Pokémon ex
+category_tag: null
+attacks:
+- id: blood_moon
+  name: Blood Moon
+  cost:
+  - type: COLORLESS
+    count: 5
+  effects:
+  - text: During your next turn, this Pokémon can’t use attacks.
+    type: RESTRICTION
+  base_damage: 240
+  damage_text: '240'
+abilities:
+- id: seasoned_skill
+  name: Seasoned Skill
+  effects:
+  - text: Blood Moon used by this Pokémon costs {C} less for each Prize card your
+      opponent has taken.
+    type: MODIFIER

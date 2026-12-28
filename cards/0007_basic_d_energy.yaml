@@ -1,0 +1,16 @@
+id: 7
+name: Basic {D} Energy
+expansion: SVE
+collection_no: '7'
+stage: BASIC_ENERGY
+category: Basic Energy
+hp: null
+type: DARKNESS
+weakness: null
+resistance: null
+retreat: null
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null

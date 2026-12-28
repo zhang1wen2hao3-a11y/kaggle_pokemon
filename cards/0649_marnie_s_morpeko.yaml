@@ -1,0 +1,28 @@
+id: 649
+name: Marnie's Morpeko
+expansion: DRI
+collection_no: '137'
+stage: BASIC
+category: Basic Pokémon
+hp: 70
+type: DARKNESS
+weakness:
+- GRASS
+resistance: null
+retreat: null
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: Trainer's Pokémon(Marnie)
+attacks:
+- id: spiky_wheel
+  name: Spiky Wheel
+  cost:
+  - type: COLORLESS
+    count: 3
+  effects:
+  - text: This attack does 40 more damage for each {D} Energy attached to this Pokémon.
+    type: DAMAGE
+  base_damage: 20
+  damage_text: '20'

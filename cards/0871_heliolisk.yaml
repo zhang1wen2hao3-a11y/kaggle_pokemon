@@ -1,0 +1,40 @@
+id: 871
+name: Heliolisk
+expansion: ASC
+collection_no: '64'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 120
+type: LIGHTNING
+weakness:
+- FIGHTING
+resistance: null
+retreat: 1
+previous_stage: Helioptile
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: powerful_bolt
+  name: Powerful Bolt
+  cost:
+  - type: LIGHTNING
+    count: 1
+  - type: COLORLESS
+    count: 2
+  effects:
+  - text: Flip a coin for each Energy attached to this Pokémon. This attack does 70
+      damage for each heads.
+    type: COIN_FLIP
+  base_damage: 70
+  damage_modifier: ×
+  damage_text: 70×
+abilities:
+- id: frilled_generator
+  name: Frilled Generator
+  effects:
+  - text: Once during your turn, if you played Canari from your hand this turn, you
+      may use this Ability. Search your deck for up to 2 Basic {L} Energy cards and
+      attach them to this Pokémon. Then, shuffle your deck.
+    type: SEARCH

@@ -1,0 +1,46 @@
+id: 40
+name: Greninja ex
+expansion: TWM
+collection_no: '106'
+stage: STAGE_2
+category: Stage 2 Pokémon
+hp: 310
+type: FIGHTING
+weakness:
+- PSYCHIC
+resistance: null
+retreat: 1
+previous_stage: Frogadier
+species: null
+rule: Pokémon ex
+rule_box: Pokémon ex
+category_tag: Tera(Fighting)
+attacks:
+- id: shinobi_blade
+  name: Shinobi Blade
+  cost:
+  - type: WATER
+    count: 1
+  effects:
+  - text: You may search your deck for a card and put it into your hand. Then, shuffle
+      your deck.
+    type: SEARCH
+  base_damage: 170
+  damage_text: '170'
+- id: mirage_barrage
+  name: Mirage Barrage
+  cost:
+  - type: WATER
+    count: 1
+  - type: COLORLESS
+    count: 2
+  effects:
+  - text: Discard 2 Energy from this Pokémon. This attack does 120 damage to 2 of
+      your opponent’s Pokémon. (Don’t apply Weakness and Resistance for Benched Pokémon.)
+    type: DAMAGE
+    damage_value: 120
+effects:
+- text: As long as this Pokémon is on your Bench, prevent all damage done to this
+    Pokémon by attacks (both yours and your opponent’s).
+  type: PREVENT
+  name: Tera

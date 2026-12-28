@@ -1,0 +1,35 @@
+id: 1327
+name: Garbodor
+expansion: CRI
+collection_no: '57'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 140
+type: DARKNESS
+weakness:
+- FIGHTING
+resistance: null
+retreat: 3
+previous_stage: Trubbish
+species: Trash Heap
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: sludge_bomb
+  name: Sludge Bomb
+  cost:
+  - type: DARKNESS
+    count: 2
+  - type: COLORLESS
+    count: 1
+  effects: []
+  base_damage: 100
+  damage_text: '100'
+abilities:
+- id: gloomy_garbage
+  name: Gloomy Garbage
+  effects:
+  - text: Attacks used by your opponent’s Active Pokémon that has a Pokémon Tool attached
+      do 20 less damage (before applying Weakness and Resistance).
+    type: DAMAGE

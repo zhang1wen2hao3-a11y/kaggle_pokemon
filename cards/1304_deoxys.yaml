@@ -1,0 +1,41 @@
+id: 1304
+name: Deoxys
+expansion: CRI
+collection_no: '32'
+stage: BASIC
+category: Basic Pokémon
+hp: 120
+type: PSYCHIC
+weakness:
+- DARKNESS
+resistance:
+- FIGHTING
+retreat: 2
+previous_stage: null
+species: DNA
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: psyspear
+  name: Psyspear
+  cost:
+  - type: PSYCHIC
+    count: 3
+  effects:
+  - type: CONDITIONAL
+    text: If this Pokémon has at least 2 extra Energy attached (in addition to this
+      attack’s cost), this attack also does 120 damage to 1 of your opponent’s Benched
+      Pokémon. (Don’t apply Weakness and Resistance for Benched Pokémon.)
+    condition:
+      type: TEXT
+      text: this Pokémon has at least 2 extra Energy attached (in addition to this
+        attack’s cost)
+    then:
+    - text: this attack also does 120 damage to 1 of your opponent’s Benched Pokémon.
+        (Don’t apply Weakness and Resistance for Benched Pokémon.)
+      type: DAMAGE
+      damage_value: 120
+    else: []
+  base_damage: 120
+  damage_text: '120'

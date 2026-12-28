@@ -1,0 +1,41 @@
+id: 163
+name: Slowking
+expansion: SCR
+collection_no: '58'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 120
+type: PSYCHIC
+weakness:
+- DARKNESS
+resistance:
+- FIGHTING
+retreat: 3
+previous_stage: Slowpoke
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: seek_inspiration
+  name: Seek Inspiration
+  cost:
+  - type: PSYCHIC
+    count: 1
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: Discard the top card of your deck, and if that card is a Pokémon that doesn’t
+      have a Rule Box, choose 1 of its attacks and use it as this attack. (Pokémon
+      {ex}, Pokémon {V}, etc. have Rule Boxes.)
+    type: DISCARD
+- id: super_psy_bolt
+  name: Super Psy Bolt
+  cost:
+  - type: PSYCHIC
+    count: 2
+  - type: COLORLESS
+    count: 1
+  effects: []
+  base_damage: 120
+  damage_text: '120'

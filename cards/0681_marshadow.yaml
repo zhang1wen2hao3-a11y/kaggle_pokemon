@@ -1,0 +1,38 @@
+id: 681
+name: Marshadow
+expansion: MEG
+collection_no: '80'
+stage: BASIC
+category: Basic Pokémon
+hp: 90
+type: FIGHTING
+weakness:
+- PSYCHIC
+resistance: null
+retreat: 1
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: shadowy_side_kick
+  name: Shadowy Side Kick
+  cost:
+  - type: FIGHTING
+    count: 2
+  effects:
+  - type: CONDITIONAL
+    text: If your opponent’s Pokémon is Knocked Out by damage from this attack, during
+      your opponent’s next turn, prevent all damage from and effects of attacks done
+      to this Pokémon.
+    condition:
+      type: TEXT
+      text: your opponent’s Pokémon is Knocked Out by damage from this attack
+    then:
+    - text: during your opponent’s next turn, prevent all damage from and effects
+        of attacks done to this Pokémon.
+      type: PREVENT
+    else: []
+  base_damage: 60
+  damage_text: '60'

@@ -1,0 +1,22 @@
+id: 1426
+name: Gladion’s Final Battle
+expansion: PBL
+collection_no: '77'
+stage: SUPPORTER
+category: Supporter
+hp: null
+type: null
+weakness: null
+resistance: null
+retreat: null
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+effects:
+- text: "You can use this card only when it is the last card in your hand.\r\nDuring\
+    \ this turn, attacks used by your Pokémon that don’t have a Rule Box do 80 more\
+    \ damage to your opponent’s Active Pokémon (before applying Weakness and Resistance).\
+    \ (Pokémon {ex}, Pokémon {V}, etc. have Rule Boxes.)"
+  type: DAMAGE

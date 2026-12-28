@@ -1,0 +1,38 @@
+id: 616
+name: Deino
+expansion: WHT
+collection_no: '65'
+stage: BASIC
+category: Basic Pokémon
+hp: 80
+type: DARKNESS
+weakness:
+- GRASS
+resistance: null
+retreat: 2
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: body_slam
+  name: Body Slam
+  cost:
+  - type: COLORLESS
+    count: 2
+  effects:
+  - text: Flip a coin. If heads, your opponent’s Active Pokémon is now Paralyzed.
+    type: COIN_FLIP
+  base_damage: 20
+  damage_text: '20'
+- id: darkness_fang
+  name: Darkness Fang
+  cost:
+  - type: DARKNESS
+    count: 1
+  - type: COLORLESS
+    count: 2
+  effects: []
+  base_damage: 50
+  damage_text: '50'

@@ -1,0 +1,41 @@
+id: 396
+name: Mow Rotom
+expansion: DRI
+collection_no: '9'
+stage: BASIC
+category: Basic Pokémon
+hp: 70
+type: GRASS
+weakness:
+- FIRE
+resistance: null
+retreat: 1
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: trimming_mower
+  name: Trimming Mower
+  cost:
+  - type: GRASS
+    count: 1
+  effects:
+  - text: Discard a Stadium in play.
+    type: DISCARD
+  base_damage: 20
+  damage_text: '20'
+- id: gadget_show
+  name: Gadget Show
+  cost:
+  - type: COLORLESS
+    count: 2
+  effects:
+  - text: This attack does 30 damage for each Pokémon Tool attached to all of your
+      Pokémon.
+    type: DAMAGE
+    damage_value: 30
+  base_damage: 30
+  damage_modifier: ×
+  damage_text: 30×

@@ -1,0 +1,20 @@
+id: 1134
+name: Team Rocket's Transceiver
+expansion: DRI
+collection_no: '178'
+stage: ITEM
+category: Item
+hp: null
+type: null
+weakness: null
+resistance: null
+retreat: null
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+effects:
+- text: Search your deck for a Supporter card that has “Team Rocket” in its name,
+    reveal it, and put it into your hand. Then, shuffle your deck.
+  type: SEARCH

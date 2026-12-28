@@ -1,0 +1,38 @@
+id: 1285
+name: Delphox
+expansion: CRI
+collection_no: '13'
+stage: STAGE_2
+category: Stage 2 Pokémon
+hp: 160
+type: FIRE
+weakness:
+- WATER
+resistance: null
+retreat: 2
+previous_stage: Braixen
+species: Fox
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: energized_storm
+  name: Energized Storm
+  cost:
+  - type: FIRE
+    count: 2
+  effects:
+  - text: This attack does 30 damage for each Energy attached to all Pokémon.
+    type: DAMAGE
+    damage_value: 30
+  base_damage: 30
+  damage_modifier: ×
+  damage_text: 30×
+abilities:
+- id: flaring_magic
+  name: Flaring Magic
+  effects:
+  - text: Once during your turn, you may discard a Basic {R} Energy card from your
+      hand in order to use this Ability. Draw cards until you have 7 cards in your
+      hand.
+    type: DISCARD

@@ -1,0 +1,53 @@
+id: 886
+name: Mega Hawlucha ex
+expansion: ASC
+collection_no: '116'
+stage: BASIC
+category: Basic Pokémon
+hp: 250
+type: FIGHTING
+weakness:
+- PSYCHIC
+resistance: null
+retreat: 1
+previous_stage: null
+species: null
+rule: Mega Pokémon ex
+rule_box: Mega Pokémon ex
+category_tag: null
+attacks:
+- id: somersault_dive
+  name: Somersault Dive
+  cost:
+  - type: FIGHTING
+    count: 2
+  - type: COLORLESS
+    count: 1
+  effects:
+  - type: CONDITIONAL
+    text: If a Stadium is in play, this attack does 140 more damage. Then, discard
+      that Stadium.
+    condition:
+      type: TEXT
+      text: a Stadium is in play
+    then:
+    - text: this attack does 140 more damage. Then, discard that Stadium.
+      type: DAMAGE
+    else: []
+  base_damage: 120
+  damage_text: '120'
+abilities:
+- id: tenacious_body
+  name: Tenacious Body
+  effects:
+  - type: CONDITIONAL
+    text: If this Pokémon would be Knocked Out by damage from an attack, flip a coin.
+      If heads, this Pokémon is not Knocked Out, and its remaining HP becomes 10.
+    condition:
+      type: TEXT
+      text: this Pokémon would be Knocked Out by damage from an attack
+    then:
+    - text: flip a coin. If heads, this Pokémon is not Knocked Out, and its remaining
+        HP becomes 10.
+      type: COIN_FLIP
+    else: []

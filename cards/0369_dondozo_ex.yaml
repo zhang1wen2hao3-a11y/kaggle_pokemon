@@ -1,0 +1,44 @@
+id: 369
+name: Dondozo ex
+expansion: DRI
+collection_no: '66'
+stage: BASIC
+category: Basic Pokémon
+hp: 260
+type: WATER
+weakness:
+- LIGHTNING
+resistance: null
+retreat: 4
+previous_stage: null
+species: null
+rule: Pokémon ex
+rule_box: Pokémon ex
+category_tag: null
+attacks:
+- id: avenging_billow
+  name: Avenging Billow
+  cost:
+  - type: WATER
+    count: 1
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: This attack does 10 more damage for each damage counter on this Pokémon.
+    type: DAMAGE
+  base_damage: 30
+  damage_text: '30'
+- id: dynamic_dive
+  name: Dynamic Dive
+  cost:
+  - type: WATER
+    count: 2
+  - type: COLORLESS
+    count: 2
+  effects:
+  - text: You may do 120 more damage. If you do, this Pokémon also does 50 damage
+      to itself.
+    type: DAMAGE
+    damage_value: 50
+  base_damage: 120
+  damage_text: '120'

@@ -1,0 +1,35 @@
+id: 283
+name: Mamoswine ex
+expansion: JTG
+collection_no: '79'
+stage: STAGE_2
+category: Stage 2 Pokémon
+hp: 340
+type: FIGHTING
+weakness:
+- GRASS
+resistance: null
+retreat: 4
+previous_stage: Piloswine
+species: null
+rule: Pokémon ex
+rule_box: Pokémon ex
+category_tag: null
+attacks:
+- id: rumbling_march
+  name: Rumbling March
+  cost:
+  - type: FIGHTING
+    count: 2
+  effects:
+  - text: This attack does 40 more damage for each Stage 2 Pokémon on your Bench.
+    type: DAMAGE
+  base_damage: 180
+  damage_text: '180'
+abilities:
+- id: mammoth_hauler
+  name: Mammoth Hauler
+  effects:
+  - text: Once during your turn, you may search your deck for a Pokémon, reveal it,
+      and put it into your hand. Then, shuffle your deck.
+    type: SEARCH

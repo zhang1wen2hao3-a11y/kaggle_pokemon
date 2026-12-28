@@ -1,0 +1,46 @@
+id: 62
+name: Koraidon
+expansion: TEF
+collection_no: '119'
+stage: BASIC
+category: Basic Pokémon
+hp: 140
+type: DRAGON
+weakness: null
+resistance: null
+retreat: 2
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: Ancient
+attacks:
+- id: primordial_beatdown
+  name: Primordial Beatdown
+  cost:
+  - type: FIGHTING
+    count: 1
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: This attack does 30 damage for each of your Ancient Pokémon in play.
+    type: DAMAGE
+    damage_value: 30
+  base_damage: 30
+  damage_modifier: ×
+  damage_text: 30×
+- id: shred
+  name: Shred
+  cost:
+  - type: FIRE
+    count: 1
+  - type: FIGHTING
+    count: 1
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: This attack’s damage isn’t affected by any effects on your opponent’s Active
+      Pokémon.
+    type: IMMUNITY
+  base_damage: 130
+  damage_text: '130'

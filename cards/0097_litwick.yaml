@@ -1,0 +1,37 @@
+id: 97
+name: Litwick
+expansion: TWM
+collection_no: '36'
+stage: BASIC
+category: Basic Pokémon
+hp: 60
+type: FIRE
+weakness:
+- WATER
+resistance: null
+retreat: 1
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: call_for_family
+  name: Call for Family
+  cost:
+  - type: FIRE
+    count: 1
+  effects:
+  - text: Search your deck for a Basic Pokémon and put it onto your Bench. Then, shuffle
+      your deck.
+    type: SEARCH
+- id: live_coal
+  name: Live Coal
+  cost:
+  - type: FIRE
+    count: 1
+  - type: COLORLESS
+    count: 1
+  effects: []
+  base_damage: 20
+  damage_text: '20'

@@ -1,0 +1,44 @@
+id: 1372
+name: Slowbro
+expansion: PBL
+collection_no: '30'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 130
+type: PSYCHIC
+weakness:
+- DARKNESS
+resistance:
+- FIGHTING
+retreat: 3
+previous_stage: Slowpoke
+species: Hermit Crab
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: all_out
+  name: All Out
+  cost:
+  - type: PSYCHIC
+    count: 1
+  effects:
+  - type: CONDITIONAL
+    text: If you have no cards in your hand, this attack does 160 more damage.
+    condition:
+      type: TEXT
+      text: you have no cards in your hand
+    then:
+    - text: this attack does 160 more damage.
+      type: DAMAGE
+    else: []
+  base_damage: 50
+  damage_text: '50'
+- id: zen_headbutt
+  name: Zen Headbutt
+  cost:
+  - type: COLORLESS
+    count: 3
+  effects: []
+  base_damage: 110
+  damage_text: '110'

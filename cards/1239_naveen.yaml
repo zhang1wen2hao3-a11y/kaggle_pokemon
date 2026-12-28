@@ -1,0 +1,21 @@
+id: 1239
+name: Naveen
+expansion: POR
+collection_no: '79'
+stage: SUPPORTER
+category: Supporter
+hp: null
+type: null
+weakness: null
+resistance: null
+retreat: null
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+effects:
+- text: Draw cards until you have 5 cards in your hand. Before drawing cards, you
+    may discard any number of cards from your hand. (If you can’t draw any cards in
+    this way, you can’t use this card.)
+  type: DISCARD

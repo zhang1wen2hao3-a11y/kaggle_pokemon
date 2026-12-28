@@ -1,0 +1,44 @@
+id: 121
+name: Dragapult ex
+expansion: TWM
+collection_no: '130'
+stage: STAGE_2
+category: Stage 2 Pokémon
+hp: 320
+type: DRAGON
+weakness: null
+resistance: null
+retreat: 1
+previous_stage: Drakloak
+species: null
+rule: Pokémon ex
+rule_box: Pokémon ex
+category_tag: Tera(Dragon)
+attacks:
+- id: jet_headbutt
+  name: Jet Headbutt
+  cost:
+  - type: COLORLESS
+    count: 1
+  effects: []
+  base_damage: 70
+  damage_text: '70'
+- id: phantom_dive
+  name: Phantom Dive
+  cost:
+  - type: FIRE
+    count: 1
+  - type: PSYCHIC
+    count: 1
+  effects:
+  - text: Put 6 damage counters on your opponent’s Benched Pokémon in any way you
+      like.
+    type: DAMAGE
+    damage_value: 6
+  base_damage: 200
+  damage_text: '200'
+effects:
+- text: As long as this Pokémon is on your Bench, prevent all damage done to this
+    Pokémon by attacks (both yours and your opponent’s).
+  type: PREVENT
+  name: Tera

@@ -1,0 +1,47 @@
+id: 312
+name: Sandy Shocks
+expansion: TEF
+collection_no: '98'
+stage: BASIC
+category: Basic Pokémon
+hp: 120
+type: FIGHTING
+weakness:
+- GRASS
+resistance: null
+retreat: 2
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: Ancient
+attacks:
+- id: magnetic_burst
+  name: Magnetic Burst
+  cost:
+  - type: FIGHTING
+    count: 1
+  effects:
+  - type: CONDITIONAL
+    text: If you have 3 or more Energy in play, this attack does 70 more damage. This
+      attack’s damage isn’t affected by Weakness.
+    condition:
+      type: TEXT
+      text: you have 3 or more Energy in play
+    then:
+    - text: this attack does 70 more damage. This attack’s damage isn’t affected by
+        Weakness.
+      type: DAMAGE
+    else: []
+  base_damage: 20
+  damage_text: '20'
+- id: power_gem
+  name: Power Gem
+  cost:
+  - type: FIGHTING
+    count: 1
+  - type: COLORLESS
+    count: 1
+  effects: []
+  base_damage: 60
+  damage_text: '60'

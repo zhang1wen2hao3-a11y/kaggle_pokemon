@@ -1,0 +1,21 @@
+id: 1424
+name: Emma
+expansion: CRI
+collection_no: '77'
+stage: SUPPORTER
+category: Supporter
+hp: null
+type: null
+weakness: null
+resistance: null
+retreat: null
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+effects:
+- text: Your opponent reveals their hand, and you draw a card for each Pokémon you
+    find there.
+  type: DRAW
+  draw_count: 1

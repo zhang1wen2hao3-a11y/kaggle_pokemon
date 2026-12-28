@@ -1,0 +1,43 @@
+id: 1393
+name: Malamar
+expansion: PBL
+collection_no: '52'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 120
+type: DARKNESS
+weakness:
+- GRASS
+resistance: null
+retreat: 2
+previous_stage: Inkay
+species: Overturning
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: perplex
+  name: Perplex
+  cost:
+  - type: DARKNESS
+    count: 1
+  effects:
+  - text: Your opponent’s Active Pokémon is now Confused.
+    type: STATUS
+- id: brain_crush
+  name: Brain Crush
+  cost:
+  - type: DARKNESS
+    count: 1
+  effects:
+  - type: CONDITIONAL
+    text: If your opponent’s Active Pokémon isn’t Confused, this attack does nothing.
+    condition:
+      type: TEXT
+      text: your opponent’s Active Pokémon isn’t Confused
+    then:
+    - text: this attack does nothing.
+      type: DAMAGE
+    else: []
+  base_damage: 130
+  damage_text: '130'

@@ -1,0 +1,37 @@
+id: 1319
+name: Claydol
+expansion: CRI
+collection_no: '47'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 120
+type: FIGHTING
+weakness:
+- GRASS
+resistance: null
+retreat: 2
+previous_stage: Baltoy
+species: Clay Doll
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: devolution_ray
+  name: Devolution Ray
+  cost:
+  - type: FIGHTING
+    count: 1
+  effects:
+  - type: CONDITIONAL
+    text: If your opponent’s Active Pokémon is an evolved Pokémon, devolve it by putting
+      the highest Stage Evolution card on it into your opponent’s hand.
+    condition:
+      type: TEXT
+      text: your opponent’s Active Pokémon is an evolved Pokémon
+    then:
+    - text: devolve it by putting the highest Stage Evolution card on it into your
+        opponent’s hand.
+      type: DEVOLVE
+    else: []
+  base_damage: 50
+  damage_text: '50'

@@ -1,0 +1,51 @@
+id: 372
+name: Electivire ex
+expansion: DRI
+collection_no: '69'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 280
+type: LIGHTNING
+weakness:
+- FIGHTING
+resistance: null
+retreat: 4
+previous_stage: Electabuzz
+species: null
+rule: Pokémon ex
+rule_box: Pokémon ex
+category_tag: null
+attacks:
+- id: dual_bolt
+  name: Dual Bolt
+  cost:
+  - type: LIGHTNING
+    count: 1
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: This attack does 50 damage to 2 of your opponent’s Pokémon. (Don’t apply
+      Weakness and Resistance for Benched Pokémon.)
+    type: DAMAGE
+    damage_value: 50
+- id: high_voltage_press
+  name: High-Voltage Press
+  cost:
+  - type: LIGHTNING
+    count: 2
+  - type: COLORLESS
+    count: 1
+  effects:
+  - type: CONDITIONAL
+    text: If this Pokémon has at least 2 extra Energy attached (in addition to this
+      attack’s cost), this attack does 100 more damage.
+    condition:
+      type: TEXT
+      text: this Pokémon has at least 2 extra Energy attached (in addition to this
+        attack’s cost)
+    then:
+    - text: this attack does 100 more damage.
+      type: DAMAGE
+    else: []
+  base_damage: 180
+  damage_text: '180'

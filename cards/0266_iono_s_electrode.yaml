@@ -1,0 +1,37 @@
+id: 266
+name: Iono’s Electrode
+expansion: JTG
+collection_no: '48'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 100
+type: LIGHTNING
+weakness:
+- FIGHTING
+resistance: null
+retreat: null
+previous_stage: Iono’s Voltorb
+species: null
+rule: null
+rule_box: null
+category_tag: Trainer's Pokémon(Iono)
+attacks:
+- id: thump_thump_boom
+  name: Thump-Thump Boom
+  cost:
+  - type: LIGHTNING
+    count: 2
+  effects:
+  - text: This Pokémon does 100 damage to itself. Flip a coin. If heads, your opponent’s
+      Active Pokémon is Knocked Out.
+    type: COIN_FLIP
+- id: electric_ball
+  name: Electric Ball
+  cost:
+  - type: LIGHTNING
+    count: 2
+  - type: COLORLESS
+    count: 1
+  effects: []
+  base_damage: 100
+  damage_text: '100'

@@ -1,0 +1,23 @@
+id: 1240
+name: Rosa's Encouragement
+expansion: POR
+collection_no: '84'
+stage: SUPPORTER
+category: Supporter
+hp: null
+type: null
+weakness: null
+resistance: null
+retreat: null
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+effects:
+- text: You can use this card only if you have more Prize cards remaining than your
+    opponent.
+  type: PLAY_CONDITION
+- text: Attach up to 2 Basic Energy cards from your discard pile to 1 of your Stage
+    2 Pokémon.
+  type: DISCARD

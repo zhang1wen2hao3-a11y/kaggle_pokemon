@@ -1,0 +1,38 @@
+id: 1380
+name: Dhelmise
+expansion: PBL
+collection_no: '39'
+stage: BASIC
+category: Basic Pokémon
+hp: 140
+type: PSYCHIC
+weakness:
+- DARKNESS
+resistance:
+- FIGHTING
+retreat: 3
+previous_stage: null
+species: Sea Creeper
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: vengeful_anchor
+  name: Vengeful Anchor
+  cost:
+  - type: PSYCHIC
+    count: 1
+  effects:
+  - type: CONDITIONAL
+    text: If you have 4 or more Pokémon that have the Hide ’n’ Sneak Ability in your
+      discard pile, this attack does 140 more damage.
+    condition:
+      type: TEXT
+      text: you have 4 or more Pokémon that have the Hide ’n’ Sneak Ability in your
+        discard pile
+    then:
+    - text: this attack does 140 more damage.
+      type: DAMAGE
+    else: []
+  base_damage: 30
+  damage_text: '30'

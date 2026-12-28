@@ -1,0 +1,37 @@
+id: 986
+name: Brute Bonnet
+expansion: TWM
+collection_no: '118'
+stage: BASIC
+category: Basic Pokémon
+hp: 120
+type: DARKNESS
+weakness:
+- GRASS
+resistance: null
+retreat: 3
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: Ancient
+attacks:
+- id: poison_spray
+  name: Poison Spray
+  cost:
+  - type: DARKNESS
+    count: 1
+  effects:
+  - text: Your opponent’s Active Pokémon is now Poisoned.
+    type: STATUS
+- id: relentless_punches
+  name: Relentless Punches
+  cost:
+  - type: DARKNESS
+    count: 3
+  effects:
+  - text: This attack does 50 more damage for each damage counter on your opponent’s
+      Active Pokémon.
+    type: DAMAGE
+  base_damage: 50
+  damage_text: '50'

@@ -1,0 +1,27 @@
+id: 1320
+name: Zubat
+expansion: CRI
+collection_no: '49'
+stage: BASIC
+category: Basic Pokémon
+hp: 40
+type: DARKNESS
+weakness:
+- LIGHTNING
+resistance:
+- FIGHTING
+retreat: null
+previous_stage: null
+species: Bat
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: supersonic
+  name: Supersonic
+  cost:
+  - type: DARKNESS
+    count: 1
+  effects:
+  - text: Your opponent’s Active Pokémon is now Confused.
+    type: STATUS

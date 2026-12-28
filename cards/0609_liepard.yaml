@@ -1,0 +1,28 @@
+id: 609
+name: Liepard
+expansion: WHT
+collection_no: '56'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 110
+type: DARKNESS
+weakness:
+- GRASS
+resistance: null
+retreat: 1
+previous_stage: Purrloin
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: knock_off
+  name: Knock Off
+  cost:
+  - type: DARKNESS
+    count: 1
+  effects:
+  - text: Discard a random card from your opponent’s hand.
+    type: DISCARD
+  base_damage: 50
+  damage_text: '50'

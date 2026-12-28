@@ -1,0 +1,21 @@
+id: 1130
+name: Arven's Sandwich
+expansion: DRI
+collection_no: '161'
+stage: ITEM
+category: Item
+hp: null
+type: null
+weakness: null
+resistance: null
+retreat: null
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+effects:
+- text: Heal 30 damage from your Active Pokémon. If that Pokémon is an Arven’s Pokémon,
+    heal 100 damage from it instead.
+  type: HEAL
+  heal_count: 30

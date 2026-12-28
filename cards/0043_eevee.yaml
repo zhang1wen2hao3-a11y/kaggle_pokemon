@@ -1,0 +1,37 @@
+id: 43
+name: Eevee
+expansion: TWM
+collection_no: '135'
+stage: BASIC
+category: Basic Pokémon
+hp: 50
+type: COLORLESS
+weakness:
+- FIGHTING
+resistance: null
+retreat: 1
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: ascension
+  name: Ascension
+  cost:
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: Search your deck for a card that evolves from this Pokémon and put it onto
+      this Pokémon to evolve it. Then, shuffle your deck.
+    type: SEARCH
+- id: quick_attack
+  name: Quick Attack
+  cost:
+  - type: COLORLESS
+    count: 3
+  effects:
+  - text: Flip a coin. If heads, this attack does 20 more damage.
+    type: COIN_FLIP
+  base_damage: 20
+  damage_text: '20'

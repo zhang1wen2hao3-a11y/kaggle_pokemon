@@ -1,0 +1,49 @@
+id: 905
+name: Rayquaza
+expansion: ASC
+collection_no: '153'
+stage: BASIC
+category: Basic Pokémon
+hp: 120
+type: DRAGON
+weakness: null
+resistance: null
+retreat: 1
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: breakthrough_assault
+  name: Breakthrough Assault
+  cost:
+  - type: LIGHTNING
+    count: 1
+  - type: COLORLESS
+    count: 1
+  effects:
+  - type: CONDITIONAL
+    text: If this Pokémon moved from your Bench to the Active Spot this turn, this
+      attack does 90 more damage.
+    condition:
+      type: TEXT
+      text: this Pokémon moved from your Bench to the Active Spot this turn
+    then:
+    - text: this attack does 90 more damage.
+      type: DAMAGE
+    else: []
+  base_damage: 20
+  damage_text: '20'
+- id: dragon_claw
+  name: Dragon Claw
+  cost:
+  - type: FIRE
+    count: 1
+  - type: LIGHTNING
+    count: 1
+  - type: COLORLESS
+    count: 1
+  effects: []
+  base_damage: 130
+  damage_text: '130'

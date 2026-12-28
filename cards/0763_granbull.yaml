@@ -1,0 +1,48 @@
+id: 763
+name: Granbull
+expansion: PFL
+collection_no: '38'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 130
+type: PSYCHIC
+weakness:
+- METAL
+resistance: null
+retreat: 2
+previous_stage: Snubbull
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: bite
+  name: Bite
+  cost:
+  - type: PSYCHIC
+    count: 1
+  - type: COLORLESS
+    count: 1
+  effects: []
+  base_damage: 50
+  damage_text: '50'
+- id: finishing_blow
+  name: Finishing Blow
+  cost:
+  - type: PSYCHIC
+    count: 2
+  - type: COLORLESS
+    count: 1
+  effects:
+  - type: CONDITIONAL
+    text: If your opponent’s Active Pokémon already has any damage counters on it,
+      this attack does 90 more damage.
+    condition:
+      type: TEXT
+      text: your opponent’s Active Pokémon already has any damage counters on it
+    then:
+    - text: this attack does 90 more damage.
+      type: DAMAGE
+    else: []
+  base_damage: 90
+  damage_text: '90'

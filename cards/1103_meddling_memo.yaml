@@ -1,0 +1,20 @@
+id: 1103
+name: Meddling Memo
+expansion: SSP
+collection_no: '181'
+stage: ITEM
+category: Item
+hp: null
+type: null
+weakness: null
+resistance: null
+retreat: null
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+effects:
+- text: Your opponent counts the cards in their hand, shuffles those cards, and puts
+    them on the bottom of their deck. If they do, they draw that many cards.
+  type: DRAW

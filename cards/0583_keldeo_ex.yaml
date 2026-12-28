@@ -1,0 +1,51 @@
+id: 583
+name: Keldeo ex
+expansion: WHT
+collection_no: '30'
+stage: BASIC
+category: Basic Pokémon
+hp: 210
+type: WATER
+weakness:
+- LIGHTNING
+resistance: null
+retreat: 2
+previous_stage: null
+species: null
+rule: Pokémon ex
+rule_box: Pokémon ex
+category_tag: null
+attacks:
+- id: gale_thrust
+  name: Gale Thrust
+  cost:
+  - type: WATER
+    count: 1
+  - type: COLORLESS
+    count: 1
+  effects:
+  - type: CONDITIONAL
+    text: If this Pokémon moved from your Bench to the Active Spot this turn, this
+      attack does 90 more damage.
+    condition:
+      type: TEXT
+      text: this Pokémon moved from your Bench to the Active Spot this turn
+    then:
+    - text: this attack does 90 more damage.
+      type: DAMAGE
+    else: []
+  base_damage: 30
+  damage_text: '30'
+- id: sonic_edge
+  name: Sonic Edge
+  cost:
+  - type: WATER
+    count: 1
+  - type: COLORLESS
+    count: 2
+  effects:
+  - text: This attack’s damage isn’t affected by any effects on your opponent’s Active
+      Pokémon.
+    type: IMMUNITY
+  base_damage: 120
+  damage_text: '120'

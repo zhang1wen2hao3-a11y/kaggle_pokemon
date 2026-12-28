@@ -1,0 +1,36 @@
+id: 966
+name: Slurpuff
+expansion: ASC
+collection_no: '94'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 120
+type: PSYCHIC
+weakness:
+- METAL
+resistance: null
+retreat: 2
+previous_stage: Swirlix
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: tackle
+  name: Tackle
+  cost:
+  - type: PSYCHIC
+    count: 1
+  effects: []
+  base_damage: 40
+  damage_text: '40'
+- id: magical_shot
+  name: Magical Shot
+  cost:
+  - type: PSYCHIC
+    count: 1
+  - type: COLORLESS
+    count: 1
+  effects: []
+  base_damage: 70
+  damage_text: '70'

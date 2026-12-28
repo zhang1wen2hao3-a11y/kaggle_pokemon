@@ -1,0 +1,41 @@
+id: 636
+name: Steven's Claydol
+expansion: DRI
+collection_no: '84'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 120
+type: PSYCHIC
+weakness:
+- DARKNESS
+resistance:
+- FIGHTING
+retreat: 2
+previous_stage: Steven's Baltoy
+species: null
+rule: null
+rule_box: null
+category_tag: Trainer's Pokémon(Steven)
+attacks:
+- id: eerie_light
+  name: Eerie Light
+  cost:
+  - type: PSYCHIC
+    count: 1
+  effects:
+  - text: Your opponent’s Active Pokémon is now Confused.
+    type: STATUS
+  base_damage: 20
+  damage_text: '20'
+- id: clay_blast
+  name: Clay Blast
+  cost:
+  - type: PSYCHIC
+    count: 2
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: Discard all Energy from this Pokémon.
+    type: DISCARD
+  base_damage: 220
+  damage_text: '220'

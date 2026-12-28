@@ -1,0 +1,37 @@
+id: 634
+name: Tornadus
+expansion: WHT
+collection_no: '78'
+stage: BASIC
+category: Basic Pokémon
+hp: 120
+type: COLORLESS
+weakness:
+- LIGHTNING
+resistance:
+- FIGHTING
+retreat: 1
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: wrapped_in_wind
+  name: Wrapped in Wind
+  cost:
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: Attach a Basic Energy card from your hand to this Pokémon.
+    type: ATTACH
+- id: hurricane
+  name: Hurricane
+  cost:
+  - type: COLORLESS
+    count: 3
+  effects:
+  - text: Move a Basic Energy from this Pokémon to 1 of your Benched Pokémon.
+    type: MOVE
+  base_damage: 100
+  damage_text: '100'

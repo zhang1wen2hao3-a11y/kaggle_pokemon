@@ -5,3 +5,6 @@ out/
 # local reference snapshot (not part of implementation)
 docs/# 14th Place Solution _ Kaggle.html
 docs/# 14th Place Solution _ Kaggle_files/
+
+# generated/local data (reproducible; not part of the repository)
+data/

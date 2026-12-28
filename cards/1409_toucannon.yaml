@@ -1,0 +1,37 @@
+id: 1409
+name: Toucannon
+expansion: PBL
+collection_no: '68'
+stage: STAGE_2
+category: Stage 2 Pokémon
+hp: 150
+type: COLORLESS
+weakness:
+- LIGHTNING
+resistance:
+- FIGHTING
+retreat: 2
+previous_stage: Trumbeak
+species: Cannon
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: feather_rondo
+  name: Feather Rondo
+  cost:
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: This attack does 20 more damage for each Benched Pokémon (both yours and
+      your opponent’s).
+    type: DAMAGE
+  base_damage: 60
+  damage_text: '60'
+abilities:
+- id: aerial_draw
+  name: Aerial Draw
+  effects:
+  - text: Once during your turn, you may use this Ability. Draw a card.
+    type: DRAW
+    draw_count: 1

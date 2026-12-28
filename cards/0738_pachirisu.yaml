@@ -1,0 +1,30 @@
+id: 738
+name: Pachirisu
+expansion: MEG
+collection_no: '51'
+stage: BASIC
+category: Basic Pokémon
+hp: 70
+type: LIGHTNING
+weakness:
+- FIGHTING
+resistance: null
+retreat: 1
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: electrified_incisors
+  name: Electrified Incisors
+  cost:
+  - type: LIGHTNING
+    count: 1
+  effects:
+  - text: During your opponent’s next turn, whenever they attach an Energy card from
+      their hand to the Defending Pokémon, place 8 damage counters on that Pokémon.
+    type: DAMAGE
+    damage_value: 8
+  base_damage: 10
+  damage_text: '10'

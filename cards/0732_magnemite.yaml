@@ -1,0 +1,26 @@
+id: 732
+name: Magnemite
+expansion: MEG
+collection_no: '45'
+stage: BASIC
+category: Basic Pokémon
+hp: 70
+type: LIGHTNING
+weakness:
+- FIGHTING
+resistance: null
+retreat: 1
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: beam
+  name: Beam
+  cost:
+  - type: LIGHTNING
+    count: 1
+  effects: []
+  base_damage: 10
+  damage_text: '10'

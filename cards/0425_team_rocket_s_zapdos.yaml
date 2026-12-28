@@ -1,0 +1,50 @@
+id: 425
+name: Team Rocket's Zapdos
+expansion: DRI
+collection_no: '70'
+stage: BASIC
+category: Basic Pokémon
+hp: 120
+type: LIGHTNING
+weakness:
+- LIGHTNING
+resistance:
+- FIGHTING
+retreat: 1
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: Trainer's Pokémon(Team Rocket)
+attacks:
+- id: jamming_wing
+  name: Jamming Wing
+  cost:
+  - type: COLORLESS
+    count: 2
+  effects:
+  - text: You may move an Energy from your opponent’s Active Pokémon to 1 of their
+      Benched Pokémon.
+    type: MOVE
+  base_damage: 30
+  damage_text: '30'
+- id: wicked_thunder
+  name: Wicked Thunder
+  cost:
+  - type: LIGHTNING
+    count: 1
+  - type: COLORLESS
+    count: 2
+  effects:
+  - type: CONDITIONAL
+    text: If this Pokémon has any Team Rocket’s Energy attached, this attack does
+      60 more damage.
+    condition:
+      type: TEXT
+      text: this Pokémon has any Team Rocket’s Energy attached
+    then:
+    - text: this attack does 60 more damage.
+      type: DAMAGE
+    else: []
+  base_damage: 60
+  damage_text: '60'

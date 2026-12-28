@@ -1,0 +1,37 @@
+id: 280
+name: Lillie’s Comfey
+expansion: JTG
+collection_no: '68'
+stage: BASIC
+category: Basic Pokémon
+hp: 70
+type: PSYCHIC
+weakness:
+- METAL
+resistance: null
+retreat: 1
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: Trainer's Pokémon(Lillie)
+attacks:
+- id: inviting_flowers
+  name: Inviting Flowers
+  cost:
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: You may search your deck for any number of Basic Lillie’s Pokémon and put
+      them onto your Bench. Then, shuffle your deck.
+    type: SEARCH
+- id: fade_out
+  name: Fade Out
+  cost:
+  - type: PSYCHIC
+    count: 1
+  effects:
+  - text: Put this Pokémon and all attached cards into your hand.
+    type: ATTACH
+  base_damage: 30
+  damage_text: '30'

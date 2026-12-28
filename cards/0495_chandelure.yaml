@@ -1,0 +1,46 @@
+id: 495
+name: Chandelure
+expansion: WHT
+collection_no: '18'
+stage: STAGE_2
+category: Stage 2 Pokémon
+hp: 150
+type: FIRE
+weakness:
+- WATER
+resistance: null
+retreat: 2
+previous_stage: Lampent
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: incendiary_pillar
+  name: Incendiary Pillar
+  cost:
+  - type: FIRE
+    count: 1
+  effects:
+  - type: CONDITIONAL
+    text: If you have 10 or more Basic {R} Energy cards in your discard pile, this
+      attack does 100 more damage.
+    condition:
+      type: TEXT
+      text: you have 10 or more Basic {R} Energy cards in your discard pile
+    then:
+    - text: this attack does 100 more damage.
+      type: DAMAGE
+    else: []
+  base_damage: 50
+  damage_text: '50'
+- id: burn_it_all_up
+  name: Burn It All Up
+  cost:
+  - type: FIRE
+    count: 2
+  effects:
+  - text: Discard all Energy from this Pokémon.
+    type: DISCARD
+  base_damage: 180
+  damage_text: '180'

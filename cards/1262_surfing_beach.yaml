@@ -1,0 +1,20 @@
+id: 1262
+name: Surfing Beach
+expansion: MEG
+collection_no: '129'
+stage: STADIUM
+category: Stadium
+hp: null
+type: null
+weakness: null
+resistance: null
+retreat: null
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+effects:
+- text: Once during each player’s turn, that player may switch their Active {W} Pokémon
+    with 1 of their Benched {W} Pokémon.
+  type: SWITCH

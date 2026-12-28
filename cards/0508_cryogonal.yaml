@@ -1,0 +1,36 @@
+id: 508
+name: Cryogonal
+expansion: BLK
+collection_no: '27'
+stage: BASIC
+category: Basic Pokémon
+hp: 90
+type: WATER
+weakness:
+- METAL
+resistance: null
+retreat: 1
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: drag_off
+  name: Drag Off
+  cost:
+  - type: WATER
+    count: 1
+  effects:
+  - text: Switch in 1 of your opponent’s Benched Pokémon to the Active Spot. This
+      attack does 20 damage to the new Active Pokémon.
+    type: DAMAGE
+    damage_value: 20
+- id: icicle
+  name: Icicle
+  cost:
+  - type: WATER
+    count: 1
+  effects: []
+  base_damage: 30
+  damage_text: '30'

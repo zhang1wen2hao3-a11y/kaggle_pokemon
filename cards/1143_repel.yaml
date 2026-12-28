@@ -1,0 +1,20 @@
+id: 1143
+name: Repel
+expansion: MEG
+collection_no: '126'
+stage: ITEM
+category: Item
+hp: null
+type: null
+weakness: null
+resistance: null
+retreat: null
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+effects:
+- text: Switch out your opponent’s Active Pokémon to the Bench. (Your opponent chooses
+    the new Active Pokémon.)
+  type: SWITCH

@@ -1,0 +1,22 @@
+id: 1427
+name: Rust Syndicate Grunt
+expansion: PBL
+collection_no: '81'
+stage: SUPPORTER
+category: Supporter
+hp: null
+type: null
+weakness: null
+resistance: null
+retreat: null
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+effects:
+- text: You can use this card only if any of your Pokémon were Knocked Out during
+    your opponent’s last turn.
+  type: KNOCKOUT
+- text: Discard an Energy from 1 of your opponent’s Pokémon.
+  type: DISCARD

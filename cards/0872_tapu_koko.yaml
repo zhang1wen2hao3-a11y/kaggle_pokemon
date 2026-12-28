@@ -1,0 +1,48 @@
+id: 872
+name: Tapu Koko
+expansion: ASC
+collection_no: '67'
+stage: BASIC
+category: Basic Pokémon
+hp: 120
+type: LIGHTNING
+weakness:
+- FIGHTING
+resistance: null
+retreat: 1
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: fast_flight
+  name: Fast Flight
+  cost:
+  - type: LIGHTNING
+    count: 1
+  effects:
+  - type: CONDITIONAL
+    text: If you go first, you can use this attack during your first turn. Discard
+      your hand and draw 5 cards.
+    condition:
+      type: TEXT
+      text: you go first
+    then:
+    - text: you can use this attack during your first turn. Discard your hand and
+        draw 5 cards.
+      type: DISCARD
+      draw_count: 5
+    else: []
+- id: thunder_blast
+  name: Thunder Blast
+  cost:
+  - type: LIGHTNING
+    count: 2
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: Discard 2 Energy from this Pokémon.
+    type: DISCARD
+  base_damage: 130
+  damage_text: '130'

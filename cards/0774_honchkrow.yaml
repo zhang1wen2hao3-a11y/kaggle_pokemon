@@ -1,0 +1,40 @@
+id: 774
+name: Honchkrow
+expansion: PFL
+collection_no: '58'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 130
+type: DARKNESS
+weakness:
+- LIGHTNING
+resistance:
+- FIGHTING
+retreat: 1
+previous_stage: Murkrow
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: wind_of_darkness
+  name: Wind of Darkness
+  cost:
+  - type: DARKNESS
+    count: 1
+  effects: []
+  base_damage: 30
+  damage_text: '30'
+- id: sniping_feathers
+  name: Sniping Feathers
+  cost:
+  - type: DARKNESS
+    count: 2
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: Discard 2 Energy from this Pokémon, and this attack does 120 damage to 1
+      of your opponent’s Pokémon. (Don’t apply Weakness and Resistance for Benched
+      Pokémon.)
+    type: DAMAGE
+    damage_value: 120

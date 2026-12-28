@@ -1,0 +1,35 @@
+id: 102
+name: Milotic
+expansion: TWM
+collection_no: '50'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 120
+type: WATER
+weakness:
+- LIGHTNING
+resistance: null
+retreat: 1
+previous_stage: Feebas
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: hydro_splash
+  name: Hydro Splash
+  cost:
+  - type: WATER
+    count: 1
+  - type: COLORLESS
+    count: 2
+  effects: []
+  base_damage: 100
+  damage_text: '100'
+abilities:
+- id: mentally_calm
+  name: Mentally Calm
+  effects:
+  - text: Your opponent’s Pokémon in play and all attached cards can’t be put into
+      your opponent’s hand.
+    type: ATTACH

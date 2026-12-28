@@ -1,0 +1,36 @@
+id: 725
+name: Clawitzer
+expansion: MEG
+collection_no: '38'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 130
+type: WATER
+weakness:
+- LIGHTNING
+resistance: null
+retreat: 2
+previous_stage: Clauncher
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: aqua_launcher
+  name: Aqua Launcher
+  cost:
+  - type: WATER
+    count: 3
+  effects:
+  - text: Discard all Energy from this Pokémon.
+    type: DISCARD
+  base_damage: 210
+  damage_text: '210'
+abilities:
+- id: fall_back_to_reload
+  name: Fall Back to Reload
+  effects:
+  - text: Once during your turn, when this Pokémon moves from the Active Spot to your
+      Bench, you may use this Ability. Attach up to 2 Basic {W} Energy cards from
+      your hand to this Pokémon.
+    type: ATTACH

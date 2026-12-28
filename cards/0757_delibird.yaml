@@ -1,0 +1,44 @@
+id: 757
+name: Delibird
+expansion: MEG
+collection_no: '105'
+stage: BASIC
+category: Basic Pokémon
+hp: 90
+type: COLORLESS
+weakness:
+- LIGHTNING
+resistance:
+- FIGHTING
+retreat: 1
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: quick_gift
+  name: Quick Gift
+  cost:
+  - type: COLORLESS
+    count: 1
+  effects:
+  - type: CONDITIONAL
+    text: If you go first, you can use this attack during your first turn. Search
+      your deck for a card and put it into your hand. Then, shuffle your deck.
+    condition:
+      type: TEXT
+      text: you go first
+    then:
+    - text: you can use this attack during your first turn. Search your deck for a
+        card and put it into your hand. Then, shuffle your deck.
+      type: SEARCH
+    else: []
+- id: gentle_slap
+  name: Gentle Slap
+  cost:
+  - type: COLORLESS
+    count: 2
+  effects: []
+  base_damage: 30
+  damage_text: '30'

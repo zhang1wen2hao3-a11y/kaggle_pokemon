@@ -1,0 +1,30 @@
+id: 923
+name: Floragato
+expansion: JTG
+collection_no: '17'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 90
+type: GRASS
+weakness:
+- FIRE
+resistance: null
+retreat: 1
+previous_stage: Sprigatito
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: magical_leaf
+  name: Magical Leaf
+  cost:
+  - type: COLORLESS
+    count: 2
+  effects:
+  - text: Flip a coin. If heads, this attack does 30 more damage, and heal 30 damage
+      from this Pokémon.
+    type: COIN_FLIP
+    heal_count: 30
+  base_damage: 30
+  damage_text: '30'

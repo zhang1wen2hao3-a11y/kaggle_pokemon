@@ -1,0 +1,39 @@
+id: 982
+name: Scolipede
+expansion: TWM
+collection_no: '117'
+stage: STAGE_2
+category: Stage 2 Pokémon
+hp: 170
+type: DARKNESS
+weakness:
+- FIGHTING
+resistance: null
+retreat: 3
+previous_stage: Whirlipede
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: dastardly_jab
+  name: Dastardly Jab
+  cost:
+  - type: DARKNESS
+    count: 1
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: Place damage counters on your opponent’s Active Pokémon until its remaining
+      HP is 10.
+    type: DAMAGE
+- id: sludge_bomb
+  name: Sludge Bomb
+  cost:
+  - type: DARKNESS
+    count: 1
+  - type: COLORLESS
+    count: 2
+  effects: []
+  base_damage: 160
+  damage_text: '160'

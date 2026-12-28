@@ -1,0 +1,45 @@
+id: 338
+name: Ethan's Pinsir
+expansion: DRI
+collection_no: '1'
+stage: BASIC
+category: Basic Pokémon
+hp: 120
+type: GRASS
+weakness:
+- FIRE
+resistance: null
+retreat: 2
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: Trainer's Pokémon(Ethan)
+attacks:
+- id: vise_grip
+  name: Vise Grip
+  cost:
+  - type: GRASS
+    count: 1
+  effects: []
+  base_damage: 20
+  damage_text: '20'
+- id: rallying_horn
+  name: Rallying Horn
+  cost:
+  - type: COLORLESS
+    count: 3
+  effects:
+  - type: CONDITIONAL
+    text: If any of your Ethan’s Pokémon were Knocked Out by damage from an attack
+      during your opponent’s last turn, this attack does 100 more damage.
+    condition:
+      type: TEXT
+      text: any of your Ethan’s Pokémon were Knocked Out by damage from an attack
+        during your opponent’s last turn
+    then:
+    - text: this attack does 100 more damage.
+      type: DAMAGE
+    else: []
+  base_damage: 70
+  damage_text: '70'

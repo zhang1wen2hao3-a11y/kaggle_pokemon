@@ -1,0 +1,28 @@
+id: 437
+name: Mankey
+expansion: DRI
+collection_no: '90'
+stage: BASIC
+category: Basic Pokémon
+hp: 70
+type: FIGHTING
+weakness:
+- PSYCHIC
+resistance: null
+retreat: 1
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: wild_kick
+  name: Wild Kick
+  cost:
+  - type: FIGHTING
+    count: 1
+  effects:
+  - text: Flip a coin. If tails, this attack does nothing.
+    type: COIN_FLIP
+  base_damage: 30
+  damage_text: '30'

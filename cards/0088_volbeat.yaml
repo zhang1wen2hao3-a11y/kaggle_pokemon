@@ -1,0 +1,53 @@
+id: 88
+name: Volbeat
+expansion: TWM
+collection_no: '9'
+stage: BASIC
+category: Basic Pokémon
+hp: 70
+type: GRASS
+weakness:
+- FIRE
+resistance: null
+retreat: 1
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: quick_sign
+  name: Quick Sign
+  cost:
+  - type: COLORLESS
+    count: 1
+  effects:
+  - type: CONDITIONAL
+    text: If you go first, you can use this attack during your first turn. Search
+      your deck for up to 2 Basic Pokémon and put them onto your Bench. Then, shuffle
+      your deck.
+    condition:
+      type: TEXT
+      text: you go first
+    then:
+    - text: you can use this attack during your first turn. Search your deck for up
+        to 2 Basic Pokémon and put them onto your Bench. Then, shuffle your deck.
+      type: SEARCH
+    else: []
+- id: coordinated_strike
+  name: Coordinated Strike
+  cost:
+  - type: COLORLESS
+    count: 2
+  effects:
+  - type: CONDITIONAL
+    text: If Illumise is on your Bench, this attack does 60 more damage.
+    condition:
+      type: TEXT
+      text: Illumise is on your Bench
+    then:
+    - text: this attack does 60 more damage.
+      type: DAMAGE
+    else: []
+  base_damage: 20
+  damage_text: '20'

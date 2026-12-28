@@ -1,0 +1,38 @@
+id: 777
+name: Eternatus
+expansion: PFL
+collection_no: '69'
+stage: BASIC
+category: Basic Pokémon
+hp: 150
+type: DARKNESS
+weakness:
+- FIGHTING
+resistance: null
+retreat: 2
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: shatter
+  name: Shatter
+  cost:
+  - type: DARKNESS
+    count: 2
+  effects:
+  - text: Discard a Stadium in play.
+    type: DISCARD
+  base_damage: 50
+  damage_text: '50'
+- id: power_rush
+  name: Power Rush
+  cost:
+  - type: DARKNESS
+    count: 3
+  effects:
+  - text: Flip a coin. If tails, during your next turn, this Pokémon can’t use attacks.
+    type: COIN_FLIP
+  base_damage: 130
+  damage_text: '130'

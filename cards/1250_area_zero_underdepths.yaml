@@ -1,0 +1,34 @@
+id: 1250
+name: Area Zero Underdepths
+expansion: SCR
+collection_no: '131'
+stage: STADIUM
+category: Stadium
+hp: null
+type: null
+weakness: null
+resistance: null
+retreat: null
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+effects:
+- text: Each player who has any Tera Pokémon in play can have up to 8 Pokémon on their
+    Bench.
+  type: MODIFIER
+- type: CONDITIONAL
+  text: If a player no longer has any Tera Pokémon in play, that player discards Pokémon
+    from their Bench until they have 5. When this card leaves play, both players discard
+    Pokémon from their Bench until they have 5, and the player who played this card
+    discards first.
+  condition:
+    type: TEXT
+    text: a player no longer has any Tera Pokémon in play
+  then:
+  - text: that player discards Pokémon from their Bench until they have 5. When this
+      card leaves play, both players discard Pokémon from their Bench until they have
+      5, and the player who played this card discards first.
+    type: DISCARD
+  else: []

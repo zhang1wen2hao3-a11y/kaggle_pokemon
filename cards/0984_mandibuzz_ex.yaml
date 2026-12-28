@@ -1,0 +1,41 @@
+id: 984
+name: Mandibuzz ex
+expansion: ASC
+collection_no: '139'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 260
+type: DARKNESS
+weakness:
+- LIGHTNING
+resistance:
+- FIGHTING
+retreat: 1
+previous_stage: Vullaby
+species: null
+rule: Pokémon ex
+rule_box: Pokémon ex
+category_tag: null
+attacks:
+- id: bone_shot
+  name: Bone Shot
+  cost:
+  - type: COLORLESS
+    count: 2
+  effects:
+  - text: This attack does 50 damage to 1 of your opponent’s Pokémon. (Don’t apply
+      Weakness and Resistance for Benched Pokémon.)
+    type: DAMAGE
+    damage_value: 50
+- id: vulture_claw
+  name: Vulture Claw
+  cost:
+  - type: DARKNESS
+    count: 1
+  - type: COLORLESS
+    count: 2
+  effects:
+  - text: Discard a random card from your opponent’s hand.
+    type: DISCARD
+  base_damage: 160
+  damage_text: '160'

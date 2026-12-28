@@ -1,0 +1,21 @@
+id: 1198
+name: Crispin
+expansion: SCR
+collection_no: '133'
+stage: SUPPORTER
+category: Supporter
+hp: null
+type: null
+weakness: null
+resistance: null
+retreat: null
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+effects:
+- text: Search your deck for up to 2 Basic Energy cards of different types, reveal
+    them, and put 1 of them into your hand. Attach the other to 1 of your Pokémon.
+    Then, shuffle your deck.
+  type: SEARCH

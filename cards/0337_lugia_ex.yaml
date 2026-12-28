@@ -1,0 +1,30 @@
+id: 337
+name: Lugia ex
+expansion: PRE
+collection_no: '82'
+stage: BASIC
+category: Basic Pokémon
+hp: 220
+type: COLORLESS
+weakness:
+- LIGHTNING
+resistance:
+- FIGHTING
+retreat: 2
+previous_stage: null
+species: null
+rule: Pokémon ex
+rule_box: Pokémon ex
+category_tag: null
+attacks:
+- id: hyper_whirlpool
+  name: Hyper Whirlpool
+  cost:
+  - type: COLORLESS
+    count: 3
+  effects:
+  - text: Flip a coin until you get tails. For each heads, discard an Energy from
+      your opponent’s Active Pokémon.
+    type: COIN_FLIP
+  base_damage: 140
+  damage_text: '140'

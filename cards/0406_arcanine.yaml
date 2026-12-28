@@ -1,0 +1,46 @@
+id: 406
+name: Arcanine
+expansion: DRI
+collection_no: '28'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 140
+type: FIRE
+weakness:
+- WATER
+resistance: null
+retreat: 3
+previous_stage: Growlithe
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: flare
+  name: Flare
+  cost:
+  - type: COLORLESS
+    count: 2
+  effects: []
+  base_damage: 50
+  damage_text: '50'
+- id: punishing_fang
+  name: Punishing Fang
+  cost:
+  - type: FIRE
+    count: 1
+  - type: COLORLESS
+    count: 2
+  effects:
+  - type: CONDITIONAL
+    text: If your opponent’s Active Pokémon is a {D} Pokémon, this attack does 100
+      more damage.
+    condition:
+      type: TEXT
+      text: your opponent’s Active Pokémon is a {D} Pokémon
+    then:
+    - text: this attack does 100 more damage.
+      type: DAMAGE
+    else: []
+  base_damage: 100
+  damage_text: '100'

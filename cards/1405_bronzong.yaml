@@ -1,0 +1,40 @@
+id: 1405
+name: Bronzong
+expansion: PBL
+collection_no: '64'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 130
+type: METAL
+weakness:
+- FIRE
+resistance:
+- GRASS
+retreat: 3
+previous_stage: Bronzor
+species: Bronze Bell
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: gentle_slap
+  name: Gentle Slap
+  cost:
+  - type: METAL
+    count: 1
+  effects: []
+  base_damage: 40
+  damage_text: '40'
+- id: metal_block
+  name: Metal Block
+  cost:
+  - type: METAL
+    count: 2
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: During your opponent’s next turn, this Pokémon takes 100 less damage from
+      attacks from Evolution Pokémon (after applying Weakness and Resistance).
+    type: MODIFIER
+  base_damage: 120
+  damage_text: '120'

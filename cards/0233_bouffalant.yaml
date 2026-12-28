@@ -1,0 +1,41 @@
+id: 233
+name: Bouffalant
+expansion: SSP
+collection_no: '151'
+stage: BASIC
+category: Basic Pokémon
+hp: 130
+type: COLORLESS
+weakness:
+- FIGHTING
+resistance: null
+retreat: 2
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: ready_to_ram
+  name: Ready to Ram
+  cost:
+  - type: COLORLESS
+    count: 2
+  effects:
+  - text: During your opponent’s next turn, if this Pokémon is damaged by an attack
+      (even if this Pokémon is Knocked Out), put 6 damage counters on the Attacking
+      Pokémon.
+    type: DAMAGE
+    damage_value: 6
+  base_damage: 40
+  damage_text: '40'
+- id: smashing_headbutt
+  name: Smashing Headbutt
+  cost:
+  - type: COLORLESS
+    count: 4
+  effects:
+  - text: Discard 2 Energy from this Pokémon.
+    type: DISCARD
+  base_damage: 150
+  damage_text: '150'

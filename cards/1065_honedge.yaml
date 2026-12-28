@@ -1,0 +1,27 @@
+id: 1065
+name: Honedge
+expansion: POR
+collection_no: '56'
+stage: BASIC
+category: Basic Pokémon
+hp: 70
+type: METAL
+weakness:
+- FIRE
+resistance:
+- GRASS
+retreat: 2
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: cut
+  name: Cut
+  cost:
+  - type: COLORLESS
+    count: 1
+  effects: []
+  base_damage: 10
+  damage_text: '10'

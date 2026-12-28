@@ -1,0 +1,34 @@
+id: 89
+name: Grookey
+expansion: TWM
+collection_no: '14'
+stage: BASIC
+category: Basic Pokémon
+hp: 70
+type: GRASS
+weakness:
+- FIRE
+resistance: null
+retreat: 1
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: smash_kick
+  name: Smash Kick
+  cost:
+  - type: GRASS
+    count: 1
+  effects: []
+  base_damage: 10
+  damage_text: '10'
+- id: branch_poke
+  name: Branch Poke
+  cost:
+  - type: GRASS
+    count: 2
+  effects: []
+  base_damage: 30
+  damage_text: '30'

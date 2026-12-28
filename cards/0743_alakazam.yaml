@@ -1,0 +1,37 @@
+id: 743
+name: Alakazam
+expansion: MEG
+collection_no: '56'
+stage: STAGE_2
+category: Stage 2 Pokémon
+hp: 140
+type: PSYCHIC
+weakness:
+- DARKNESS
+resistance:
+- FIGHTING
+retreat: 1
+previous_stage: Kadabra
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: powerful_hand
+  name: Powerful Hand
+  cost:
+  - type: PSYCHIC
+    count: 1
+  effects:
+  - text: Place 2 damage counters on your opponent’s Active Pokémon for each card
+      in your hand.
+    type: DAMAGE
+    damage_value: 2
+abilities:
+- id: psychic_draw
+  name: Psychic Draw
+  effects:
+  - text: Once during your turn, when you play this Pokémon from your hand to evolve
+      1 of your Pokémon, you may use this Ability. Draw 3 cards.
+    type: DRAW
+    draw_count: 3

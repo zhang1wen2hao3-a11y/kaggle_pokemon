@@ -1,0 +1,48 @@
+id: 1347
+name: Lurantis ex
+expansion: PBL
+collection_no: '4'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 260
+type: GRASS
+weakness:
+- FIRE
+resistance: null
+retreat: 1
+previous_stage: Fomantis
+species: Bloom Sickle
+rule: Pokémon ex
+rule_box: Pokémon ex
+category_tag: null
+attacks:
+- id: lively_cutter
+  name: Lively Cutter
+  cost:
+  - type: GRASS
+    count: 1
+  effects:
+  - type: CONDITIONAL
+    text: If this Pokémon was healed during this turn, this attack does 200 more damage.
+    condition:
+      type: TEXT
+      text: this Pokémon was healed during this turn
+    then:
+    - text: this attack does 200 more damage.
+      type: DAMAGE
+    else: []
+  base_damage: 60
+  damage_text: '60'
+- id: leaf_guard
+  name: Leaf Guard
+  cost:
+  - type: GRASS
+    count: 1
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: During your opponent’s next turn, this Pokémon takes 50 less damage from
+      attacks (after applying Weakness and Resistance).
+    type: MODIFIER
+  base_damage: 140
+  damage_text: '140'

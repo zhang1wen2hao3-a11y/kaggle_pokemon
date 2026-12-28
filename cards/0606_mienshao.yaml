@@ -1,0 +1,36 @@
+id: 606
+name: Mienshao
+expansion: WHT
+collection_no: '53'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 100
+type: FIGHTING
+weakness:
+- PSYCHIC
+resistance: null
+retreat: 1
+previous_stage: Mienfoo
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: low_sweep
+  name: Low Sweep
+  cost:
+  - type: FIGHTING
+    count: 1
+  effects: []
+  base_damage: 40
+  damage_text: '40'
+- id: smash_uppercut
+  name: Smash Uppercut
+  cost:
+  - type: FIGHTING
+    count: 2
+  effects:
+  - text: This attack’s damage isn’t affected by Resistance.
+    type: IMMUNITY
+  base_damage: 80
+  damage_text: '80'

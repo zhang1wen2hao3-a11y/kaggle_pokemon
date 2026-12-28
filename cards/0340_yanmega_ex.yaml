@@ -1,0 +1,39 @@
+id: 340
+name: Yanmega ex
+expansion: DRI
+collection_no: '3'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 280
+type: GRASS
+weakness:
+- LIGHTNING
+resistance:
+- FIGHTING
+retreat: 1
+previous_stage: Yanma
+species: null
+rule: Pokémon ex
+rule_box: Pokémon ex
+category_tag: null
+attacks:
+- id: jet_cyclone
+  name: Jet Cyclone
+  cost:
+  - type: GRASS
+    count: 3
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: Move 3 Energy from this Pokémon to 1 of your Benched Pokémon.
+    type: MOVE
+  base_damage: 210
+  damage_text: '210'
+abilities:
+- id: buzzing_boost
+  name: Buzzing Boost
+  effects:
+  - text: Once during your turn, when this Pokémon moves from your Bench to the Active
+      Spot, you may search your deck for up to 3 Basic {G} Energy cards and attach
+      them to this Pokémon. Then, shuffle your deck.
+    type: SEARCH

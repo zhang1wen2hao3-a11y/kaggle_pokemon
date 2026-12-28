@@ -1,0 +1,28 @@
+id: 333
+name: Riolu
+expansion: PRE
+collection_no: '50'
+stage: BASIC
+category: Basic Pokémon
+hp: 70
+type: FIGHTING
+weakness:
+- PSYCHIC
+resistance: null
+retreat: 1
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: quick_attack
+  name: Quick Attack
+  cost:
+  - type: FIGHTING
+    count: 1
+  effects:
+  - text: Flip a coin. If heads, this attack does 20 more damage.
+    type: COIN_FLIP
+  base_damage: 10
+  damage_text: '10'

@@ -1,0 +1,47 @@
+id: 832
+name: Krookodile
+expansion: PFL
+collection_no: '66'
+stage: STAGE_2
+category: Stage 2 Pokémon
+hp: 170
+type: DARKNESS
+weakness:
+- GRASS
+resistance: null
+retreat: 3
+previous_stage: Krokorok
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: vengeful_fang
+  name: Vengeful Fang
+  cost:
+  - type: DARKNESS
+    count: 1
+  effects:
+  - type: CONDITIONAL
+    text: If any of your Pokémon were Knocked Out by damage from an attack during
+      your opponent’s last turn, this attack does 160 more damage.
+    condition:
+      type: TEXT
+      text: any of your Pokémon were Knocked Out by damage from an attack during your
+        opponent’s last turn
+    then:
+    - text: this attack does 160 more damage.
+      type: DAMAGE
+    else: []
+  base_damage: 60
+  damage_text: '60'
+- id: hammer_in
+  name: Hammer In
+  cost:
+  - type: DARKNESS
+    count: 1
+  - type: COLORLESS
+    count: 3
+  effects: []
+  base_damage: 160
+  damage_text: '160'

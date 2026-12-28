@@ -1,0 +1,36 @@
+id: 164
+name: Comfey
+expansion: SCR
+collection_no: '63'
+stage: BASIC
+category: Basic Pokémon
+hp: 70
+type: PSYCHIC
+weakness:
+- METAL
+resistance: null
+retreat: 1
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: flower_shower
+  name: Flower Shower
+  cost:
+  - type: PSYCHIC
+    count: 1
+  effects:
+  - text: Each player draws 3 cards.
+    type: DRAW
+- id: play_rough
+  name: Play Rough
+  cost:
+  - type: PSYCHIC
+    count: 1
+  effects:
+  - text: Flip a coin. If heads, this attack does 20 more damage.
+    type: COIN_FLIP
+  base_damage: 20
+  damage_text: '20'

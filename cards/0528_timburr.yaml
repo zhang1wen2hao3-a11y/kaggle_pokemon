@@ -1,0 +1,36 @@
+id: 528
+name: Timburr
+expansion: BLK
+collection_no: '47'
+stage: BASIC
+category: Basic Pokémon
+hp: 70
+type: FIGHTING
+weakness:
+- PSYCHIC
+resistance: null
+retreat: 2
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: low_kick
+  name: Low Kick
+  cost:
+  - type: FIGHTING
+    count: 1
+  effects: []
+  base_damage: 10
+  damage_text: '10'
+- id: strength
+  name: Strength
+  cost:
+  - type: FIGHTING
+    count: 1
+  - type: COLORLESS
+    count: 2
+  effects: []
+  base_damage: 50
+  damage_text: '50'

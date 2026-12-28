@@ -1,0 +1,39 @@
+id: 194
+name: Altaria
+expansion: SSP
+collection_no: '134'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 120
+type: DRAGON
+weakness: null
+resistance: null
+retreat: 1
+previous_stage: Swablu
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: humming_charge
+  name: Humming Charge
+  cost:
+  - type: WATER
+    count: 1
+  effects:
+  - text: Search your deck for up to 2 Basic Energy cards and attach them to your
+      Pokémon in any way you like. Then, shuffle your deck.
+    type: SEARCH
+- id: cotton_wings
+  name: Cotton Wings
+  cost:
+  - type: WATER
+    count: 1
+  - type: METAL
+    count: 1
+  effects:
+  - text: Flip a coin. If heads, during your opponent’s next turn, prevent all damage
+      done to this Pokémon by attacks.
+    type: COIN_FLIP
+  base_damage: 100
+  damage_text: '100'

@@ -1,0 +1,45 @@
+id: 1059
+name: Gengar
+expansion: POR
+collection_no: '50'
+stage: STAGE_2
+category: Stage 2 Pokémon
+hp: 130
+type: DARKNESS
+weakness:
+- FIGHTING
+resistance: null
+retreat: 1
+previous_stage: Haunter
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: mind_jack
+  name: Mind Jack
+  cost:
+  - type: DARKNESS
+    count: 1
+  effects:
+  - text: This attack does 30 more damage for each of your opponent’s Benched Pokémon.
+    type: DAMAGE
+  base_damage: 10
+  damage_text: '10'
+abilities:
+- id: infinite_shadow
+  name: Infinite Shadow
+  effects:
+  - type: CONDITIONAL
+    text: If this Pokémon is Knocked Out by damage from an attack from your opponent’s
+      Pokémon, put it into your hand instead of the discard pile. (Discard all attached
+      cards.)
+    condition:
+      type: TEXT
+      text: this Pokémon is Knocked Out by damage from an attack from your opponent’s
+        Pokémon
+    then:
+    - text: put it into your hand instead of the discard pile. (Discard all attached
+        cards.)
+      type: DISCARD
+    else: []

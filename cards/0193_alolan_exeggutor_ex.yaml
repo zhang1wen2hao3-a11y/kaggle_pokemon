@@ -1,0 +1,48 @@
+id: 193
+name: Alolan Exeggutor ex
+expansion: SSP
+collection_no: '133'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 300
+type: DRAGON
+weakness: null
+resistance: null
+retreat: 3
+previous_stage: Exeggcute
+species: null
+rule: Pokémon ex
+rule_box: Pokémon ex
+category_tag: Tera(Stellar)
+attacks:
+- id: tropical_frenzy
+  name: Tropical Frenzy
+  cost:
+  - type: GRASS
+    count: 1
+  - type: WATER
+    count: 1
+  effects:
+  - text: You may attach any number of Basic Energy cards from your hand to your Pokémon
+      in any way you like.
+    type: ATTACH
+  base_damage: 150
+  damage_text: '150'
+- id: swinging_sphene
+  name: Swinging Sphene
+  cost:
+  - type: GRASS
+    count: 1
+  - type: WATER
+    count: 1
+  - type: FIGHTING
+    count: 1
+  effects:
+  - text: Flip a coin. If heads, Knock Out your opponent’s Active Basic Pokémon. If
+      tails, Knock Out 1 of your opponent’s Benched Basic Pokémon.
+    type: COIN_FLIP
+effects:
+- text: As long as this Pokémon is on your Bench, prevent all damage done to this
+    Pokémon by attacks (both yours and your opponent’s).
+  type: PREVENT
+  name: Tera

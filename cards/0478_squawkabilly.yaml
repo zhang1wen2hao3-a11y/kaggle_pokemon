@@ -1,0 +1,30 @@
+id: 478
+name: Squawkabilly
+expansion: DRI
+collection_no: '160'
+stage: BASIC
+category: Basic Pokémon
+hp: 70
+type: COLORLESS
+weakness:
+- LIGHTNING
+resistance:
+- FIGHTING
+retreat: 1
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: push_down
+  name: Push Down
+  cost:
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: You may switch out your opponent’s Active Pokémon to the Bench. (Your opponent
+      chooses the new Active Pokémon.)
+    type: SWITCH
+  base_damage: 20
+  damage_text: '20'

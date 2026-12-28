@@ -1,0 +1,40 @@
+id: 368
+name: Floatzel
+expansion: DRI
+collection_no: '58'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 120
+type: WATER
+weakness:
+- LIGHTNING
+resistance: null
+retreat: 1
+previous_stage: Buizel
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: whirlpool
+  name: Whirlpool
+  cost:
+  - type: COLORLESS
+    count: 2
+  effects:
+  - text: Discard an Energy from your opponent’s Active Pokémon.
+    type: DISCARD
+  base_damage: 30
+  damage_text: '30'
+- id: aqua_slash
+  name: Aqua Slash
+  cost:
+  - type: WATER
+    count: 1
+  - type: COLORLESS
+    count: 2
+  effects:
+  - text: During your next turn, this Pokémon can’t attack.
+    type: RESTRICTION
+  base_damage: 140
+  damage_text: '140'

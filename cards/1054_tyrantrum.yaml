@@ -1,0 +1,44 @@
+id: 1054
+name: Tyrantrum
+expansion: POR
+collection_no: '45'
+stage: STAGE_2
+category: Stage 2 Pokémon
+hp: 180
+type: FIGHTING
+weakness:
+- GRASS
+resistance: null
+retreat: 3
+previous_stage: Tyrunt
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: wreak_havoc
+  name: Wreak Havoc
+  cost:
+  - type: FIGHTING
+    count: 1
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: Flip a coin until you get tails. For each heads, discard the top card of
+      your opponent’s deck.
+    type: COIN_FLIP
+  base_damage: 160
+  damage_text: '160'
+abilities:
+- id: tyrannically_gutsy
+  name: Tyrannically Gutsy
+  effects:
+  - type: CONDITIONAL
+    text: If this Pokémon has any Special Energy attached, it gets +150 HP.
+    condition:
+      type: TEXT
+      text: this Pokémon has any Special Energy attached
+    then:
+    - text: it gets +150 HP.
+      type: MODIFIER
+    else: []

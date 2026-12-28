@@ -1,0 +1,40 @@
+id: 94
+name: Sinistcha
+expansion: TWM
+collection_no: '22'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 70
+type: GRASS
+weakness:
+- FIRE
+resistance: null
+retreat: 1
+previous_stage: Poltchageist
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: cursed_drop
+  name: Cursed Drop
+  cost:
+  - type: GRASS
+    count: 1
+  effects:
+  - text: Put 4 damage counters on your opponent’s Pokémon in any way you like.
+    type: DAMAGE
+    damage_value: 4
+- id: spill_the_tea
+  name: Spill the Tea
+  cost:
+  - type: GRASS
+    count: 1
+  effects:
+  - text: Discard up to 3 {G} Energy cards from your Pokémon. This attack does 70
+      damage for each card you discarded in this way.
+    type: DAMAGE
+    damage_value: 70
+  base_damage: 70
+  damage_modifier: ×
+  damage_text: 70×

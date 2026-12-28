@@ -1,0 +1,39 @@
+id: 295
+name: N’s Klang
+expansion: JTG
+collection_no: '104'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 90
+type: METAL
+weakness:
+- FIRE
+resistance:
+- GRASS
+retreat: 3
+previous_stage: N’s Klink
+species: null
+rule: null
+rule_box: null
+category_tag: Trainer's Pokémon(N)
+attacks:
+- id: spinning_gears
+  name: Spinning Gears
+  cost:
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: Your opponent’s Active Pokémon is now Confused.
+    type: STATUS
+  base_damage: 20
+  damage_text: '20'
+- id: confront
+  name: Confront
+  cost:
+  - type: METAL
+    count: 1
+  - type: COLORLESS
+    count: 1
+  effects: []
+  base_damage: 40
+  damage_text: '40'

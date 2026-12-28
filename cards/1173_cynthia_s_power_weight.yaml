@@ -1,0 +1,19 @@
+id: 1173
+name: Cynthia's Power Weight
+expansion: DRI
+collection_no: '162'
+stage: TOOL
+category: Pokémon Tool
+hp: null
+type: null
+weakness: null
+resistance: null
+retreat: null
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+effects:
+- text: The Cynthia’s Pokémon this card is attached to gets +70 HP.
+  type: ATTACH

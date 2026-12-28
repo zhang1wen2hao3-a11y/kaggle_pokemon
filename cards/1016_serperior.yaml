@@ -1,0 +1,48 @@
+id: 1016
+name: Serperior
+expansion: POR
+collection_no: '6'
+stage: STAGE_2
+category: Stage 2 Pokémon
+hp: 160
+type: GRASS
+weakness:
+- FIRE
+resistance: null
+retreat: 2
+previous_stage: Servine
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: regal_command
+  name: Regal Command
+  cost:
+  - type: GRASS
+    count: 1
+  effects:
+  - text: This attack does 20 damage for each of your Pokémon in play.
+    type: DAMAGE
+    damage_value: 20
+  base_damage: 20
+  damage_modifier: ×
+  damage_text: 20×
+- id: solar_coiling
+  name: Solar Coiling
+  cost:
+  - type: GRASS
+    count: 3
+  effects:
+  - type: CONDITIONAL
+    text: If Rosa’s Encouragement is in your discard pile, this attack does 150 more
+      damage.
+    condition:
+      type: TEXT
+      text: Rosa’s Encouragement is in your discard pile
+    then:
+    - text: this attack does 150 more damage.
+      type: DAMAGE
+    else: []
+  base_damage: 100
+  damage_text: '100'

@@ -1,0 +1,33 @@
+id: 380
+name: Cynthia's Gabite
+expansion: DRI
+collection_no: '103'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 100
+type: FIGHTING
+weakness:
+- GRASS
+resistance: null
+retreat: 1
+previous_stage: Cynthia's Gible
+species: null
+rule: null
+rule_box: null
+category_tag: Trainer's Pokémon(Cynthia)
+attacks:
+- id: dragonslice
+  name: Dragonslice
+  cost:
+  - type: FIGHTING
+    count: 1
+  effects: []
+  base_damage: 40
+  damage_text: '40'
+abilities:
+- id: champion_s_call
+  name: Champion’s Call
+  effects:
+  - text: Once during your turn, you may search your deck for a Cynthia’s Pokémon,
+      reveal it, and put it into your hand. Then, shuffle your deck.
+    type: SEARCH

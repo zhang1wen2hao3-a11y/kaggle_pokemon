@@ -1,0 +1,30 @@
+id: 684
+name: Naclstack
+expansion: MEG
+collection_no: '83'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 110
+type: FIGHTING
+weakness:
+- GRASS
+resistance: null
+retreat: 3
+previous_stage: Nacli
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: rock_hurl
+  name: Rock Hurl
+  cost:
+  - type: FIGHTING
+    count: 1
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: This attack’s damage isn’t affected by Resistance.
+    type: IMMUNITY
+  base_damage: 50
+  damage_text: '50'

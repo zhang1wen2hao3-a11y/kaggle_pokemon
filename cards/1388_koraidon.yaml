@@ -1,0 +1,48 @@
+id: 1388
+name: Koraidon
+expansion: PBL
+collection_no: '47'
+stage: BASIC
+category: Basic Pokémon
+hp: 130
+type: FIGHTING
+weakness:
+- PSYCHIC
+resistance: null
+retreat: 2
+previous_stage: null
+species: Paradox
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: battle_claw
+  name: Battle Claw
+  cost:
+  - type: FIGHTING
+    count: 1
+  effects:
+  - type: CONDITIONAL
+    text: If your opponent’s Active Pokémon is an Evolution Pokémon, this attack does
+      30 more damage.
+    condition:
+      type: TEXT
+      text: your opponent’s Active Pokémon is an Evolution Pokémon
+    then:
+    - text: this attack does 30 more damage.
+      type: DAMAGE
+    else: []
+  base_damage: 30
+  damage_text: '30'
+- id: gaia_impact
+  name: Gaia Impact
+  cost:
+  - type: FIGHTING
+    count: 2
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: Discard all Energy from this Pokémon.
+    type: DISCARD
+  base_damage: 190
+  damage_text: '190'

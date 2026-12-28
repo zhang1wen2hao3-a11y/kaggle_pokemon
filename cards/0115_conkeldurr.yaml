@@ -1,0 +1,48 @@
+id: 115
+name: Conkeldurr
+expansion: TWM
+collection_no: '105'
+stage: STAGE_2
+category: Stage 2 Pokémon
+hp: 180
+type: FIGHTING
+weakness:
+- PSYCHIC
+resistance: null
+retreat: 3
+previous_stage: Gurdurr
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: tantrum
+  name: Tantrum
+  cost:
+  - type: FIGHTING
+    count: 1
+  effects:
+  - text: This Pokémon is now Confused.
+    type: STATUS
+  base_damage: 80
+  damage_text: '80'
+- id: gutsy_swing
+  name: Gutsy Swing
+  cost:
+  - type: FIGHTING
+    count: 1
+  - type: COLORLESS
+    count: 3
+  effects:
+  - type: CONDITIONAL
+    text: If this Pokémon is affected by a Special Condition, ignore all Energy in
+      this attack’s cost.
+    condition:
+      type: TEXT
+      text: this Pokémon is affected by a Special Condition
+    then:
+    - text: ignore all Energy in this attack’s cost.
+      type: TEXT
+    else: []
+  base_damage: 250
+  damage_text: '250'

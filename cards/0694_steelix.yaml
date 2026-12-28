@@ -1,0 +1,46 @@
+id: 694
+name: Steelix
+expansion: MEG
+collection_no: '93'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 200
+type: METAL
+weakness:
+- FIRE
+resistance:
+- GRASS
+retreat: 4
+previous_stage: Onix
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: welcoming_tail
+  name: Welcoming Tail
+  cost:
+  - type: COLORLESS
+    count: 2
+  effects:
+  - type: CONDITIONAL
+    text: If you have exactly 6 Prize cards remaining, this attack does 200 more damage.
+    condition:
+      type: TEXT
+      text: you have exactly 6 Prize cards remaining
+    then:
+    - text: this attack does 200 more damage.
+      type: DAMAGE
+    else: []
+  base_damage: 40
+  damage_text: '40'
+- id: skull_bash
+  name: Skull Bash
+  cost:
+  - type: METAL
+    count: 2
+  - type: COLORLESS
+    count: 2
+  effects: []
+  base_damage: 140
+  damage_text: '140'

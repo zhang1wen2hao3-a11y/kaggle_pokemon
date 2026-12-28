@@ -1,0 +1,39 @@
+id: 458
+name: Team Rocket's Crobat ex
+expansion: DRI
+collection_no: '122'
+stage: STAGE_2
+category: Stage 2 Pokémon
+hp: 310
+type: DARKNESS
+weakness:
+- LIGHTNING
+resistance:
+- FIGHTING
+retreat: 1
+previous_stage: Team Rocket's Golbat
+species: null
+rule: Pokémon ex
+rule_box: Pokémon ex
+category_tag: Trainer's Pokémon(Team Rocket)
+attacks:
+- id: assassin_s_return
+  name: Assassin’s Return
+  cost:
+  - type: DARKNESS
+    count: 2
+  effects:
+  - text: You may put this Pokémon into your hand. (Discard all cards attached to
+      this Pokémon.)
+    type: DISCARD
+  base_damage: 120
+  damage_text: '120'
+abilities:
+- id: biting_spree
+  name: Biting Spree
+  effects:
+  - text: When you play this Pokémon from your hand to evolve 1 of your Pokémon during
+      your turn, you may choose 2 of your opponent’s Pokémon and put 2 damage counters
+      on each of them.
+    type: DAMAGE
+    damage_value: 2

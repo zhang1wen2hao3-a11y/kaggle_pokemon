@@ -1,0 +1,41 @@
+id: 501
+name: Palpitoad
+expansion: BLK
+collection_no: '20'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 90
+type: WATER
+weakness:
+- LIGHTNING
+resistance: null
+retreat: 2
+previous_stage: Tympole
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: round
+  name: Round
+  cost:
+  - type: COLORLESS
+    count: 2
+  effects:
+  - text: This attack does 40 damage for each of your Pokémon in play that has the
+      Round attack.
+    type: DAMAGE
+    damage_value: 40
+  base_damage: 40
+  damage_modifier: ×
+  damage_text: 40×
+- id: wave_splash
+  name: Wave Splash
+  cost:
+  - type: WATER
+    count: 1
+  - type: COLORLESS
+    count: 2
+  effects: []
+  base_damage: 60
+  damage_text: '60'

@@ -1,0 +1,36 @@
+id: 784
+name: Ludicolo
+expansion: PFL
+collection_no: '7'
+stage: STAGE_2
+category: Stage 2 Pokémon
+hp: 160
+type: GRASS
+weakness:
+- FIRE
+resistance: null
+retreat: 2
+previous_stage: Lombre
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: lunge_out
+  name: Lunge Out
+  cost:
+  - type: GRASS
+    count: 1
+  - type: COLORLESS
+    count: 1
+  effects: []
+  base_damage: 120
+  damage_text: '120'
+abilities:
+- id: excited_heal
+  name: Excited Heal
+  effects:
+  - text: Once during your turn, if you have any {G} Mega Evolution Pokémon {ex} in
+      play, you may use this Ability. Heal 60 damage from 1 of your Pokémon.
+    type: HEAL
+    heal_count: 60

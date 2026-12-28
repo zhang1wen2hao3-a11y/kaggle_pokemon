@@ -1,0 +1,37 @@
+id: 26
+name: Leafeon
+expansion: TWM
+collection_no: '11'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 120
+type: GRASS
+weakness:
+- FIRE
+resistance: null
+retreat: 1
+previous_stage: Eevee
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: leaflet_blessings
+  name: Leaflet Blessings
+  cost:
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: Attach a Basic {G} Energy card from your hand to 1 of your Benched Pokémon.
+      If you do, heal all damage from that Pokémon.
+    type: DAMAGE
+- id: solar_beam
+  name: Solar Beam
+  cost:
+  - type: GRASS
+    count: 1
+  - type: COLORLESS
+    count: 1
+  effects: []
+  base_damage: 70
+  damage_text: '70'

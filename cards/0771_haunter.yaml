@@ -1,0 +1,26 @@
+id: 771
+name: Haunter
+expansion: PFL
+collection_no: '55'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 100
+type: DARKNESS
+weakness:
+- FIGHTING
+resistance: null
+retreat: 1
+previous_stage: Gastly
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: spooky_shot
+  name: Spooky Shot
+  cost:
+  - type: DARKNESS
+    count: 1
+  effects: []
+  base_damage: 40
+  damage_text: '40'

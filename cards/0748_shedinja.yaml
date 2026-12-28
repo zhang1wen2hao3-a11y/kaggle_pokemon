@@ -1,0 +1,47 @@
+id: 748
+name: Shedinja
+expansion: MEG
+collection_no: '61'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 60
+type: PSYCHIC
+weakness:
+- DARKNESS
+resistance:
+- FIGHTING
+retreat: null
+previous_stage: Nincada
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: damage_beat
+  name: Damage Beat
+  cost:
+  - type: PSYCHIC
+    count: 1
+  effects:
+  - text: This attack does 20 damage for each damage counter on your opponent’s Active
+      Pokémon.
+    type: DAMAGE
+    damage_value: 20
+  base_damage: 20
+  damage_modifier: ×
+  damage_text: 20×
+abilities:
+- id: fragile_husk
+  name: Fragile Husk
+  effects:
+  - type: CONDITIONAL
+    text: If this Pokémon is Knocked Out by damage from an attack from your opponent’s
+      Pokémon {ex}, your opponent can’t take any Prize cards for it.
+    condition:
+      type: TEXT
+      text: this Pokémon is Knocked Out by damage from an attack from your opponent’s
+        Pokémon {ex}
+    then:
+    - text: your opponent can’t take any Prize cards for it.
+      type: RESTRICTION
+    else: []

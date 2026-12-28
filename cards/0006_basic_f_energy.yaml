@@ -1,0 +1,16 @@
+id: 6
+name: Basic {F} Energy
+expansion: SVE
+collection_no: '6'
+stage: BASIC_ENERGY
+category: Basic Energy
+hp: null
+type: FIGHTING
+weakness: null
+resistance: null
+retreat: null
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null

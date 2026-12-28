@@ -1,0 +1,38 @@
+id: 1043
+name: Meowstic
+expansion: POR
+collection_no: '34'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 100
+type: PSYCHIC
+weakness:
+- DARKNESS
+resistance:
+- FIGHTING
+retreat: 1
+previous_stage: Espurr
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: perplex
+  name: Perplex
+  cost:
+  - type: PSYCHIC
+    count: 1
+  effects:
+  - text: Your opponent’s Active Pokémon is now Confused.
+    type: STATUS
+- id: psychic
+  name: Psychic
+  cost:
+  - type: PSYCHIC
+    count: 1
+  effects:
+  - text: This attack does 30 more damage for each Energy attached to your opponent’s
+      Active Pokémon.
+    type: DAMAGE
+  base_damage: 30
+  damage_text: '30'

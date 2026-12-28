@@ -1,0 +1,48 @@
+id: 30
+name: Magcargo ex
+expansion: TWM
+collection_no: '29'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 270
+type: FIRE
+weakness:
+- WATER
+resistance: null
+retreat: 3
+previous_stage: Slugma
+species: null
+rule: Pokémon ex
+rule_box: Pokémon ex
+category_tag: Tera(Fire)
+attacks:
+- id: hot_magma
+  name: Hot Magma
+  cost:
+  - type: FIRE
+    count: 1
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: Your opponent’s Active Pokémon is now Burned.
+    type: STATUS
+  base_damage: 70
+  damage_text: '70'
+- id: ground_burn
+  name: Ground Burn
+  cost:
+  - type: FIRE
+    count: 2
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: Discard the top card of each player’s deck. This attack does 140 more damage
+      for each Energy card discarded in this way.
+    type: DAMAGE
+  base_damage: 140
+  damage_text: '140'
+effects:
+- text: As long as this Pokémon is on your Bench, prevent all damage done to this
+    Pokémon by attacks (both yours and your opponent’s).
+  type: PREVENT
+  name: Tera

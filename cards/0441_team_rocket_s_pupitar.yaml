@@ -1,0 +1,29 @@
+id: 441
+name: Team Rocket's Pupitar
+expansion: DRI
+collection_no: '95'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 100
+type: FIGHTING
+weakness:
+- GRASS
+resistance: null
+retreat: 2
+previous_stage: Team Rocket's Larvitar
+species: null
+rule: null
+rule_box: null
+category_tag: Trainer's Pokémon(Team Rocket)
+attacks:
+- id: explosive_ascension
+  name: Explosive Ascension
+  cost:
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: Search your deck for a card that evolves from this Pokémon and put it onto
+      this Pokémon to evolve it. Then, shuffle your deck.
+    type: SEARCH
+  base_damage: 30
+  damage_text: '30'

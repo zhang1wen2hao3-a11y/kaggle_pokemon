@@ -1,0 +1,19 @@
+id: 1182
+name: Boss’s Orders
+expansion: PAL
+collection_no: '172'
+stage: SUPPORTER
+category: Supporter
+hp: null
+type: null
+weakness: null
+resistance: null
+retreat: null
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+effects:
+- text: Switch in 1 of your opponent’s Benched Pokémon to the Active Spot.
+  type: SWITCH

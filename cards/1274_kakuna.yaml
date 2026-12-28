@@ -1,0 +1,33 @@
+id: 1274
+name: Kakuna
+expansion: CRI
+collection_no: '2'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 80
+type: GRASS
+weakness:
+- FIRE
+resistance: null
+retreat: 3
+previous_stage: Weedle
+species: Cocoon
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: hang_down
+  name: Hang Down
+  cost:
+  - type: GRASS
+    count: 1
+  effects: []
+  base_damage: 20
+  damage_text: '20'
+abilities:
+- id: exoskeleton
+  name: Exoskeleton
+  effects:
+  - text: This Pokémon takes 20 less damage from attacks (after applying Weakness
+      and Resistance).
+    type: MODIFIER

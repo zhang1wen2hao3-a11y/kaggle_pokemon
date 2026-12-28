@@ -1,0 +1,33 @@
+id: 250
+name: Hoothoot
+expansion: PRE
+collection_no: '77'
+stage: BASIC
+category: Basic Pokémon
+hp: 80
+type: COLORLESS
+weakness:
+- LIGHTNING
+resistance:
+- FIGHTING
+retreat: 2
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: tackle
+  name: Tackle
+  cost:
+  - type: COLORLESS
+    count: 2
+  effects: []
+  base_damage: 20
+  damage_text: '20'
+abilities:
+- id: insomnia
+  name: Insomnia
+  effects:
+  - text: This Pokémon can’t be Asleep.
+    type: RESTRICTION

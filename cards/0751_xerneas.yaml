@@ -1,0 +1,39 @@
+id: 751
+name: Xerneas
+expansion: MEG
+collection_no: '64'
+stage: BASIC
+category: Basic Pokémon
+hp: 120
+type: PSYCHIC
+weakness:
+- METAL
+resistance: null
+retreat: 1
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: geo_gate
+  name: Geo Gate
+  cost:
+  - type: PSYCHIC
+    count: 1
+  effects:
+  - text: Search your deck for up to 3 Basic {P} Pokémon and put them onto your Bench.
+      Then, shuffle your deck.
+    type: SEARCH
+- id: bright_horns
+  name: Bright Horns
+  cost:
+  - type: PSYCHIC
+    count: 2
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: During your next turn, this Pokémon can’t use Bright Horns.
+    type: RESTRICTION
+  base_damage: 120
+  damage_text: '120'

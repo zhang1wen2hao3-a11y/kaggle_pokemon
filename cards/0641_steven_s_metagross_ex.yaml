@@ -1,0 +1,37 @@
+id: 641
+name: Steven's Metagross ex
+expansion: DRI
+collection_no: '145'
+stage: STAGE_2
+category: Stage 2 Pokémon
+hp: 340
+type: METAL
+weakness:
+- FIRE
+resistance:
+- GRASS
+retreat: 3
+previous_stage: Steven's Metang
+species: null
+rule: Pokémon ex
+rule_box: Pokémon ex
+category_tag: Trainer's Pokémon(Steven)
+attacks:
+- id: metal_stomp
+  name: Metal Stomp
+  cost:
+  - type: METAL
+    count: 1
+  - type: COLORLESS
+    count: 2
+  effects: []
+  base_damage: 200
+  damage_text: '200'
+abilities:
+- id: x_boot
+  name: X-Boot
+  effects:
+  - text: Once during your turn, you may search your deck for a Basic {P} Energy card,
+      a Basic {M} Energy card, or 1 of each and attach them to your {P} Pokémon and
+      {M} Pokémon in any way you like. Then, shuffle your deck.
+    type: SEARCH

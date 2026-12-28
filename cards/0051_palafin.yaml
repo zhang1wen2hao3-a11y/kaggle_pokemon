@@ -1,0 +1,42 @@
+id: 51
+name: Palafin
+expansion: TEF
+collection_no: '49'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 150
+type: WATER
+weakness:
+- LIGHTNING
+resistance: null
+retreat: 2
+previous_stage: Finizen
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: vanguard_punch
+  name: Vanguard Punch
+  cost:
+  - type: WATER
+    count: 1
+  effects:
+  - text: This Pokémon also does 10 damage to itself for each damage counter on it.
+    type: DAMAGE
+    damage_value: 10
+  base_damage: 130
+  damage_text: '130'
+- id: double_hit
+  name: Double Hit
+  cost:
+  - type: WATER
+    count: 1
+  - type: COLORLESS
+    count: 2
+  effects:
+  - text: Flip 2 coins. This attack does 90 damage for each heads.
+    type: COIN_FLIP
+  base_damage: 90
+  damage_modifier: ×
+  damage_text: 90×

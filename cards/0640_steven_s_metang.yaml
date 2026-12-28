@@ -1,0 +1,31 @@
+id: 640
+name: Steven's Metang
+expansion: DRI
+collection_no: '144'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 100
+type: METAL
+weakness:
+- FIRE
+resistance:
+- GRASS
+retreat: 2
+previous_stage: Steven's Beldum
+species: null
+rule: null
+rule_box: null
+category_tag: Trainer's Pokémon(Steven)
+attacks:
+- id: metal_slash
+  name: Metal Slash
+  cost:
+  - type: METAL
+    count: 1
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: During your next turn, this Pokémon can’t attack.
+    type: RESTRICTION
+  base_damage: 70
+  damage_text: '70'

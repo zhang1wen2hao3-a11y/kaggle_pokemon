@@ -20,7 +20,13 @@ STRUCTURAL_EFFECT_KEYS = frozenset(
 
 # Effect types with explicit v0 handling.  Generic structural expansion also
 # works for unlisted types, but they are reported as diagnostics.
-KNOWN_EFFECT_TYPES = frozenset({"CONDITIONAL", "DAMAGE", "DISCARD"})
+KNOWN_EFFECT_TYPES = frozenset({
+    "CONDITIONAL", "DAMAGE", "DISCARD", "DRAW", "SEARCH", "HEAL", "SWITCH",
+    "ATTACH", "EVOLVE", "STATUS", "COIN_FLIP", "PREVENT", "LOOK", "SHUFFLE",
+    "RETURN", "MOVE", "PASSIVE", "IMMUNITY", "RESTRICTION", "REVEAL",
+    "MODIFIER", "KNOCKOUT", "PLAY_CONDITION", "DEVOLVE", "COPY_ATTACK",
+    "CHOICE", "TEXT",
+})
 
 # Keys whose condition children are represented as nested CONDITION nodes.
 NESTED_CONDITION_KEYS = ("conditions", "children", "all", "any")

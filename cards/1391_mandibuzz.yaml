@@ -1,0 +1,39 @@
+id: 1391
+name: Mandibuzz
+expansion: PBL
+collection_no: '50'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 120
+type: DARKNESS
+weakness:
+- LIGHTNING
+resistance:
+- FIGHTING
+retreat: 2
+previous_stage: Vullaby
+species: Bone Vulture
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: bone_sniper
+  name: Bone Sniper
+  cost:
+  - type: DARKNESS
+    count: 1
+  effects:
+  - text: This attack does 70 damage to 1 of your opponent’s Pokémon that has any
+      Special Energy attached. (Don’t apply Weakness and Resistance for Benched Pokémon.)
+    type: DAMAGE
+    damage_value: 70
+- id: blasting_wind
+  name: Blasting Wind
+  cost:
+  - type: DARKNESS
+    count: 2
+  - type: COLORLESS
+    count: 1
+  effects: []
+  base_damage: 120
+  damage_text: '120'

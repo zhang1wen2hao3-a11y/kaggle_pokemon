@@ -1,0 +1,29 @@
+id: 1138
+name: Antique Plume Fossil
+expansion: WHT
+collection_no: '79'
+stage: ITEM
+category: Item
+hp: 60
+type: null
+weakness: null
+resistance: null
+retreat: null
+previous_stage: Evolve to Archen
+species: null
+rule: null
+rule_box: null
+category_tag: Fossil
+abilities:
+- id: plume_protection
+  name: Plume Protection
+  effects:
+  - text: As long as this Pokémon is on your Bench, prevent all damage done to this
+      Pokémon by attacks from your opponent’s Pokémon.
+    type: PREVENT
+effects:
+- text: Play this card as if it were a 60-HP Basic {C} Pokémon. This card can’t be
+    affected by any Special Conditions and can’t retreat.
+  type: RESTRICTION
+- text: At any time during your turn, you may discard this card from play.
+  type: DISCARD

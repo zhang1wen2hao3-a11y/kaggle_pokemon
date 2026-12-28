@@ -1,0 +1,39 @@
+id: 520
+name: Reuniclus
+expansion: BLK
+collection_no: '39'
+stage: STAGE_2
+category: Stage 2 Pokémon
+hp: 140
+type: PSYCHIC
+weakness:
+- DARKNESS
+resistance:
+- FIGHTING
+retreat: 1
+previous_stage: Duosion
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: cellular_ascension
+  name: Cellular Ascension
+  cost:
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: For each of your Benched Pokémon, search your deck for a card that evolves
+      from that Pokémon and put it onto that Pokémon to evolve it. Then, shuffle your
+      deck.
+    type: SEARCH
+- id: evo_lariat
+  name: Evo-Lariat
+  cost:
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: This attack does 40 more damage for each of your Evolution Pokémon in play.
+    type: DAMAGE
+  base_damage: 40
+  damage_text: '40'

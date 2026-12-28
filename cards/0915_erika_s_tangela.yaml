@@ -1,0 +1,37 @@
+id: 915
+name: Erika's Tangela
+expansion: ASC
+collection_no: '7'
+stage: BASIC
+category: Basic Pokémon
+hp: 80
+type: GRASS
+weakness:
+- FIRE
+resistance: null
+retreat: 2
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: Trainer's Pokémon(Erika)
+attacks:
+- id: bind
+  name: Bind
+  cost:
+  - type: GRASS
+    count: 1
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: Flip a coin. If heads, your opponent’s Active Pokémon is now Paralyzed.
+    type: COIN_FLIP
+  base_damage: 50
+  damage_text: '50'
+abilities:
+- id: gathering_of_blossoms
+  name: Gathering of Blossoms
+  effects:
+  - text: Once during your turn, you may use this Ability. Search your deck for an
+      Erika’s Pokémon, reveal it, and put it into your hand. Then, shuffle your deck.
+    type: SEARCH

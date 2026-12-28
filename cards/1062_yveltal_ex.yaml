@@ -1,0 +1,41 @@
+id: 1062
+name: Yveltal ex
+expansion: POR
+collection_no: '53'
+stage: BASIC
+category: Basic Pokémon
+hp: 210
+type: DARKNESS
+weakness:
+- LIGHTNING
+resistance:
+- FIGHTING
+retreat: 1
+previous_stage: null
+species: null
+rule: Pokémon ex
+rule_box: Pokémon ex
+category_tag: null
+attacks:
+- id: soul_destroyer
+  name: Soul Destroyer
+  cost:
+  - type: DARKNESS
+    count: 2
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: Knock Out each of your opponent’s Pokémon that has 50 HP or less remaining.
+    type: KNOCKOUT
+- id: dark_strike
+  name: Dark Strike
+  cost:
+  - type: DARKNESS
+    count: 2
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: During your next turn, this Pokémon can’t use Dark Strike.
+    type: RESTRICTION
+  base_damage: 210
+  damage_text: '210'

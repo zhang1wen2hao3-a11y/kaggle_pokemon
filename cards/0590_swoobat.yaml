@@ -1,0 +1,35 @@
+id: 590
+name: Swoobat
+expansion: WHT
+collection_no: '37'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 90
+type: PSYCHIC
+weakness:
+- LIGHTNING
+resistance:
+- FIGHTING
+retreat: 1
+previous_stage: Woobat
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: happy_return
+  name: Happy Return
+  cost:
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: Put 1 of your Benched Pokémon and all attached cards into your hand.
+    type: ATTACH
+- id: gust
+  name: Gust
+  cost:
+  - type: COLORLESS
+    count: 2
+  effects: []
+  base_damage: 50
+  damage_text: '50'

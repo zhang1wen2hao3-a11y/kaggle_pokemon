@@ -1,0 +1,37 @@
+id: 1338
+name: Goodra
+expansion: CRI
+collection_no: '68'
+stage: STAGE_2
+category: Stage 2 Pokémon
+hp: 160
+type: DRAGON
+weakness: null
+resistance: null
+retreat: 3
+previous_stage: Sliggoo
+species: Dragon
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: dragon_pulse
+  name: Dragon Pulse
+  cost:
+  - type: WATER
+    count: 1
+  - type: PSYCHIC
+    count: 1
+  effects:
+  - text: Discard the top card of your deck.
+    type: DISCARD
+  base_damage: 160
+  damage_text: '160'
+abilities:
+- id: slimy_sliding
+  name: Slimy Sliding
+  effects:
+  - text: When your opponent’s Active Pokémon retreats, your opponent flips a coin.
+      If tails, Energy for its Retreat Cost is not discarded, and they don’t switch
+      Pokémon. The effect of Slimy Sliding doesn’t stack.
+    type: COIN_FLIP

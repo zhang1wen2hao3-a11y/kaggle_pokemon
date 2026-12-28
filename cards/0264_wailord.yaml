@@ -1,0 +1,28 @@
+id: 264
+name: Wailord
+expansion: JTG
+collection_no: '41'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 240
+type: WATER
+weakness:
+- LIGHTNING
+resistance: null
+retreat: 4
+previous_stage: Wailmer
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: hydro_pump
+  name: Hydro Pump
+  cost:
+  - type: COLORLESS
+    count: 4
+  effects:
+  - text: This attack does 50 more damage for each {W} Energy attached to this Pokémon.
+    type: DAMAGE
+  base_damage: 10
+  damage_text: '10'

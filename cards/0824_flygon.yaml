@@ -1,0 +1,35 @@
+id: 824
+name: Flygon
+expansion: PFL
+collection_no: '53'
+stage: STAGE_2
+category: Stage 2 Pokémon
+hp: 150
+type: FIGHTING
+weakness:
+- GRASS
+resistance: null
+retreat: 1
+previous_stage: Vibrava
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: cutting_wind
+  name: Cutting Wind
+  cost:
+  - type: FIGHTING
+    count: 2
+  effects: []
+  base_damage: 130
+  damage_text: '130'
+abilities:
+- id: sandy_flapping
+  name: Sandy Flapping
+  effects:
+  - text: Once during your turn, when you play this Pokémon from your hand to evolve
+      1 of your Pokémon, you may use this Ability. You may also use this Ability if
+      this Pokémon is in the Active Spot and is Knocked Out by damage from an attack
+      from your opponent’s Pokémon. Discard the top 2 cards of your opponent’s deck.
+    type: DISCARD

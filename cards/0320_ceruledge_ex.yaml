@@ -1,0 +1,47 @@
+id: 320
+name: Ceruledge ex
+expansion: SSP
+collection_no: '36'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 270
+type: FIRE
+weakness:
+- WATER
+resistance: null
+retreat: 2
+previous_stage: Charcadet
+species: null
+rule: Pokémon ex
+rule_box: Pokémon ex
+category_tag: Tera(Stellar)
+attacks:
+- id: abyssal_flames
+  name: Abyssal Flames
+  cost:
+  - type: FIRE
+    count: 1
+  effects:
+  - text: This attack does 20 more damage for each Energy card in your discard pile.
+    type: DAMAGE
+  base_damage: 30
+  damage_text: '30'
+- id: raging_amethyst
+  name: Raging Amethyst
+  cost:
+  - type: FIRE
+    count: 1
+  - type: PSYCHIC
+    count: 1
+  - type: METAL
+    count: 1
+  effects:
+  - text: Discard all Energy from this Pokémon.
+    type: DISCARD
+  base_damage: 280
+  damage_text: '280'
+effects:
+- text: As long as this Pokémon is on your Bench, prevent all damage done to this
+    Pokémon by attacks (both yours and your opponent’s).
+  type: PREVENT
+  name: Tera

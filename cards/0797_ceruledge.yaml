@@ -1,0 +1,29 @@
+id: 797
+name: Ceruledge
+expansion: PFL
+collection_no: '20'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 140
+type: FIRE
+weakness:
+- WATER
+resistance: null
+retreat: 2
+previous_stage: Charcadet
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: infernal_slash
+  name: Infernal Slash
+  cost:
+  - type: FIRE
+    count: 1
+  effects:
+  - text: Discard 4 Basic {R} Energy cards from your hand. If you can’t discard 4
+      cards in this way, this attack does nothing.
+    type: DISCARD
+  base_damage: 220
+  damage_text: '220'

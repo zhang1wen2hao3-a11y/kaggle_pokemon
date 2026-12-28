@@ -1,0 +1,43 @@
+id: 1331
+name: Metagross
+expansion: CRI
+collection_no: '61'
+stage: STAGE_2
+category: Stage 2 Pokémon
+hp: 180
+type: METAL
+weakness:
+- FIRE
+resistance:
+- GRASS
+retreat: 3
+previous_stage: Metang
+species: Iron Leg
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: bounce_back
+  name: Bounce Back
+  cost:
+  - type: METAL
+    count: 1
+  effects:
+  - text: Switch out your opponent’s Active Pokémon to the Bench. (Your opponent chooses
+      the new Active Pokémon.)
+    type: SWITCH
+  base_damage: 60
+  damage_text: '60'
+- id: metallic_hammer
+  name: Metallic Hammer
+  cost:
+  - type: METAL
+    count: 3
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: You may discard 3 {M} Energy from this Pokémon and have this attack do 150
+      more damage.
+    type: DAMAGE
+  base_damage: 150
+  damage_text: '150'

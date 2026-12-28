@@ -1,0 +1,36 @@
+id: 453
+name: Team Rocket's Nidoran♂
+expansion: DRI
+collection_no: '117'
+stage: BASIC
+category: Basic Pokémon
+hp: 70
+type: DARKNESS
+weakness:
+- FIGHTING
+resistance: null
+retreat: 1
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: Trainer's Pokémon(Team Rocket)
+attacks:
+- id: pierce
+  name: Pierce
+  cost:
+  - type: DARKNESS
+    count: 1
+  effects: []
+  base_damage: 10
+  damage_text: '10'
+- id: hammer_in
+  name: Hammer In
+  cost:
+  - type: DARKNESS
+    count: 1
+  - type: COLORLESS
+    count: 1
+  effects: []
+  base_damage: 30
+  damage_text: '30'

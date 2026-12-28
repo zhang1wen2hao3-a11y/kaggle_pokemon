@@ -1,0 +1,26 @@
+id: 499
+name: Simipour
+expansion: BLK
+collection_no: '18'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 100
+type: WATER
+weakness:
+- LIGHTNING
+resistance: null
+retreat: 1
+previous_stage: Panpour
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: gentle_slap
+  name: Gentle Slap
+  cost:
+  - type: COLORLESS
+    count: 2
+  effects: []
+  base_damage: 70
+  damage_text: '70'

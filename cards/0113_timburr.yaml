@@ -1,0 +1,28 @@
+id: 113
+name: Timburr
+expansion: TWM
+collection_no: '103'
+stage: BASIC
+category: Basic Pokémon
+hp: 80
+type: FIGHTING
+weakness:
+- PSYCHIC
+resistance: null
+retreat: 2
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: best_punch
+  name: Best Punch
+  cost:
+  - type: FIGHTING
+    count: 1
+  effects:
+  - text: Flip a coin. If tails, this attack does nothing.
+    type: COIN_FLIP
+  base_damage: 40
+  damage_text: '40'

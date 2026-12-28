@@ -1,0 +1,37 @@
+id: 755
+name: Latios
+expansion: MEG
+collection_no: '101'
+stage: BASIC
+category: Basic Pokémon
+hp: 130
+type: DRAGON
+weakness: null
+resistance: null
+retreat: 1
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: dragon_claw
+  name: Dragon Claw
+  cost:
+  - type: WATER
+    count: 1
+  - type: PSYCHIC
+    count: 1
+  - type: COLORLESS
+    count: 1
+  effects: []
+  base_damage: 130
+  damage_text: '130'
+abilities:
+- id: lustrous_assist
+  name: Lustrous Assist
+  effects:
+  - text: Once during your turn, when your Mega Latias {ex} moves from your Bench
+      to the Active Spot, you may use this Ability. Move any amount of Energy from
+      your Benched Pokémon to your Active Pokémon.
+    type: MOVE

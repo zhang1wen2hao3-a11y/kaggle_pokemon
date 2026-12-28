@@ -1,0 +1,35 @@
+id: 917
+name: Chikorita
+expansion: ASC
+collection_no: '8'
+stage: BASIC
+category: Basic Pokémon
+hp: 70
+type: GRASS
+weakness:
+- FIRE
+resistance: null
+retreat: 1
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: growl
+  name: Growl
+  cost:
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: During your opponent’s next turn, attacks used by the Defending Pokémon
+      do 20 less damage (before applying Weakness and Resistance).
+    type: DAMAGE
+- id: seed_bomb
+  name: Seed Bomb
+  cost:
+  - type: GRASS
+    count: 2
+  effects: []
+  base_damage: 30
+  damage_text: '30'

@@ -1,0 +1,48 @@
+id: 24
+name: Team Rocket's Kangaskhan ex
+expansion: ASC
+collection_no: '162'
+stage: BASIC
+category: Basic Pokémon
+hp: 230
+type: COLORLESS
+weakness:
+- FIGHTING
+resistance: null
+retreat: 2
+previous_stage: null
+species: null
+rule: Pokémon ex
+rule_box: Pokémon ex
+category_tag: Trainer's Pokémon(Team Rocket)
+attacks:
+- id: comet_punch
+  name: Comet Punch
+  cost:
+  - type: COLORLESS
+    count: 2
+  effects:
+  - text: Flip 4 coins. This attack does 30 damage for each heads.
+    type: COIN_FLIP
+  base_damage: 30
+  damage_modifier: ×
+  damage_text: 30×
+- id: wicked_impact
+  name: Wicked Impact
+  cost:
+  - type: COLORLESS
+    count: 3
+  effects:
+  - type: CONDITIONAL
+    text: If you played a Supporter card that has “Team Rocket” in its name from your
+      hand during this turn, this attack does 100 more damage.
+    condition:
+      type: TEXT
+      text: you played a Supporter card that has “Team Rocket” in its name from your
+        hand during this turn
+    then:
+    - text: this attack does 100 more damage.
+      type: DAMAGE
+    else: []
+  base_damage: 120
+  damage_text: '120'

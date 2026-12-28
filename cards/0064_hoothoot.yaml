@@ -1,0 +1,29 @@
+id: 64
+name: Hoothoot
+expansion: TEF
+collection_no: '126'
+stage: BASIC
+category: Basic Pokémon
+hp: 70
+type: COLORLESS
+weakness:
+- LIGHTNING
+resistance:
+- FIGHTING
+retreat: 1
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: silent_wing
+  name: Silent Wing
+  cost:
+  - type: COLORLESS
+    count: 2
+  effects:
+  - text: Your opponent reveals their hand.
+    type: REVEAL
+  base_damage: 20
+  damage_text: '20'

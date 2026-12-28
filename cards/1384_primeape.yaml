@@ -1,0 +1,26 @@
+id: 1384
+name: Primeape
+expansion: PBL
+collection_no: '43'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 110
+type: FIGHTING
+weakness:
+- PSYCHIC
+resistance: null
+retreat: 2
+previous_stage: Mankey
+species: Pig Monkey
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: corkscrew_punch
+  name: Corkscrew Punch
+  cost:
+  - type: COLORLESS
+    count: 2
+  effects: []
+  base_damage: 50
+  damage_text: '50'

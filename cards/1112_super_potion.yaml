@@ -1,0 +1,21 @@
+id: 1112
+name: Super Potion
+expansion: JTG
+collection_no: '158'
+stage: ITEM
+category: Item
+hp: null
+type: null
+weakness: null
+resistance: null
+retreat: null
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+effects:
+- text: Heal 60 damage from 1 of your Pokémon. If you healed any damage in this way,
+    discard an Energy from that Pokémon.
+  type: DISCARD
+  heal_count: 60

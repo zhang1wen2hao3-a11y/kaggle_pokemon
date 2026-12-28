@@ -1,0 +1,36 @@
+id: 251
+name: Regigigas
+expansion: PRE
+collection_no: '86'
+stage: BASIC
+category: Basic Pokémon
+hp: 160
+type: COLORLESS
+weakness:
+- FIGHTING
+resistance: null
+retreat: 4
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: jewel_breaker
+  name: Jewel Breaker
+  cost:
+  - type: COLORLESS
+    count: 4
+  effects:
+  - type: CONDITIONAL
+    text: If your opponent’s Active Pokémon is a Tera Pokémon, this attack does 230
+      more damage.
+    condition:
+      type: TEXT
+      text: your opponent’s Active Pokémon is a Tera Pokémon
+    then:
+    - text: this attack does 230 more damage.
+      type: DAMAGE
+    else: []
+  base_damage: 100
+  damage_text: '100'

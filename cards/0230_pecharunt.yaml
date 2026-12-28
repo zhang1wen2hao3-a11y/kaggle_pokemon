@@ -1,0 +1,38 @@
+id: 230
+name: Pecharunt
+expansion: SVP
+collection_no: '149'
+stage: BASIC
+category: Basic Pokémon
+hp: 80
+type: DARKNESS
+weakness:
+- FIGHTING
+resistance: null
+retreat: 1
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: poison_chain
+  name: Poison Chain
+  cost:
+  - type: DARKNESS
+    count: 1
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: Your opponent’s Active Pokémon is now Poisoned. During your opponent’s next
+      turn, that Pokémon can’t retreat.
+    type: STATUS
+  base_damage: 10
+  damage_text: '10'
+abilities:
+- id: toxic_subjugation
+  name: Toxic Subjugation
+  effects:
+  - text: As long as this Pokémon is in the Active Spot, put 5 more damage counters
+      on your opponent’s Poisoned Pokémon during Pokémon Checkup.
+    type: DAMAGE

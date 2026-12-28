@@ -1,0 +1,38 @@
+id: 481
+name: Serperior ex
+expansion: BLK
+collection_no: '3'
+stage: STAGE_2
+category: Stage 2 Pokémon
+hp: 320
+type: GRASS
+weakness:
+- FIRE
+resistance: null
+retreat: 2
+previous_stage: Servine
+species: null
+rule: Pokémon ex
+rule_box: Pokémon ex
+category_tag: null
+attacks:
+- id: command_the_grass
+  name: Command the Grass
+  cost:
+  - type: GRASS
+    count: 1
+  - type: COLORLESS
+    count: 3
+  effects:
+  - text: You may search your deck for up to 3 cards and put them into your hand.
+      Then, shuffle your deck.
+    type: SEARCH
+  base_damage: 150
+  damage_text: '150'
+abilities:
+- id: regal_cheer
+  name: Regal Cheer
+  effects:
+  - text: Attacks used by your Pokémon do 20 more damage to your opponent’s Active
+      Pokémon (before applying Weakness and Resistance).
+    type: DAMAGE

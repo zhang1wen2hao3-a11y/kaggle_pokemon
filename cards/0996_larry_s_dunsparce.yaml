@@ -1,0 +1,28 @@
+id: 996
+name: Larry's Dunsparce
+expansion: ASC
+collection_no: '163'
+stage: BASIC
+category: Basic Pokémon
+hp: 70
+type: COLORLESS
+weakness:
+- FIGHTING
+resistance: null
+retreat: null
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: Trainer's Pokémon(Larry)
+attacks:
+- id: rising_lunge
+  name: Rising Lunge
+  cost:
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: Flip a coin. If heads, this attack does 20 more damage.
+    type: COIN_FLIP
+  base_damage: 10
+  damage_text: '10'

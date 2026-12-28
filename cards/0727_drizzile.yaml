@@ -1,0 +1,29 @@
+id: 727
+name: Drizzile
+expansion: MEG
+collection_no: '40'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 100
+type: WATER
+weakness:
+- LIGHTNING
+resistance: null
+retreat: 1
+previous_stage: Sobble
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: double_stab
+  name: Double Stab
+  cost:
+  - type: WATER
+    count: 1
+  effects:
+  - text: Flip 2 coins. This attack does 30 damage for each heads.
+    type: COIN_FLIP
+  base_damage: 30
+  damage_modifier: ×
+  damage_text: 30×

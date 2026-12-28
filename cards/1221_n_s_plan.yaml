@@ -1,0 +1,19 @@
+id: 1221
+name: N's Plan
+expansion: BLK
+collection_no: '83'
+stage: SUPPORTER
+category: Supporter
+hp: null
+type: null
+weakness: null
+resistance: null
+retreat: null
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+effects:
+- text: Move up to 2 Energy from your Benched Pokémon to your Active Pokémon.
+  type: MOVE

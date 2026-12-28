@@ -1,0 +1,29 @@
+id: 909
+name: Erika's Oddish
+expansion: ASC
+collection_no: '1'
+stage: BASIC
+category: Basic Pokémon
+hp: 60
+type: GRASS
+weakness:
+- FIRE
+resistance: null
+retreat: 1
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: Trainer's Pokémon(Erika)
+attacks:
+- id: reckless_charge
+  name: Reckless Charge
+  cost:
+  - type: GRASS
+    count: 1
+  effects:
+  - text: This Pokémon also does 10 damage to itself.
+    type: DAMAGE
+    damage_value: 10
+  base_damage: 30
+  damage_text: '30'

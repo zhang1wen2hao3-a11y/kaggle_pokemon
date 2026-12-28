@@ -1,0 +1,36 @@
+id: 124
+name: Chansey
+expansion: TWM
+collection_no: '133'
+stage: BASIC
+category: Basic Pokémon
+hp: 120
+type: COLORLESS
+weakness:
+- FIGHTING
+resistance: null
+retreat: 2
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: lucky_attachment
+  name: Lucky Attachment
+  cost:
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: Attach a Basic Energy card from your hand to 1 of your Pokémon.
+    type: ATTACH
+- id: boundless_power
+  name: Boundless Power
+  cost:
+  - type: COLORLESS
+    count: 3
+  effects:
+  - text: During your next turn, this Pokémon can’t use attacks.
+    type: RESTRICTION
+  base_damage: 80
+  damage_text: '80'

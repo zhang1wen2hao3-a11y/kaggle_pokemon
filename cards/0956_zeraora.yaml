@@ -1,0 +1,30 @@
+id: 956
+name: Zeraora
+expansion: SCR
+collection_no: '55'
+stage: BASIC
+category: Basic Pokémon
+hp: 120
+type: LIGHTNING
+weakness:
+- FIGHTING
+resistance: null
+retreat: 1
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: combat_thunder
+  name: Combat Thunder
+  cost:
+  - type: LIGHTNING
+    count: 1
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: This attack does 20 more damage for each of your opponent’s Benched Pokémon.
+    type: DAMAGE
+  base_damage: 20
+  damage_text: '20'

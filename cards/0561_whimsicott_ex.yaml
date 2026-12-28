@@ -1,0 +1,40 @@
+id: 561
+name: Whimsicott ex
+expansion: WHT
+collection_no: '5'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 230
+type: GRASS
+weakness:
+- FIRE
+resistance: null
+retreat: null
+previous_stage: Cottonee
+species: null
+rule: Pokémon ex
+rule_box: Pokémon ex
+category_tag: null
+attacks:
+- id: energy_gift
+  name: Energy Gift
+  cost:
+  - type: GRASS
+    count: 1
+  effects:
+  - text: Search your deck for up to 3 Basic Energy cards and attach them to your
+      Pokémon in any way you like. Then, shuffle your deck.
+    type: SEARCH
+- id: wondrous_cotton
+  name: Wondrous Cotton
+  cost:
+  - type: GRASS
+    count: 1
+  effects:
+  - text: Your opponent reveals their hand. This attack does 50 damage for each Trainer
+      card you find there.
+    type: DAMAGE
+    damage_value: 50
+  base_damage: 50
+  damage_modifier: ×
+  damage_text: 50×

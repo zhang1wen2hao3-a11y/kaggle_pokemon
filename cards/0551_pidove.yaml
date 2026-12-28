@@ -1,0 +1,35 @@
+id: 551
+name: Pidove
+expansion: BLK
+collection_no: '71'
+stage: BASIC
+category: Basic Pokémon
+hp: 60
+type: COLORLESS
+weakness:
+- LIGHTNING
+resistance:
+- FIGHTING
+retreat: 1
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: scout
+  name: Scout
+  cost:
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: Your opponent reveals their hand.
+    type: REVEAL
+- id: stampede
+  name: Stampede
+  cost:
+  - type: COLORLESS
+    count: 1
+  effects: []
+  base_damage: 10
+  damage_text: '10'

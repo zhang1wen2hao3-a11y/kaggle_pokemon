@@ -1,0 +1,21 @@
+id: 1132
+name: Team Rocket's Great Ball
+expansion: DRI
+collection_no: '175'
+stage: ITEM
+category: Item
+hp: null
+type: null
+weakness: null
+resistance: null
+retreat: null
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+effects:
+- text: Flip a coin. If heads, search your deck for an Evolution Team Rocket’s Pokémon,
+    reveal it, and put it into your hand. If tails, search your deck for a Basic Team
+    Rocket’s Pokémon, reveal it, and put it into your hand. Then, shuffle your deck.
+  type: COIN_FLIP

@@ -1,0 +1,20 @@
+id: 1135
+name: Energy Coin
+expansion: BLK
+collection_no: '81'
+stage: ITEM
+category: Item
+hp: null
+type: null
+weakness: null
+resistance: null
+retreat: null
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+effects:
+- text: Flip 2 coins. If both of them are heads, search your deck for a Basic Energy
+    card and attach it to 1 of your Pokémon. Then, shuffle your deck.
+  type: COIN_FLIP

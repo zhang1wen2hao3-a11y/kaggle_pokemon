@@ -1,0 +1,49 @@
+id: 607
+name: Terrakion
+expansion: WHT
+collection_no: '54'
+stage: BASIC
+category: Basic Pokémon
+hp: 140
+type: FIGHTING
+weakness:
+- GRASS
+resistance: null
+retreat: 3
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: retaliate
+  name: Retaliate
+  cost:
+  - type: FIGHTING
+    count: 1
+  - type: COLORLESS
+    count: 1
+  effects:
+  - type: CONDITIONAL
+    text: If any of your Pokémon were Knocked Out by damage from an attack during
+      your opponent’s last turn, this attack does 80 more damage.
+    condition:
+      type: TEXT
+      text: any of your Pokémon were Knocked Out by damage from an attack during your
+        opponent’s last turn
+    then:
+    - text: this attack does 80 more damage.
+      type: DAMAGE
+    else: []
+  base_damage: 50
+  damage_text: '50'
+- id: land_crush
+  name: Land Crush
+  cost:
+  - type: FIGHTING
+    count: 2
+  - type: COLORLESS
+    count: 1
+  effects: []
+  base_damage: 100
+  damage_text: '100'

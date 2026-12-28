@@ -1,0 +1,22 @@
+id: 1428
+name: Gwynn
+expansion: PBL
+collection_no: '78'
+stage: SUPPORTER
+category: Supporter
+hp: null
+type: null
+weakness: null
+resistance: null
+retreat: null
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+effects:
+- text: Discard up to 2 Pokémon that don’t have a Rule Box from your hand, and draw
+    3 cards for each card you discarded in this way. (Pokémon {ex}, Pokémon {V}, etc.
+    have Rule Boxes.)
+  type: DISCARD
+  draw_count: 3

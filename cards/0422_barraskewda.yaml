@@ -1,0 +1,37 @@
+id: 422
+name: Barraskewda
+expansion: DRI
+collection_no: '63'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 130
+type: WATER
+weakness:
+- LIGHTNING
+resistance: null
+retreat: 1
+previous_stage: Arrokuda
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: sharp_fin
+  name: Sharp Fin
+  cost:
+  - type: WATER
+    count: 1
+  effects: []
+  base_damage: 40
+  damage_text: '40'
+- id: dive
+  name: Dive
+  cost:
+  - type: WATER
+    count: 2
+  effects:
+  - text: Flip a coin. If heads, during your opponent’s next turn, prevent all damage
+      from and effects of attacks done to this Pokémon.
+    type: COIN_FLIP
+  base_damage: 60
+  damage_text: '60'

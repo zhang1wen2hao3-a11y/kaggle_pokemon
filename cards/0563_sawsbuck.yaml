@@ -1,0 +1,39 @@
+id: 563
+name: Sawsbuck
+expansion: WHT
+collection_no: '7'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 130
+type: GRASS
+weakness:
+- FIRE
+resistance: null
+retreat: 2
+previous_stage: Deerling
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: push_down
+  name: Push Down
+  cost:
+  - type: COLORLESS
+    count: 2
+  effects:
+  - text: Switch out your opponent’s Active Pokémon to the Bench. (Your opponent chooses
+      the new Active Pokémon.)
+    type: SWITCH
+  base_damage: 50
+  damage_text: '50'
+- id: solar_beam
+  name: Solar Beam
+  cost:
+  - type: GRASS
+    count: 1
+  - type: COLORLESS
+    count: 2
+  effects: []
+  base_damage: 100
+  damage_text: '100'

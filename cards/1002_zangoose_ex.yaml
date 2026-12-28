@@ -1,0 +1,40 @@
+id: 1002
+name: Zangoose ex
+expansion: ASC
+collection_no: '167'
+stage: BASIC
+category: Basic Pokémon
+hp: 200
+type: COLORLESS
+weakness:
+- FIGHTING
+resistance: null
+retreat: 1
+previous_stage: null
+species: null
+rule: Pokémon ex
+rule_box: Pokémon ex
+category_tag: null
+attacks:
+- id: spike_draw
+  name: Spike Draw
+  cost:
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: Draw 2 cards.
+    type: DRAW
+    draw_count: 2
+  base_damage: 20
+  damage_text: '20'
+- id: wild_scissors
+  name: Wild Scissors
+  cost:
+  - type: COLORLESS
+    count: 3
+  effects:
+  - text: This Pokémon also does 30 damage to itself.
+    type: DAMAGE
+    damage_value: 30
+  base_damage: 180
+  damage_text: '180'

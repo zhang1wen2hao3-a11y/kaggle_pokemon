@@ -1,0 +1,41 @@
+id: 171
+name: Raging Bolt
+expansion: SCR
+collection_no: '111'
+stage: BASIC
+category: Basic Pokémon
+hp: 130
+type: DRAGON
+weakness: null
+resistance: null
+retreat: 3
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: Ancient
+attacks:
+- id: thunderburst_storm
+  name: Thunderburst Storm
+  cost:
+  - type: LIGHTNING
+    count: 1
+  - type: FIGHTING
+    count: 1
+  effects:
+  - text: This attack does 30 damage to 1 of your opponent’s Pokémon for each Energy
+      attached to this Pokémon. (Don’t apply Weakness and Resistance for Benched Pokémon.)
+    type: DAMAGE
+    damage_value: 30
+- id: dragon_headbutt
+  name: Dragon Headbutt
+  cost:
+  - type: LIGHTNING
+    count: 1
+  - type: FIGHTING
+    count: 1
+  - type: COLORLESS
+    count: 1
+  effects: []
+  base_damage: 130
+  damage_text: '130'

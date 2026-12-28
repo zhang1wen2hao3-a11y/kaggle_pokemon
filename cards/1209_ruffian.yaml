@@ -1,0 +1,19 @@
+id: 1209
+name: Ruffian
+expansion: JTG
+collection_no: '157'
+stage: SUPPORTER
+category: Supporter
+hp: null
+type: null
+weakness: null
+resistance: null
+retreat: null
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+effects:
+- text: Discard a Pokémon Tool and a Special Energy from 1 of your opponent’s Pokémon.
+  type: DISCARD

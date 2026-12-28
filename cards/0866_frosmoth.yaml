@@ -1,0 +1,35 @@
+id: 866
+name: Frosmoth
+expansion: ASC
+collection_no: '53'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 110
+type: WATER
+weakness:
+- METAL
+resistance: null
+retreat: 2
+previous_stage: Snom
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: cold_cyclone
+  name: Cold Cyclone
+  cost:
+  - type: WATER
+    count: 2
+  effects:
+  - text: Move a {W} Energy from this Pokémon to 1 of your Benched Pokémon.
+    type: MOVE
+  base_damage: 90
+  damage_text: '90'
+abilities:
+- id: alluring_wings
+  name: Alluring Wings
+  effects:
+  - text: Once during your turn, if this Pokémon is in the Active Spot, you may use
+      this Ability. Each player draws a card.
+    type: DRAW

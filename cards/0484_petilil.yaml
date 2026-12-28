@@ -1,0 +1,35 @@
+id: 484
+name: Petilil
+expansion: BLK
+collection_no: '6'
+stage: BASIC
+category: Basic Pokémon
+hp: 60
+type: GRASS
+weakness:
+- FIRE
+resistance: null
+retreat: 1
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: hide
+  name: Hide
+  cost:
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: Flip a coin. If heads, during your opponent’s next turn, prevent all damage
+      from and effects of attacks done to this Pokémon.
+    type: COIN_FLIP
+- id: leafage
+  name: Leafage
+  cost:
+  - type: GRASS
+    count: 1
+  effects: []
+  base_damage: 10
+  damage_text: '10'

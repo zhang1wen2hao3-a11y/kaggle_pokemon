@@ -1,0 +1,20 @@
+id: 1205
+name: Cyrano
+expansion: SSP
+collection_no: '170'
+stage: SUPPORTER
+category: Supporter
+hp: null
+type: null
+weakness: null
+resistance: null
+retreat: null
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+effects:
+- text: Search your deck for up to 3 Pokémon {ex}, reveal them, and put them into
+    your hand. Then, shuffle your deck.
+  type: SEARCH

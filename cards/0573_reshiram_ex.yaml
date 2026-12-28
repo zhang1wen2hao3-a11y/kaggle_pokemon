@@ -1,0 +1,39 @@
+id: 573
+name: Reshiram ex
+expansion: WHT
+collection_no: '20'
+stage: BASIC
+category: Basic Pokémon
+hp: 230
+type: FIRE
+weakness:
+- WATER
+resistance: null
+retreat: 2
+previous_stage: null
+species: null
+rule: Pokémon ex
+rule_box: Pokémon ex
+category_tag: null
+attacks:
+- id: slash
+  name: Slash
+  cost:
+  - type: COLORLESS
+    count: 2
+  effects: []
+  base_damage: 50
+  damage_text: '50'
+- id: blazing_burst
+  name: Blazing Burst
+  cost:
+  - type: FIRE
+    count: 2
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: This attack does 50 more damage for each Prize card your opponent has taken.
+      Discard an Energy from this Pokémon.
+    type: DAMAGE
+  base_damage: 130
+  damage_text: '130'

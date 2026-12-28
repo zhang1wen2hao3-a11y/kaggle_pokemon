@@ -1,0 +1,34 @@
+id: 59
+name: Gastly
+expansion: TEF
+collection_no: '102'
+stage: BASIC
+category: Basic Pokémon
+hp: 60
+type: DARKNESS
+weakness:
+- FIGHTING
+resistance: null
+retreat: 1
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: mysterious_beam
+  name: Mysterious Beam
+  cost:
+  - type: DARKNESS
+    count: 1
+  effects:
+  - text: Flip a coin. If heads, discard an Energy from your opponent’s Active Pokémon.
+    type: COIN_FLIP
+- id: suffocating_gas
+  name: Suffocating Gas
+  cost:
+  - type: DARKNESS
+    count: 2
+  effects: []
+  base_damage: 30
+  damage_text: '30'

@@ -1,0 +1,36 @@
+id: 623
+name: Klinklang
+expansion: BLK
+collection_no: '63'
+stage: STAGE_2
+category: Stage 2 Pokémon
+hp: 150
+type: METAL
+weakness:
+- FIRE
+resistance:
+- GRASS
+retreat: 3
+previous_stage: Klang
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: hammer_in
+  name: Hammer In
+  cost:
+  - type: METAL
+    count: 1
+  - type: COLORLESS
+    count: 2
+  effects: []
+  base_damage: 120
+  damage_text: '120'
+abilities:
+- id: gear_coating
+  name: Gear Coating
+  effects:
+  - text: All of your Pokémon that have any {M} Energy attached take 20 less damage
+      from attacks from your opponent’s Pokémon (after applying Weakness and Resistance).
+    type: ATTACH

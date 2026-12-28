@@ -1,0 +1,29 @@
+id: 1354
+name: Armarouge
+expansion: PBL
+collection_no: '12'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 140
+type: FIRE
+weakness:
+- WATER
+resistance: null
+retreat: 2
+previous_stage: Charcadet
+species: Fire Warrior
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: flame_legion
+  name: Flame Legion
+  cost:
+  - type: FIRE
+    count: 1
+  effects:
+  - text: This attack does 40 more damage for each of your Benched Pokémon that has
+      any {R} Energy attached.
+    type: DAMAGE
+  base_damage: 40
+  damage_text: '40'

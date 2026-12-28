@@ -1,0 +1,29 @@
+id: 922
+name: Sprigatito
+expansion: JTG
+collection_no: '16'
+stage: BASIC
+category: Basic Pokémon
+hp: 60
+type: GRASS
+weakness:
+- FIRE
+resistance: null
+retreat: 1
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: tons_of_treading
+  name: Tons of Treading
+  cost:
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: Flip 3 coins. This attack does 10 damage for each heads.
+    type: COIN_FLIP
+  base_damage: 10
+  damage_modifier: ×
+  damage_text: 10×

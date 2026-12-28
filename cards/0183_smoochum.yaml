@@ -1,0 +1,29 @@
+id: 183
+name: Smoochum
+expansion: SSP
+collection_no: '75'
+stage: BASIC
+category: Basic Pokémon
+hp: 30
+type: PSYCHIC
+weakness:
+- DARKNESS
+resistance:
+- FIGHTING
+retreat: null
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: delightful_kiss
+  name: Delightful Kiss
+  cost:
+  - type: UNKNOWN
+    count: 1
+    raw: No cost
+  effects:
+  - text: Search your deck for up to 2 Basic {P} Energy cards and attach them to 1
+      of your Benched Pokémon. Then, shuffle your deck.
+    type: SEARCH

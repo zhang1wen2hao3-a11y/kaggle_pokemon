@@ -1,0 +1,27 @@
+id: 902
+name: Dratini
+expansion: ASC
+collection_no: '150'
+stage: BASIC
+category: Basic Pokémon
+hp: 80
+type: DRAGON
+weakness: null
+resistance: null
+retreat: 2
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: headbutt
+  name: Headbutt
+  cost:
+  - type: WATER
+    count: 1
+  - type: LIGHTNING
+    count: 1
+  effects: []
+  base_damage: 30
+  damage_text: '30'

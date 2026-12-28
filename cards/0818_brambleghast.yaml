@@ -1,0 +1,37 @@
+id: 818
+name: Brambleghast
+expansion: PFL
+collection_no: '47'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 100
+type: PSYCHIC
+weakness:
+- DARKNESS
+resistance:
+- FIGHTING
+retreat: 2
+previous_stage: Bramblin
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: psychic_sphere
+  name: Psychic Sphere
+  cost:
+  - type: PSYCHIC
+    count: 1
+  - type: COLORLESS
+    count: 2
+  effects: []
+  base_damage: 80
+  damage_text: '80'
+abilities:
+- id: prison_panic
+  name: Prison Panic
+  effects:
+  - text: Once during your turn, when you play this Pokémon from your hand to evolve
+      1 of your Pokémon, you may use this Ability. Make your opponent’s Active Pokémon
+      Confused.
+    type: EVOLVE

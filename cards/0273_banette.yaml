@@ -1,0 +1,38 @@
+id: 273
+name: Banette
+expansion: JTG
+collection_no: '60'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 90
+type: PSYCHIC
+weakness:
+- DARKNESS
+resistance:
+- FIGHTING
+retreat: 1
+previous_stage: Shuppet
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: cursed_words
+  name: Cursed Words
+  cost:
+  - type: PSYCHIC
+    count: 1
+  effects:
+  - text: Your opponent chooses 3 cards from their hand and shuffles those cards into
+      their deck.
+    type: SHUFFLE
+- id: spooky_shot
+  name: Spooky Shot
+  cost:
+  - type: PSYCHIC
+    count: 1
+  - type: COLORLESS
+    count: 1
+  effects: []
+  base_damage: 70
+  damage_text: '70'

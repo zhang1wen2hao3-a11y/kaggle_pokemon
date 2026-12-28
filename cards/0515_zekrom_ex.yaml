@@ -1,0 +1,40 @@
+id: 515
+name: Zekrom ex
+expansion: BLK
+collection_no: '34'
+stage: BASIC
+category: Basic Pokémon
+hp: 230
+type: LIGHTNING
+weakness:
+- FIGHTING
+resistance: null
+retreat: 2
+previous_stage: null
+species: null
+rule: Pokémon ex
+rule_box: Pokémon ex
+category_tag: null
+attacks:
+- id: slash
+  name: Slash
+  cost:
+  - type: COLORLESS
+    count: 2
+  effects: []
+  base_damage: 50
+  damage_text: '50'
+- id: voltage_burst
+  name: Voltage Burst
+  cost:
+  - type: LIGHTNING
+    count: 2
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: This attack does 50 more damage for each Prize card your opponent has taken.
+      This Pokémon also does 30 damage to itself.
+    type: DAMAGE
+    damage_value: 30
+  base_damage: 130
+  damage_text: '130'

@@ -1,0 +1,29 @@
+id: 741
+name: Abra
+expansion: MEG
+collection_no: '54'
+stage: BASIC
+category: Basic Pokémon
+hp: 50
+type: PSYCHIC
+weakness:
+- DARKNESS
+resistance:
+- FIGHTING
+retreat: 1
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: teleportation_attack
+  name: Teleportation Attack
+  cost:
+  - type: PSYCHIC
+    count: 1
+  effects:
+  - text: Switch this Pokémon with 1 of your Benched Pokémon.
+    type: SWITCH
+  base_damage: 10
+  damage_text: '10'

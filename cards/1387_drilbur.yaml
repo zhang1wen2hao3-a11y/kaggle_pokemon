@@ -1,0 +1,35 @@
+id: 1387
+name: Drilbur
+expansion: PBL
+collection_no: '46'
+stage: BASIC
+category: Basic Pokémon
+hp: 70
+type: FIGHTING
+weakness:
+- GRASS
+resistance: null
+retreat: 2
+previous_stage: null
+species: Mole
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: call_for_family
+  name: Call for Family
+  cost:
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: Search your deck for up to 2 Basic Pokémon and put them onto your Bench.
+      Then, shuffle your deck.
+    type: SEARCH
+- id: dig_claws
+  name: Dig Claws
+  cost:
+  - type: COLORLESS
+    count: 3
+  effects: []
+  base_damage: 50
+  damage_text: '50'

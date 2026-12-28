@@ -1,0 +1,39 @@
+id: 718
+name: Centiskorch
+expansion: MEG
+collection_no: '30'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 140
+type: FIRE
+weakness:
+- WATER
+resistance: null
+retreat: 3
+previous_stage: Sizzlipede
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: coiling_crush
+  name: Coiling Crush
+  cost:
+  - type: COLORLESS
+    count: 2
+  effects:
+  - text: Flip 2 coins. For each heads, discard an Energy from your opponent’s Active
+      Pokémon.
+    type: COIN_FLIP
+  base_damage: 50
+  damage_text: '50'
+- id: heat_crawler
+  name: Heat Crawler
+  cost:
+  - type: FIRE
+    count: 2
+  - type: COLORLESS
+    count: 2
+  effects: []
+  base_damage: 140
+  damage_text: '140'

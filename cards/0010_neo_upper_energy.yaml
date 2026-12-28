@@ -1,0 +1,32 @@
+id: 10
+name: Neo Upper Energy
+expansion: TEF
+collection_no: '162'
+stage: SPECIAL_ENERGY
+category: Special Energy
+hp: null
+type:
+- A
+- A
+weakness: null
+resistance: null
+retreat: null
+previous_stage: null
+species: null
+rule: ACE SPEC
+rule_box: ACE SPEC
+category_tag: null
+effects:
+- text: As long as this card is attached to a Pokémon, it provides {C} Energy.
+  type: ATTACH
+- type: CONDITIONAL
+  text: If this card is attached to a Stage 2 Pokémon, this card provides every type
+    of Energy but provides only 2 Energy at a time.
+  condition:
+    type: TEXT
+    text: this card is attached to a Stage 2 Pokémon
+  then:
+  - text: this card provides every type of Energy but provides only 2 Energy at a
+      time.
+    type: MODIFIER
+  else: []

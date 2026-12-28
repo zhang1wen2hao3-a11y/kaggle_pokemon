@@ -1,0 +1,36 @@
+id: 1075
+name: Fletchling
+expansion: POR
+collection_no: '66'
+stage: BASIC
+category: Basic Pokémon
+hp: 60
+type: COLORLESS
+weakness:
+- LIGHTNING
+resistance:
+- FIGHTING
+retreat: 1
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: chirp
+  name: Chirp
+  cost:
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: Search your deck for up to 2 Pokémon with {F} Resistance, reveal them, and
+      put them into your hand. Then, shuffle your deck.
+    type: SEARCH
+- id: peck
+  name: Peck
+  cost:
+  - type: COLORLESS
+    count: 2
+  effects: []
+  base_damage: 20
+  damage_text: '20'

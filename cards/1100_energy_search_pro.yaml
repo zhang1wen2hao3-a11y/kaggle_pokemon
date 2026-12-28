@@ -1,0 +1,20 @@
+id: 1100
+name: Energy Search Pro
+expansion: SSP
+collection_no: '176'
+stage: ITEM
+category: Item
+hp: null
+type: null
+weakness: null
+resistance: null
+retreat: null
+previous_stage: null
+species: null
+rule: ACE SPEC
+rule_box: ACE SPEC
+category_tag: null
+effects:
+- text: Search your deck for any number of Basic Energy cards of different types,
+    reveal them, and put them into your hand. Then, shuffle your deck.
+  type: SEARCH

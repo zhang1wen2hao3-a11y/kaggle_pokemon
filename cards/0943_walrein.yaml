@@ -1,0 +1,40 @@
+id: 943
+name: Walrein
+expansion: SSP
+collection_no: '45'
+stage: STAGE_2
+category: Stage 2 Pokémon
+hp: 170
+type: WATER
+weakness:
+- METAL
+resistance: null
+retreat: 3
+previous_stage: Sealeo
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: frigid_fangs
+  name: Frigid Fangs
+  cost:
+  - type: WATER
+    count: 1
+  effects:
+  - text: During your opponent’s next turn, Pokémon that have 2 or less Energy attached
+      can’t use attacks. (This includes new Pokémon that come into play.)
+    type: ATTACH
+  base_damage: 60
+  damage_text: '60'
+- id: megaton_fall
+  name: Megaton Fall
+  cost:
+  - type: WATER
+    count: 2
+  effects:
+  - text: This Pokémon also does 50 damage to itself.
+    type: DAMAGE
+    damage_value: 50
+  base_damage: 170
+  damage_text: '170'

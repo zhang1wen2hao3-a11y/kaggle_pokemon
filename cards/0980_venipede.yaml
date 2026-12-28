@@ -1,0 +1,36 @@
+id: 980
+name: Venipede
+expansion: TWM
+collection_no: '115'
+stage: BASIC
+category: Basic Pokémon
+hp: 80
+type: DARKNESS
+weakness:
+- FIGHTING
+resistance: null
+retreat: 3
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: spit_poison
+  name: Spit Poison
+  cost:
+  - type: DARKNESS
+    count: 1
+  effects:
+  - text: Your opponent’s Active Pokémon is now Poisoned.
+    type: STATUS
+- id: spinning_attack
+  name: Spinning Attack
+  cost:
+  - type: DARKNESS
+    count: 1
+  - type: COLORLESS
+    count: 2
+  effects: []
+  base_damage: 40
+  damage_text: '40'

@@ -1,0 +1,48 @@
+id: 1279
+name: Chesnaught
+expansion: CRI
+collection_no: '7'
+stage: STAGE_2
+category: Stage 2 Pokémon
+hp: 180
+type: GRASS
+weakness:
+- FIRE
+resistance: null
+retreat: 4
+previous_stage: Quilladin
+species: Spiny Armor
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: impound
+  name: Impound
+  cost:
+  - type: GRASS
+    count: 2
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: During your opponent’s next turn, the Defending Pokémon can’t retreat.
+    type: RESTRICTION
+  base_damage: 160
+  damage_text: '160'
+abilities:
+- id: needly_armor
+  name: Needly Armor
+  effects:
+  - type: CONDITIONAL
+    text: If this Pokémon is in the Active Spot and is damaged by an attack from your
+      opponent’s Pokémon (even if this Pokémon is Knocked Out), place 3 damage counters
+      on the Attacking Pokémon for each {G} Energy attached to this Pokémon.
+    condition:
+      type: TEXT
+      text: this Pokémon is in the Active Spot and is damaged by an attack from your
+        opponent’s Pokémon (even if this Pokémon is Knocked Out)
+    then:
+    - text: place 3 damage counters on the Attacking Pokémon for each {G} Energy attached
+        to this Pokémon.
+      type: DAMAGE
+      damage_value: 3
+    else: []

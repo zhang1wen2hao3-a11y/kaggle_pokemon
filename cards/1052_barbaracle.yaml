@@ -1,0 +1,35 @@
+id: 1052
+name: Barbaracle
+expansion: POR
+collection_no: '43'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 130
+type: FIGHTING
+weakness:
+- GRASS
+resistance: null
+retreat: 2
+previous_stage: Binacle
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: hammer_in
+  name: Hammer In
+  cost:
+  - type: FIGHTING
+    count: 2
+  - type: COLORLESS
+    count: 1
+  effects: []
+  base_damage: 80
+  damage_text: '80'
+abilities:
+- id: stone_arms
+  name: Stone Arms
+  effects:
+  - text: Once during your turn, you may use this Ability. Attach a Basic {F} Energy
+      card from your hand to 1 of your {F} Pokémon.
+    type: ATTACH

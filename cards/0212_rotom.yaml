@@ -1,0 +1,40 @@
+id: 212
+name: Rotom
+expansion: SSP
+collection_no: '61'
+stage: BASIC
+category: Basic Pokémon
+hp: 80
+type: LIGHTNING
+weakness:
+- FIGHTING
+resistance: null
+retreat: 1
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: crushing_pulse
+  name: Crushing Pulse
+  cost:
+  - type: LIGHTNING
+    count: 1
+  effects:
+  - text: Your opponent reveals their hand. Discard all Item cards and Pokémon Tool
+      cards you find there.
+    type: DISCARD
+- id: energy_short
+  name: Energy Short
+  cost:
+  - type: LIGHTNING
+    count: 1
+  effects:
+  - text: This attack does 20 damage for each Energy attached to your opponent’s Active
+      Pokémon.
+    type: DAMAGE
+    damage_value: 20
+  base_damage: 20
+  damage_modifier: ×
+  damage_text: 20×

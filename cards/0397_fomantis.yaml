@@ -1,0 +1,26 @@
+id: 397
+name: Fomantis
+expansion: DRI
+collection_no: '13'
+stage: BASIC
+category: Basic Pokémon
+hp: 60
+type: GRASS
+weakness:
+- FIRE
+resistance: null
+retreat: 1
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: cut_up
+  name: Cut Up
+  cost:
+  - type: GRASS
+    count: 1
+  effects: []
+  base_damage: 20
+  damage_text: '20'

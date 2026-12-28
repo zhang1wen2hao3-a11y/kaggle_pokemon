@@ -1,0 +1,46 @@
+id: 389
+name: Arven's Mabosstiff ex
+expansion: DRI
+collection_no: '139'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 270
+type: DARKNESS
+weakness:
+- GRASS
+resistance: null
+retreat: 3
+previous_stage: Arven's Maschiff
+species: null
+rule: Pokémon ex
+rule_box: Pokémon ex
+category_tag: Trainer's Pokémon(Arven)
+attacks:
+- id: vigorous_tackle
+  name: Vigorous Tackle
+  cost:
+  - type: COLORLESS
+    count: 1
+  effects:
+  - type: CONDITIONAL
+    text: If this Pokémon has no damage counters on it, this attack does 120 more
+      damage.
+    condition:
+      type: TEXT
+      text: this Pokémon has no damage counters on it
+    then:
+    - text: this attack does 120 more damage.
+      type: DAMAGE
+    else: []
+  base_damage: 30
+  damage_text: '30'
+- id: boss_headbutt
+  name: Boss Headbutt
+  cost:
+  - type: COLORLESS
+    count: 3
+  effects:
+  - text: During your next turn, this Pokémon can’t use Boss Headbutt.
+    type: RESTRICTION
+  base_damage: 210
+  damage_text: '210'

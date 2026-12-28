@@ -1,0 +1,36 @@
+id: 1364
+name: Palafin
+expansion: PBL
+collection_no: '22'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 150
+type: WATER
+weakness:
+- LIGHTNING
+resistance: null
+retreat: 2
+previous_stage: Finizen
+species: Hero
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: knuckle_justice
+  name: Knuckle Justice
+  cost:
+  - type: WATER
+    count: 2
+  effects:
+  - type: CONDITIONAL
+    text: If your opponent has exactly 1 Prize card remaining, this attack does 200
+      more damage.
+    condition:
+      type: TEXT
+      text: your opponent has exactly 1 Prize card remaining
+    then:
+    - text: this attack does 200 more damage.
+      type: DAMAGE
+    else: []
+  base_damage: 80
+  damage_text: '80'

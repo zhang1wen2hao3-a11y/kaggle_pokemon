@@ -1,0 +1,44 @@
+id: 1037
+name: Luxray
+expansion: POR
+collection_no: '28'
+stage: STAGE_2
+category: Stage 2 Pokémon
+hp: 150
+type: LIGHTNING
+weakness:
+- FIGHTING
+resistance: null
+retreat: null
+previous_stage: Luxio
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: incessant_onslaught
+  name: Incessant Onslaught
+  cost:
+  - type: LIGHTNING
+    count: 1
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: This attack does 70 damage for each Prize card you have taken.
+    type: DAMAGE
+    damage_value: 70
+  base_damage: 70
+  damage_modifier: ×
+  damage_text: 70×
+- id: strong_volt
+  name: Strong Volt
+  cost:
+  - type: LIGHTNING
+    count: 1
+  - type: COLORLESS
+    count: 2
+  effects:
+  - text: Discard 2 Energy from this Pokémon.
+    type: DISCARD
+  base_damage: 200
+  damage_text: '200'

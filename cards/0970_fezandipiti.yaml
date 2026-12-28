@@ -1,0 +1,44 @@
+id: 970
+name: Fezandipiti
+expansion: TWM
+collection_no: '96'
+stage: BASIC
+category: Basic Pokémon
+hp: 120
+type: PSYCHIC
+weakness:
+- METAL
+resistance: null
+retreat: 1
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: energy_feather
+  name: Energy Feather
+  cost:
+  - type: PSYCHIC
+    count: 1
+  effects:
+  - text: This attack does 30 damage for each Energy attached to this Pokémon.
+    type: DAMAGE
+    damage_value: 30
+  base_damage: 30
+  damage_modifier: ×
+  damage_text: 30×
+abilities:
+- id: adrena_pheromone
+  name: Adrena-Pheromone
+  effects:
+  - type: CONDITIONAL
+    text: If this Pokémon has any {D} Energy attached and is damaged by an attack,
+      flip a coin. If heads, prevent that damage.
+    condition:
+      type: TEXT
+      text: this Pokémon has any {D} Energy attached and is damaged by an attack
+    then:
+    - text: flip a coin. If heads, prevent that damage.
+      type: COIN_FLIP
+    else: []

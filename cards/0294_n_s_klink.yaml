@@ -1,0 +1,30 @@
+id: 294
+name: N’s Klink
+expansion: JTG
+collection_no: '103'
+stage: BASIC
+category: Basic Pokémon
+hp: 60
+type: METAL
+weakness:
+- FIRE
+resistance:
+- GRASS
+retreat: 1
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: Trainer's Pokémon(N)
+attacks:
+- id: double_spin
+  name: Double Spin
+  cost:
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: Flip 2 coins. This attack does 10 damage for each heads.
+    type: COIN_FLIP
+  base_damage: 10
+  damage_modifier: ×
+  damage_text: 10×

@@ -1,0 +1,42 @@
+id: 455
+name: Team Rocket's Nidoking ex
+expansion: DRI
+collection_no: '119'
+stage: STAGE_2
+category: Stage 2 Pokémon
+hp: 330
+type: DARKNESS
+weakness:
+- FIGHTING
+resistance: null
+retreat: 3
+previous_stage: Team Rocket's Nidorino
+species: null
+rule: Pokémon ex
+rule_box: Pokémon ex
+category_tag: Trainer's Pokémon(Team Rocket)
+attacks:
+- id: tainted_horn
+  name: Tainted Horn
+  cost:
+  - type: DARKNESS
+    count: 2
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: Your opponent’s Active Pokémon is now Poisoned. During Pokémon Checkup,
+      put 8 damage counters on that Pokémon instead of 1.
+    type: DAMAGE
+    damage_value: 8
+  base_damage: 100
+  damage_text: '100'
+- id: kingly_impact
+  name: Kingly Impact
+  cost:
+  - type: DARKNESS
+    count: 3
+  - type: COLORLESS
+    count: 1
+  effects: []
+  base_damage: 240
+  damage_text: '240'

@@ -1,0 +1,37 @@
+id: 221
+name: Meowstic
+expansion: SSP
+collection_no: '85'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 90
+type: PSYCHIC
+weakness:
+- DARKNESS
+resistance:
+- FIGHTING
+retreat: 1
+previous_stage: Espurr
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: psyshot
+  name: Psyshot
+  cost:
+  - type: PSYCHIC
+    count: 1
+  - type: COLORLESS
+    count: 2
+  effects: []
+  base_damage: 80
+  damage_text: '80'
+abilities:
+- id: beckoning_tail
+  name: Beckoning Tail
+  effects:
+  - text: You must discard a Chill Teaser Toy card from your hand in order to use
+      this Ability. Once during your turn, you may switch in 1 of your opponent’s
+      Benched Pokémon to the Active Spot.
+    type: DISCARD

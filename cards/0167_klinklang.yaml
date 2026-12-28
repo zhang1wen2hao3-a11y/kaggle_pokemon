@@ -1,0 +1,36 @@
+id: 167
+name: Klinklang
+expansion: SCR
+collection_no: '101'
+stage: STAGE_2
+category: Stage 2 Pokémon
+hp: 140
+type: METAL
+weakness:
+- FIRE
+resistance:
+- GRASS
+retreat: 3
+previous_stage: Klang
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: hyper_ray
+  name: Hyper Ray
+  cost:
+  - type: COLORLESS
+    count: 2
+  effects:
+  - text: Discard all Energy from this Pokémon.
+    type: DISCARD
+  base_damage: 130
+  damage_text: '130'
+abilities:
+- id: emergency_rotation
+  name: Emergency Rotation
+  effects:
+  - text: Once during your turn, if this Pokémon is in your hand and your opponent
+      has any Stage 2 Pokémon in play, you may put this Pokémon onto your Bench.
+    type: PASSIVE

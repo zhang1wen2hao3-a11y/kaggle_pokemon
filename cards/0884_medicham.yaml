@@ -1,0 +1,35 @@
+id: 884
+name: Medicham
+expansion: ASC
+collection_no: '104'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 120
+type: FIGHTING
+weakness:
+- PSYCHIC
+resistance: null
+retreat: 1
+previous_stage: Meditite
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: seventh_kick
+  name: Seventh Kick
+  cost:
+  - type: FIGHTING
+    count: 1
+  effects:
+  - type: CONDITIONAL
+    text: If you don’t have exactly 7 cards in your hand, this attack does nothing.
+    condition:
+      type: TEXT
+      text: you don’t have exactly 7 cards in your hand
+    then:
+    - text: this attack does nothing.
+      type: DAMAGE
+    else: []
+  base_damage: 150
+  damage_text: '150'

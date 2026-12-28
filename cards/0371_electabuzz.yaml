@@ -1,0 +1,28 @@
+id: 371
+name: Electabuzz
+expansion: DRI
+collection_no: '68'
+stage: BASIC
+category: Basic Pokémon
+hp: 90
+type: LIGHTNING
+weakness:
+- FIGHTING
+resistance: null
+retreat: 2
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: electroslug
+  name: Electroslug
+  cost:
+  - type: LIGHTNING
+    count: 1
+  - type: COLORLESS
+    count: 1
+  effects: []
+  base_damage: 50
+  damage_text: '50'

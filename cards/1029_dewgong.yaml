@@ -1,0 +1,33 @@
+id: 1029
+name: Dewgong
+expansion: POR
+collection_no: '19'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 130
+type: WATER
+weakness:
+- LIGHTNING
+resistance: null
+retreat: 2
+previous_stage: Seel
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: wave_splash
+  name: Wave Splash
+  cost:
+  - type: WATER
+    count: 2
+  effects: []
+  base_damage: 60
+  damage_text: '60'
+abilities:
+- id: wash_out
+  name: Wash Out
+  effects:
+  - text: As often as you like during your turn, you may use this Ability. Move a
+      {W} Energy from 1 of your Benched Pokémon to your Active Pokémon.
+    type: MOVE

@@ -1,0 +1,20 @@
+id: 1115
+name: Hop’s Bag
+expansion: JTG
+collection_no: '147'
+stage: ITEM
+category: Item
+hp: null
+type: null
+weakness: null
+resistance: null
+retreat: null
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+effects:
+- text: Search your deck for up to 2 Basic Hop’s Pokémon and put them onto your Bench.
+    Then, shuffle your deck.
+  type: SEARCH

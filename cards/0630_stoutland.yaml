@@ -1,0 +1,45 @@
+id: 630
+name: Stoutland
+expansion: WHT
+collection_no: '76'
+stage: STAGE_2
+category: Stage 2 Pokémon
+hp: 160
+type: COLORLESS
+weakness:
+- FIGHTING
+resistance: null
+retreat: 3
+previous_stage: Herdier
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: odor_sleuth
+  name: Odor Sleuth
+  cost:
+  - type: COLORLESS
+    count: 2
+  effects:
+  - text: Flip 3 coins. Put a number of cards up to the number of heads from your
+      discard pile into your hand.
+    type: COIN_FLIP
+- id: special_fang
+  name: Special Fang
+  cost:
+  - type: COLORLESS
+    count: 4
+  effects:
+  - type: CONDITIONAL
+    text: If this Pokémon has any Special Energy attached, this attack does 100 more
+      damage.
+    condition:
+      type: TEXT
+      text: this Pokémon has any Special Energy attached
+    then:
+    - text: this attack does 100 more damage.
+      type: DAMAGE
+    else: []
+  base_damage: 100
+  damage_text: '100'

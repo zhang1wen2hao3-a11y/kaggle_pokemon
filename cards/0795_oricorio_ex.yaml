@@ -1,0 +1,36 @@
+id: 795
+name: Oricorio ex
+expansion: PFL
+collection_no: '18'
+stage: BASIC
+category: Basic Pokémon
+hp: 190
+type: FIRE
+weakness:
+- WATER
+resistance: null
+retreat: 1
+previous_stage: null
+species: null
+rule: Pokémon ex
+rule_box: Pokémon ex
+category_tag: null
+attacks:
+- id: fire_wing
+  name: Fire Wing
+  cost:
+  - type: FIRE
+    count: 2
+  - type: COLORLESS
+    count: 1
+  effects: []
+  base_damage: 110
+  damage_text: '110'
+abilities:
+- id: excited_turbo
+  name: Excited Turbo
+  effects:
+  - text: As often as you like during your turn, if you have any {R} Mega Evolution
+      Pokémon {ex} in play, you may use this Ability. Attach a Basic {R} Energy card
+      from your hand to 1 of your Benched {R} Pokémon.
+    type: ATTACH

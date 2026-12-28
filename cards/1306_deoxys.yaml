@@ -1,0 +1,29 @@
+id: 1306
+name: Deoxys
+expansion: CRI
+collection_no: '34'
+stage: BASIC
+category: Basic Pokémon
+hp: 100
+type: PSYCHIC
+weakness:
+- DARKNESS
+resistance:
+- FIGHTING
+retreat: null
+previous_stage: null
+species: DNA
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: psyspeed
+  name: Psyspeed
+  cost:
+  - type: PSYCHIC
+    count: 1
+  effects:
+  - text: You may draw cards until you have 5 cards in your hand.
+    type: DRAW
+  base_damage: 30
+  damage_text: '30'

@@ -81,7 +81,7 @@ class CatPVShapeTest(unittest.TestCase):
         self.assertEqual(out["logits"].shape, (b, 1, length))
         self.assertEqual(out["value"].shape, (b,))
         self.assertEqual(out["preds"]["threat"].shape, (b,))
-        self.assertEqual(out["preds"]["opp_hand_unknown"].shape, (b, cfg.vocab_size))
+        self.assertEqual(out["preds"]["opp_hand_counts"].shape, (b, cfg.vocab_size))
         self.assertEqual(
             out["preds"]["opp_next_action_type"].shape,
             (b, cfg.num_option_types),
@@ -123,6 +123,33 @@ class CatPVShapeTest(unittest.TestCase):
         model = CatPVModel(cfg)
         out = model(make_batch(cfg, edges=False))
         self.assertTrue(torch.isfinite(out["value"]).all())
+
+    def test_min_max_mask_stop_and_options(self):
+        cfg = tiny_config()
+        model = CatPVModel(cfg)
+        batch = make_batch(cfg)
+        batch.min_count = torch.tensor([1, 1], dtype=torch.long)
+        batch.max_count = torch.tensor([1, 1], dtype=torch.long)
+        prefix = torch.tensor([[4], [4]], dtype=torch.long)
+        logits = model(batch, prefix_indices=prefix)["logits"]
+        stop = 6
+        # Position 0 predicts the first pick (0 picks made): STOP is illegal.
+        self.assertTrue(torch.all(logits[:, 0, stop] == -1e9))
+        self.assertTrue(torch.all(logits[:, 0, 4] > -1e8))
+        # Position 1 predicts the second pick (1 pick made): only STOP is legal.
+        self.assertTrue(torch.all(logits[:, 1, stop] > -1e8))
+        for option_pos in (4, 5):
+            self.assertTrue(torch.all(logits[:, 1, option_pos] == -1e9))
+
+    def test_min_count_keeps_stop_masked_until_minimum(self):
+        cfg = tiny_config()
+        model = CatPVModel(cfg)
+        batch = make_batch(cfg)
+        batch.min_count = torch.tensor([2, 2], dtype=torch.long)
+        batch.max_count = torch.tensor([3, 3], dtype=torch.long)
+        prefix = torch.tensor([[4], [4]], dtype=torch.long)
+        logits = model(batch, prefix_indices=prefix)["logits"]
+        self.assertTrue(torch.all(logits[:, :2, 6] == -1e9))
 
     def test_greedy_decode_is_no_repeat_and_stops(self):
         cfg = tiny_config()

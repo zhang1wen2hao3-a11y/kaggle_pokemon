@@ -1,0 +1,38 @@
+id: 424
+name: Cetitan ex
+expansion: DRI
+collection_no: '65'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 300
+type: WATER
+weakness:
+- METAL
+resistance: null
+retreat: 4
+previous_stage: Cetoddle
+species: null
+rule: Pokémon ex
+rule_box: Pokémon ex
+category_tag: null
+attacks:
+- id: crushing_press
+  name: Crushing Press
+  cost:
+  - type: WATER
+    count: 3
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: You may discard a Stadium in play. If you do, this attack does 140 more
+      damage.
+    type: DAMAGE
+  base_damage: 140
+  damage_text: '140'
+abilities:
+- id: snow_camouflage
+  name: Snow Camouflage
+  effects:
+  - text: Whenever your opponent plays an Item or Supporter card from their hand,
+      prevent all effects of that card done to this Pokémon.
+    type: PREVENT

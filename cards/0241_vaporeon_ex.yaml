@@ -1,0 +1,49 @@
+id: 241
+name: Vaporeon ex
+expansion: PRE
+collection_no: '23'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 280
+type: WATER
+weakness:
+- LIGHTNING
+resistance: null
+retreat: 2
+previous_stage: Eevee
+species: null
+rule: Pokémon ex
+rule_box: Pokémon ex
+category_tag: Tera(Stellar)
+attacks:
+- id: severe_squall
+  name: Severe Squall
+  cost:
+  - type: WATER
+    count: 1
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: This attack does 60 damage to each of your opponent’s Pokémon {ex}. This
+      attack’s damage isn’t affected by Weakness or Resistance.
+    type: DAMAGE
+    damage_value: 60
+- id: aquamarine
+  name: Aquamarine
+  cost:
+  - type: FIRE
+    count: 1
+  - type: WATER
+    count: 1
+  - type: LIGHTNING
+    count: 1
+  effects:
+  - text: During your next turn, this Pokémon can’t use attacks.
+    type: RESTRICTION
+  base_damage: 280
+  damage_text: '280'
+effects:
+- text: As long as this Pokémon is on your Bench, prevent all damage done to this
+    Pokémon by attacks (both yours and your opponent’s).
+  type: PREVENT
+  name: Tera

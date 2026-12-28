@@ -1,0 +1,36 @@
+id: 519
+name: Duosion
+expansion: BLK
+collection_no: '38'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 70
+type: PSYCHIC
+weakness:
+- DARKNESS
+resistance:
+- FIGHTING
+retreat: 1
+previous_stage: Solosis
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: cellular_evolution
+  name: Cellular Evolution
+  cost:
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: Search your deck for a card that evolves from 1 of your Pokémon and put
+      it onto that Pokémon to evolve it. Then, shuffle your deck.
+    type: SEARCH
+- id: spray_fluid
+  name: Spray Fluid
+  cost:
+  - type: COLORLESS
+    count: 1
+  effects: []
+  base_damage: 30
+  damage_text: '30'

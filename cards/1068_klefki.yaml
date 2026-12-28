@@ -1,0 +1,30 @@
+id: 1068
+name: Klefki
+expansion: POR
+collection_no: '59'
+stage: BASIC
+category: Basic Pokémon
+hp: 70
+type: METAL
+weakness:
+- FIRE
+resistance:
+- GRASS
+retreat: 1
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: memory_lock
+  name: Memory Lock
+  cost:
+  - type: METAL
+    count: 1
+  effects:
+  - text: Choose 1 of your opponent’s Active Pokémon’s attacks. During your opponent’s
+      next turn, that Pokémon can’t use that attack.
+    type: RESTRICTION
+  base_damage: 30
+  damage_text: '30'

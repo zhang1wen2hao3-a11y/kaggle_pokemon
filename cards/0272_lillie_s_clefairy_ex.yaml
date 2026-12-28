@@ -1,0 +1,38 @@
+id: 272
+name: Lillie’s Clefairy ex
+expansion: JTG
+collection_no: '56'
+stage: BASIC
+category: Basic Pokémon
+hp: 190
+type: PSYCHIC
+weakness:
+- METAL
+resistance: null
+retreat: 1
+previous_stage: null
+species: null
+rule: Pokémon ex
+rule_box: Pokémon ex
+category_tag: Trainer's Pokémon(Lillie)
+attacks:
+- id: full_moon_rondo
+  name: Full Moon Rondo
+  cost:
+  - type: PSYCHIC
+    count: 1
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: This attack does 20 more damage for each Benched Pokémon (both yours and
+      your opponent’s).
+    type: DAMAGE
+  base_damage: 20
+  damage_text: '20'
+abilities:
+- id: fairy_zone
+  name: Fairy Zone
+  effects:
+  - text: The Weakness of each of your opponent’s {N} Pokémon in play is now {P}.
+      (Apply Weakness as ×2.)
+    type: MODIFIER

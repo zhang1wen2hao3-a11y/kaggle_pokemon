@@ -1,0 +1,42 @@
+id: 914
+name: Erika's Victreebel
+expansion: ASC
+collection_no: '6'
+stage: STAGE_2
+category: Stage 2 Pokémon
+hp: 150
+type: GRASS
+weakness:
+- FIRE
+resistance: null
+retreat: 3
+previous_stage: Erika's Weepinbell
+species: null
+rule: null
+rule_box: null
+category_tag: Trainer's Pokémon(Erika)
+attacks:
+- id: flower_garden_rondo
+  name: Flower Garden Rondo
+  cost:
+  - type: GRASS
+    count: 1
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: This attack does 40 damage for each of your Erika’s Pokémon in play.
+    type: DAMAGE
+    damage_value: 40
+  base_damage: 40
+  damage_modifier: ×
+  damage_text: 40×
+- id: solar_beam
+  name: Solar Beam
+  cost:
+  - type: GRASS
+    count: 2
+  - type: COLORLESS
+    count: 1
+  effects: []
+  base_damage: 130
+  damage_text: '130'

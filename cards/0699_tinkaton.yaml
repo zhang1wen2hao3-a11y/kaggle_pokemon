@@ -1,0 +1,30 @@
+id: 699
+name: Tinkaton
+expansion: MEG
+collection_no: '98'
+stage: STAGE_2
+category: Stage 2 Pokémon
+hp: 160
+type: METAL
+weakness:
+- FIRE
+resistance:
+- GRASS
+retreat: 2
+previous_stage: Tinkatuff
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: windup_swing
+  name: Windup Swing
+  cost:
+  - type: METAL
+    count: 1
+  effects:
+  - text: This attack does 60 less damage for each Energy attached to your opponent’s
+      Active Pokémon.
+    type: DAMAGE
+  base_damage: 240
+  damage_text: 240-

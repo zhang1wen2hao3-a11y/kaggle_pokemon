@@ -1,0 +1,21 @@
+id: 1140
+name: Iron Defender
+expansion: MEG
+collection_no: '118'
+stage: ITEM
+category: Item
+hp: null
+type: null
+weakness: null
+resistance: null
+retreat: null
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+effects:
+- text: During your opponent’s next turn, all of your {M} Pokémon take 30 less damage
+    from attacks from your opponent’s Pokémon (after applying Weakness and Resistance).
+    (This includes new Pokémon that come into play.)
+  type: MODIFIER

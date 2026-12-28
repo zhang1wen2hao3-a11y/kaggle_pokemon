@@ -1,0 +1,30 @@
+id: 235
+name: Budew
+expansion: PRE
+collection_no: '4'
+stage: BASIC
+category: Basic Pokémon
+hp: 30
+type: GRASS
+weakness:
+- FIRE
+resistance: null
+retreat: null
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: itchy_pollen
+  name: Itchy Pollen
+  cost:
+  - type: UNKNOWN
+    count: 1
+    raw: No cost
+  effects:
+  - text: During your opponent’s next turn, they can’t play any Item cards from their
+      hand.
+    type: RESTRICTION
+  base_damage: 10
+  damage_text: '10'

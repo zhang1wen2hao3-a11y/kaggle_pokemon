@@ -1,0 +1,42 @@
+id: 593
+name: Cofagrigus
+expansion: WHT
+collection_no: '40'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 120
+type: PSYCHIC
+weakness:
+- DARKNESS
+resistance:
+- FIGHTING
+retreat: 2
+previous_stage: Yamask
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: extended_damagriiigus
+  name: Extended Damagriiigus
+  cost:
+  - type: PSYCHIC
+    count: 1
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: Move all damage counters from 1 of your Benched Pokémon to 1 of your opponent’s
+      Pokémon.
+    type: DAMAGE
+- id: perplex
+  name: Perplex
+  cost:
+  - type: PSYCHIC
+    count: 1
+  - type: COLORLESS
+    count: 2
+  effects:
+  - text: Your opponent’s Active Pokémon is now Confused.
+    type: STATUS
+  base_damage: 60
+  damage_text: '60'

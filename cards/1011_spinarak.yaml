@@ -1,0 +1,28 @@
+id: 1011
+name: Spinarak
+expansion: POR
+collection_no: '1'
+stage: BASIC
+category: Basic Pokémon
+hp: 60
+type: GRASS
+weakness:
+- FIRE
+resistance: null
+retreat: 1
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: gooey_thread
+  name: Gooey Thread
+  cost:
+  - type: GRASS
+    count: 1
+  effects:
+  - text: During your opponent’s next turn, the Defending Pokémon can’t retreat.
+    type: RESTRICTION
+  base_damage: 10
+  damage_text: '10'

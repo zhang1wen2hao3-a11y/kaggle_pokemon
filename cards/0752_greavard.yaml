@@ -1,0 +1,40 @@
+id: 752
+name: Greavard
+expansion: MEG
+collection_no: '65'
+stage: BASIC
+category: Basic Pokémon
+hp: 80
+type: PSYCHIC
+weakness:
+- DARKNESS
+resistance:
+- FIGHTING
+retreat: 3
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: stampede
+  name: Stampede
+  cost:
+  - type: PSYCHIC
+    count: 1
+  effects: []
+  base_damage: 10
+  damage_text: '10'
+- id: take_down
+  name: Take Down
+  cost:
+  - type: PSYCHIC
+    count: 1
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: This Pokémon also does 10 damage to itself.
+    type: DAMAGE
+    damage_value: 10
+  base_damage: 40
+  damage_text: '40'

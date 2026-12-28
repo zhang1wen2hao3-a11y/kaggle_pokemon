@@ -1,0 +1,20 @@
+id: 1188
+name: Ciphermaniac’s Codebreaking
+expansion: TEF
+collection_no: '145'
+stage: SUPPORTER
+category: Supporter
+hp: null
+type: null
+weakness: null
+resistance: null
+retreat: null
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: Future
+effects:
+- text: Search your deck for 2 cards, shuffle your deck, then put those cards on top
+    of it in any order.
+  type: SEARCH

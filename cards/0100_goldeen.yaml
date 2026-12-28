@@ -1,0 +1,45 @@
+id: 100
+name: Goldeen
+expansion: TWM
+collection_no: '44'
+stage: BASIC
+category: Basic Pokémon
+hp: 50
+type: WATER
+weakness:
+- LIGHTNING
+resistance: null
+retreat: 1
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: whirlpool
+  name: Whirlpool
+  cost:
+  - type: COLORLESS
+    count: 2
+  effects:
+  - text: Flip a coin. If heads, discard an Energy from your opponent’s Active Pokémon.
+    type: COIN_FLIP
+  base_damage: 10
+  damage_text: '10'
+abilities:
+- id: festival_lead
+  name: Festival Lead
+  effects:
+  - type: CONDITIONAL
+    text: If Festival Grounds is in play, this Pokémon may use an attack it has twice.
+      If the first attack Knocks Out your opponent’s Active Pokémon, you may attack
+      again after your opponent chooses a new Active Pokémon.
+    condition:
+      type: TEXT
+      text: Festival Grounds is in play
+    then:
+    - text: this Pokémon may use an attack it has twice. If the first attack Knocks
+        Out your opponent’s Active Pokémon, you may attack again after your opponent
+        chooses a new Active Pokémon.
+      type: TEXT
+    else: []

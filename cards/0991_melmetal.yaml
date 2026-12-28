@@ -1,0 +1,39 @@
+id: 991
+name: Melmetal
+expansion: TEF
+collection_no: '117'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 160
+type: METAL
+weakness:
+- FIRE
+resistance:
+- GRASS
+retreat: 4
+previous_stage: Meltan
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: hammer_in
+  name: Hammer In
+  cost:
+  - type: METAL
+    count: 2
+  - type: COLORLESS
+    count: 1
+  effects: []
+  base_damage: 120
+  damage_text: '120'
+- id: iron_bash
+  name: Iron Bash
+  cost:
+  - type: METAL
+    count: 4
+  - type: COLORLESS
+    count: 1
+  effects: []
+  base_damage: 230
+  damage_text: '230'

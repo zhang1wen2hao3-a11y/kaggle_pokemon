@@ -1,0 +1,37 @@
+id: 579
+name: Swanna
+expansion: WHT
+collection_no: '26'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 120
+type: WATER
+weakness:
+- LIGHTNING
+resistance:
+- FIGHTING
+retreat: 1
+previous_stage: Ducklett
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: flap
+  name: Flap
+  cost:
+  - type: COLORLESS
+    count: 1
+  effects: []
+  base_damage: 30
+  damage_text: '30'
+- id: air_slash
+  name: Air Slash
+  cost:
+  - type: COLORLESS
+    count: 3
+  effects:
+  - text: Discard an Energy from this Pokémon.
+    type: DISCARD
+  base_damage: 120
+  damage_text: '120'

@@ -1,0 +1,38 @@
+id: 1074
+name: Diggersby
+expansion: POR
+collection_no: '65'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 150
+type: COLORLESS
+weakness:
+- FIGHTING
+resistance: null
+retreat: 4
+previous_stage: Bunnelby
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: earthquake
+  name: Earthquake
+  cost:
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: This attack also does 30 damage to each of your Benched Pokémon. (Don’t
+      apply Weakness and Resistance for Benched Pokémon.)
+    type: DAMAGE
+    damage_value: 30
+  base_damage: 140
+  damage_text: '140'
+- id: whap_down
+  name: Whap Down
+  cost:
+  - type: COLORLESS
+    count: 3
+  effects: []
+  base_damage: 100
+  damage_text: '100'

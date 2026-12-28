@@ -1,0 +1,22 @@
+id: 1079
+name: Rare Candy
+expansion: SVI
+collection_no: '191'
+stage: ITEM
+category: Item
+hp: null
+type: null
+weakness: null
+resistance: null
+retreat: null
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+effects:
+- text: Choose 1 of your Basic Pokémon in play. If you have a Stage 2 card in your
+    hand that evolves from that Pokémon, put that card onto the Basic Pokémon to evolve
+    it, skipping the Stage 1. You can’t use this card during your first turn or on
+    a Basic Pokémon that was put into play this turn.
+  type: EVOLVE

@@ -1,0 +1,29 @@
+id: 1356
+name: Seaking
+expansion: PBL
+collection_no: '14'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 110
+type: WATER
+weakness:
+- LIGHTNING
+resistance: null
+retreat: 1
+previous_stage: Goldeen
+species: Goldfish
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: hydro_jet
+  name: Hydro Jet
+  cost:
+  - type: COLORLESS
+    count: 3
+  effects:
+  - text: This attack does 30 damage to 1 of your opponent’s Pokémon for each {W}
+      Energy attached to this Pokémon. (Don’t apply Weakness and Resistance for Benched
+      Pokémon.)
+    type: DAMAGE
+    damage_value: 30

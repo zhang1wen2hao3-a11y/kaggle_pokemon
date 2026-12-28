@@ -1,0 +1,50 @@
+id: 118
+name: Heatran
+expansion: TWM
+collection_no: '123'
+stage: BASIC
+category: Basic Pokémon
+hp: 140
+type: METAL
+weakness:
+- FIRE
+resistance:
+- GRASS
+retreat: 4
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: steel_burst
+  name: Steel Burst
+  cost:
+  - type: METAL
+    count: 1
+  - type: COLORLESS
+    count: 2
+  effects:
+  - text: Discard all {M} Energy from this Pokémon. This attack does 50 damage for
+      each card you discarded in this way.
+    type: DAMAGE
+    damage_value: 50
+  base_damage: 50
+  damage_modifier: ×
+  damage_text: 50×
+abilities:
+- id: incandescent_body
+  name: Incandescent Body
+  effects:
+  - type: CONDITIONAL
+    text: If this Pokémon is in the Active Spot and is damaged by an attack from your
+      opponent’s Pokémon (even if this Pokémon is Knocked Out), the Attacking Pokémon
+      is now Burned.
+    condition:
+      type: TEXT
+      text: this Pokémon is in the Active Spot and is damaged by an attack from your
+        opponent’s Pokémon (even if this Pokémon is Knocked Out)
+    then:
+    - text: the Attacking Pokémon is now Burned.
+      type: STATUS
+    else: []

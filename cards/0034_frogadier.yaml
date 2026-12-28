@@ -1,0 +1,28 @@
+id: 34
+name: Frogadier
+expansion: TWM
+collection_no: '57'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 90
+type: WATER
+weakness:
+- LIGHTNING
+resistance: null
+retreat: 1
+previous_stage: Froakie
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: numbing_water
+  name: Numbing Water
+  cost:
+  - type: WATER
+    count: 1
+  effects:
+  - text: Flip a coin. If heads, your opponent’s Active Pokémon is now Paralyzed.
+    type: COIN_FLIP
+  base_damage: 20
+  damage_text: '20'

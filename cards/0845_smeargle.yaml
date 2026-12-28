@@ -1,0 +1,35 @@
+id: 845
+name: Smeargle
+expansion: PFL
+collection_no: '80'
+stage: BASIC
+category: Basic Pokémon
+hp: 80
+type: COLORLESS
+weakness:
+- FIGHTING
+resistance: null
+retreat: 1
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: energizing_sketch
+  name: Energizing Sketch
+  cost:
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: Flip 3 coins. Attach an amount of Basic Energy up to the number of heads
+      from your discard pile to your Benched Pokémon in any way you like.
+    type: COIN_FLIP
+- id: hook
+  name: Hook
+  cost:
+  - type: COLORLESS
+    count: 2
+  effects: []
+  base_damage: 40
+  damage_text: '40'

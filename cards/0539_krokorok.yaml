@@ -1,0 +1,30 @@
+id: 539
+name: Krokorok
+expansion: BLK
+collection_no: '58'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 100
+type: DARKNESS
+weakness:
+- GRASS
+resistance: null
+retreat: 2
+previous_stage: Sandile
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: tighten_up
+  name: Tighten Up
+  cost:
+  - type: DARKNESS
+    count: 1
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: Your opponent discards 2 cards from their hand.
+    type: DISCARD
+  base_damage: 40
+  damage_text: '40'

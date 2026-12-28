@@ -1,0 +1,28 @@
+id: 47
+name: Totodile
+expansion: TEF
+collection_no: '39'
+stage: BASIC
+category: Basic Pokémon
+hp: 70
+type: WATER
+weakness:
+- LIGHTNING
+resistance: null
+retreat: 1
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: big_bite
+  name: Big Bite
+  cost:
+  - type: WATER
+    count: 1
+  effects:
+  - text: During your opponent’s next turn, the Defending Pokémon can’t retreat.
+    type: RESTRICTION
+  base_damage: 10
+  damage_text: '10'

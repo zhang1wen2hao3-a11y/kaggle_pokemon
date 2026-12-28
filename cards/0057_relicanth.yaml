@@ -1,0 +1,35 @@
+id: 57
+name: Relicanth
+expansion: TEF
+collection_no: '84'
+stage: BASIC
+category: Basic Pokémon
+hp: 100
+type: FIGHTING
+weakness:
+- GRASS
+resistance: null
+retreat: 1
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: razor_fin
+  name: Razor Fin
+  cost:
+  - type: FIGHTING
+    count: 1
+  - type: COLORLESS
+    count: 1
+  effects: []
+  base_damage: 30
+  damage_text: '30'
+abilities:
+- id: memory_dive
+  name: Memory Dive
+  effects:
+  - text: Each of your evolved Pokémon can use any attack from its previous Evolutions.
+      (You still need the necessary Energy to use each attack.)
+    type: EVOLVE

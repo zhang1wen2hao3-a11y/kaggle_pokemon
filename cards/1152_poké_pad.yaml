@@ -1,0 +1,21 @@
+id: 1152
+name: Poké Pad
+expansion: POR
+collection_no: '81'
+stage: ITEM
+category: Item
+hp: null
+type: null
+weakness: null
+resistance: null
+retreat: null
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+effects:
+- text: Search your deck for a Pokémon that doesn’t have a Rule Box, reveal it, and
+    put it into your hand. Then, shuffle your deck. (Pokémon {ex}, Pokémon {V}, etc.
+    have Rule Boxes.)
+  type: SEARCH

@@ -1,0 +1,36 @@
+id: 182
+name: Quaquaval
+expansion: SSP
+collection_no: '52'
+stage: STAGE_2
+category: Stage 2 Pokémon
+hp: 170
+type: WATER
+weakness:
+- LIGHTNING
+resistance: null
+retreat: 2
+previous_stage: Quaxwell
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: hydro_splash
+  name: Hydro Splash
+  cost:
+  - type: WATER
+    count: 1
+  - type: COLORLESS
+    count: 1
+  effects: []
+  base_damage: 120
+  damage_text: '120'
+abilities:
+- id: up_tempo
+  name: Up-Tempo
+  effects:
+  - text: You must put a card from your hand on the bottom of your deck in order to
+      use this Ability. Once during your turn, you may draw cards until you have 5
+      cards in your hand.
+    type: DRAW

@@ -1,0 +1,38 @@
+id: 300
+name: Bagon
+expansion: JTG
+collection_no: '112'
+stage: BASIC
+category: Basic Pokémon
+hp: 70
+type: DRAGON
+weakness: null
+resistance: null
+retreat: 2
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: bite
+  name: Bite
+  cost:
+  - type: COLORLESS
+    count: 1
+  effects: []
+  base_damage: 10
+  damage_text: '10'
+- id: reckless_charge
+  name: Reckless Charge
+  cost:
+  - type: FIRE
+    count: 1
+  - type: WATER
+    count: 1
+  effects:
+  - text: This Pokémon also does 10 damage to itself.
+    type: DAMAGE
+    damage_value: 10
+  base_damage: 50
+  damage_text: '50'

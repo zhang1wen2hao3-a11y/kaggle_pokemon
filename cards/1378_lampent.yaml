@@ -1,0 +1,28 @@
+id: 1378
+name: Lampent
+expansion: PBL
+collection_no: '37'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 90
+type: PSYCHIC
+weakness:
+- DARKNESS
+resistance:
+- FIGHTING
+retreat: 1
+previous_stage: Litwick
+species: Lamp
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: spreading_light
+  name: Spreading Light
+  cost:
+  - type: PSYCHIC
+    count: 1
+  effects:
+  - text: Search your deck for up to 3 Lampent and put them onto your Bench. Then,
+      shuffle your deck.
+    type: SEARCH

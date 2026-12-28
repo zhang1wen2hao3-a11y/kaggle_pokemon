@@ -1,0 +1,29 @@
+id: 1192
+name: Carmine
+expansion: TWM
+collection_no: '145'
+stage: SUPPORTER
+category: Supporter
+hp: null
+type: null
+weakness: null
+resistance: null
+retreat: null
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+effects:
+- type: CONDITIONAL
+  text: If you go first, you may use this card during your first turn.
+  condition:
+    type: TEXT
+    text: you go first
+  then:
+  - text: you may use this card during your first turn.
+    type: TEXT
+  else: []
+- text: Discard your hand and draw 5 cards.
+  type: DISCARD
+  draw_count: 5

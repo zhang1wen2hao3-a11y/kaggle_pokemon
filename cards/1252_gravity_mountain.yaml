@@ -1,0 +1,19 @@
+id: 1252
+name: Gravity Mountain
+expansion: SSP
+collection_no: '177'
+stage: STADIUM
+category: Stadium
+hp: null
+type: null
+weakness: null
+resistance: null
+retreat: null
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+effects:
+- text: Each Stage 2 Pokémon in play (both yours and your opponent’s) gets -30 HP.
+  type: MODIFIER

@@ -1,0 +1,49 @@
+id: 246
+name: Espeon ex
+expansion: PRE
+collection_no: '34'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 270
+type: PSYCHIC
+weakness:
+- DARKNESS
+resistance:
+- FIGHTING
+retreat: 1
+previous_stage: Eevee
+species: null
+rule: Pokémon ex
+rule_box: Pokémon ex
+category_tag: Tera(Stellar)
+attacks:
+- id: psych_out
+  name: Psych Out
+  cost:
+  - type: PSYCHIC
+    count: 1
+  - type: COLORLESS
+    count: 2
+  effects:
+  - text: Discard a random card from your opponent’s hand.
+    type: DISCARD
+  base_damage: 160
+  damage_text: '160'
+- id: amazez
+  name: Amazez
+  cost:
+  - type: GRASS
+    count: 1
+  - type: PSYCHIC
+    count: 1
+  - type: DARKNESS
+    count: 1
+  effects:
+  - text: Devolve each of your opponent’s evolved Pokémon by shuffling the highest
+      Stage Evolution card on it into your opponent’s deck.
+    type: EVOLVE
+effects:
+- text: As long as this Pokémon is on your Bench, prevent all damage done to this
+    Pokémon by attacks (both yours and your opponent’s).
+  type: PREVENT
+  name: Tera

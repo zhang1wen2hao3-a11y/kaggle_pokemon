@@ -1,0 +1,40 @@
+id: 1038
+name: Dedenne
+expansion: POR
+collection_no: '29'
+stage: BASIC
+category: Basic Pokémon
+hp: 70
+type: LIGHTNING
+weakness:
+- FIGHTING
+resistance: null
+retreat: 1
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: tail_generator
+  name: Tail Generator
+  cost:
+  - type: LIGHTNING
+    count: 1
+  effects:
+  - text: Choose Basic {L} Energy cards from your discard pile up to the amount of
+      Energy attached to all of your opponent’s Pokémon and attach them to your {L}
+      Pokémon in any way you like.
+    type: DISCARD
+- id: thunder_shock
+  name: Thunder Shock
+  cost:
+  - type: LIGHTNING
+    count: 1
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: Flip a coin. If heads, your opponent’s Active Pokémon is now Paralyzed.
+    type: COIN_FLIP
+  base_damage: 30
+  damage_text: '30'

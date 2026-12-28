@@ -1,0 +1,21 @@
+id: 1430
+name: Prism Tower
+expansion: CRI
+collection_no: '80'
+stage: STADIUM
+category: Stadium
+hp: null
+type: null
+weakness: null
+resistance: null
+retreat: null
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+effects:
+- text: Once during each player’s turn, that player may discard 2 cards from their
+    hand in order to draw a card.
+  type: DISCARD
+  draw_count: 1

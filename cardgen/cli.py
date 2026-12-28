@@ -61,11 +61,33 @@ def _build_parser() -> argparse.ArgumentParser:
         help="treat unknown effect types as errors",
     )
 
+    parse = sub.add_parser(
+        "parse-cards",
+        help="parse the engine card CSV into one AST YAML per card",
+    )
+    parse.add_argument("--csv", required=True, help="EN_Card_Data.csv path")
+    parse.add_argument("--out", default="cards", help="output directory")
+    parse.add_argument("--report", default="", help="optional JSON report path")
+
     return parser
 
 
 def main(argv: list[str] | None = None) -> int:
     args = _build_parser().parse_args(argv)
+    if args.command == "parse-cards":
+        from .text_parser import parse_card_csv, parse_effect_coverage, write_card_yamls
+
+        cards = parse_card_csv(args.csv)
+        paths = write_card_yamls(cards, args.out)
+        report = parse_effect_coverage(cards)
+        report["yaml_files"] = len(paths)
+        print(json.dumps(report, ensure_ascii=False, indent=2))
+        if args.report:
+            Path(args.report).write_text(
+                json.dumps(report, ensure_ascii=False, indent=2),
+                encoding="utf-8",
+            )
+        return 0
     try:
         card = _load_card(args.input)
         graph = build_graph(card, strict=args.strict)

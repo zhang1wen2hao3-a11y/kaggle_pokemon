@@ -1,0 +1,45 @@
+id: 772
+name: Mega Gengar ex
+expansion: PFL
+collection_no: '56'
+stage: STAGE_2
+category: Stage 2 Pokémon
+hp: 350
+type: DARKNESS
+weakness:
+- FIGHTING
+resistance: null
+retreat: 2
+previous_stage: Haunter
+species: null
+rule: Mega Pokémon ex
+rule_box: Mega Pokémon ex
+category_tag: null
+attacks:
+- id: void_gale
+  name: Void Gale
+  cost:
+  - type: DARKNESS
+    count: 2
+  effects:
+  - text: Move an Energy from this Pokémon to 1 of your Benched Pokémon.
+    type: MOVE
+  base_damage: 230
+  damage_text: '230'
+abilities:
+- id: shadowy_concealment
+  name: Shadowy Concealment
+  effects:
+  - type: CONDITIONAL
+    text: If 1 of your {D} Pokémon is Knocked Out by damage from an attack from your
+      opponent’s Pokémon {ex}, that player takes 1 fewer Prize card. The effect of
+      Shadowy Concealment doesn’t stack.
+    condition:
+      type: TEXT
+      text: 1 of your {D} Pokémon is Knocked Out by damage from an attack from your
+        opponent’s Pokémon {ex}
+    then:
+    - text: that player takes 1 fewer Prize card. The effect of Shadowy Concealment
+        doesn’t stack.
+      type: TEXT
+    else: []

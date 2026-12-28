@@ -1,0 +1,36 @@
+id: 805
+name: Prinplup
+expansion: PFL
+collection_no: '28'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 100
+type: WATER
+weakness:
+- LIGHTNING
+resistance: null
+retreat: 2
+previous_stage: Piplup
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: peck
+  name: Peck
+  cost:
+  - type: COLORLESS
+    count: 1
+  effects: []
+  base_damage: 20
+  damage_text: '20'
+- id: targeted_dive
+  name: Targeted Dive
+  cost:
+  - type: COLORLESS
+    count: 3
+  effects:
+  - text: This attack does 70 damage to 1 of your opponent’s Benched Pokémon. (Don’t
+      apply Weakness and Resistance for Benched Pokémon.)
+    type: DAMAGE
+    damage_value: 70

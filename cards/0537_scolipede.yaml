@@ -1,0 +1,54 @@
+id: 537
+name: Scolipede
+expansion: BLK
+collection_no: '56'
+stage: STAGE_2
+category: Stage 2 Pokémon
+hp: 160
+type: DARKNESS
+weakness:
+- FIGHTING
+resistance: null
+retreat: 3
+previous_stage: Whirlipede
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: venoshock
+  name: Venoshock
+  cost:
+  - type: DARKNESS
+    count: 1
+  - type: COLORLESS
+    count: 1
+  effects:
+  - type: CONDITIONAL
+    text: If your opponent’s Active Pokémon is Poisoned, this attack does 90 more
+      damage.
+    condition:
+      type: TEXT
+      text: your opponent’s Active Pokémon is Poisoned
+    then:
+    - text: this attack does 90 more damage.
+      type: DAMAGE
+    else: []
+  base_damage: 90
+  damage_text: '90'
+abilities:
+- id: poison_point
+  name: Poison Point
+  effects:
+  - type: CONDITIONAL
+    text: If this Pokémon is in the Active Spot and is damaged by an attack from your
+      opponent’s Pokémon (even if this Pokémon is Knocked Out), the Attacking Pokémon
+      is now Poisoned.
+    condition:
+      type: TEXT
+      text: this Pokémon is in the Active Spot and is damaged by an attack from your
+        opponent’s Pokémon (even if this Pokémon is Knocked Out)
+    then:
+    - text: the Attacking Pokémon is now Poisoned.
+      type: STATUS
+    else: []

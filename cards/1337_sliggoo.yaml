@@ -1,0 +1,27 @@
+id: 1337
+name: Sliggoo
+expansion: CRI
+collection_no: '67'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 90
+type: DRAGON
+weakness: null
+resistance: null
+retreat: 3
+previous_stage: Goomy
+species: Soft Tissue
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: gentle_slap
+  name: Gentle Slap
+  cost:
+  - type: WATER
+    count: 1
+  - type: PSYCHIC
+    count: 1
+  effects: []
+  base_damage: 70
+  damage_text: '70'

@@ -1,0 +1,37 @@
+id: 1375
+name: Banette
+expansion: PBL
+collection_no: '34'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 80
+type: PSYCHIC
+weakness:
+- DARKNESS
+resistance:
+- FIGHTING
+retreat: 1
+previous_stage: Shuppet
+species: Marionette
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: puppet_pull
+  name: Puppet Pull
+  cost:
+  - type: PSYCHIC
+    count: 1
+  effects:
+  - text: You may search your deck for a card and put it into your hand. Then, shuffle
+      your deck.
+    type: SEARCH
+  base_damage: 80
+  damage_text: '80'
+abilities:
+- id: hide_n_sneak
+  name: Hide ’n’ Sneak
+  effects:
+  - text: Prevent all effects of your opponent’s Pokémon’s attacks and Abilities done
+      to this Pokémon. (Damage is not an effect.)
+    type: PREVENT

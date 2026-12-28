@@ -1,0 +1,26 @@
+id: 789
+name: Charmeleon
+expansion: PFL
+collection_no: '12'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 110
+type: FIRE
+weakness:
+- WATER
+resistance: null
+retreat: 2
+previous_stage: Charmander
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: steady_firebreathing
+  name: Steady Firebreathing
+  cost:
+  - type: FIRE
+    count: 1
+  effects: []
+  base_damage: 40
+  damage_text: '40'

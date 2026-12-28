@@ -1,0 +1,38 @@
+id: 381
+name: Cynthia's Garchomp ex
+expansion: DRI
+collection_no: '104'
+stage: STAGE_2
+category: Stage 2 Pokémon
+hp: 330
+type: FIGHTING
+weakness:
+- GRASS
+resistance: null
+retreat: null
+previous_stage: Cynthia's Gabite
+species: null
+rule: Pokémon ex
+rule_box: Pokémon ex
+category_tag: Trainer's Pokémon(Cynthia)
+attacks:
+- id: corkscrew_dive
+  name: Corkscrew Dive
+  cost:
+  - type: FIGHTING
+    count: 1
+  effects:
+  - text: You may draw cards until you have 6 cards in your hand.
+    type: DRAW
+  base_damage: 100
+  damage_text: '100'
+- id: draconic_buster
+  name: Draconic Buster
+  cost:
+  - type: FIGHTING
+    count: 2
+  effects:
+  - text: Discard all Energy from this Pokémon.
+    type: DISCARD
+  base_damage: 260
+  damage_text: '260'

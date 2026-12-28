@@ -1,0 +1,38 @@
+id: 168
+name: Meltan
+expansion: SCR
+collection_no: '103'
+stage: BASIC
+category: Basic Pokémon
+hp: 70
+type: METAL
+weakness:
+- FIRE
+resistance:
+- GRASS
+retreat: 1
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: knickknack_carrying
+  name: Knickknack Carrying
+  cost:
+  - type: METAL
+    count: 1
+  effects:
+  - text: Search your deck for a Pokémon Tool card, reveal it, and put it into your
+      hand. Then, shuffle your deck.
+    type: SEARCH
+- id: ram
+  name: Ram
+  cost:
+  - type: METAL
+    count: 1
+  - type: COLORLESS
+    count: 1
+  effects: []
+  base_damage: 30
+  damage_text: '30'

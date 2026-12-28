@@ -1,0 +1,36 @@
+id: 815
+name: Whimsicott
+expansion: PROMO
+collection_no: '19'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 90
+type: PSYCHIC
+weakness:
+- METAL
+resistance: null
+retreat: 1
+previous_stage: Cottonee
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: healing_fluff
+  name: Healing Fluff
+  cost:
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: Heal all damage from 1 of your Benched Pokémon.
+    type: HEAL
+- id: u_turn
+  name: U-turn
+  cost:
+  - type: PSYCHIC
+    count: 1
+  effects:
+  - text: Switch this Pokémon with 1 of your Benched Pokémon.
+    type: SWITCH
+  base_damage: 50
+  damage_text: '50'

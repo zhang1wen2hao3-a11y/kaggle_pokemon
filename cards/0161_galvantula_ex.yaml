@@ -1,0 +1,58 @@
+id: 161
+name: Galvantula ex
+expansion: SCR
+collection_no: '51'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 260
+type: LIGHTNING
+weakness:
+- FIGHTING
+resistance: null
+retreat: 1
+previous_stage: Joltik
+species: null
+rule: Pokémon ex
+rule_box: Pokémon ex
+category_tag: Tera(Stellar)
+attacks:
+- id: charged_web
+  name: Charged Web
+  cost:
+  - type: LIGHTNING
+    count: 1
+  - type: COLORLESS
+    count: 1
+  effects:
+  - type: CONDITIONAL
+    text: If your opponent’s Active Pokémon is a Pokémon {ex} or Pokémon {V}, this
+      attack does 110 more damage.
+    condition:
+      type: TEXT
+      text: your opponent’s Active Pokémon is a Pokémon {ex} or Pokémon {V}
+    then:
+    - text: this attack does 110 more damage.
+      type: DAMAGE
+    else: []
+  base_damage: 110
+  damage_text: '110'
+- id: fulgurite
+  name: Fulgurite
+  cost:
+  - type: GRASS
+    count: 1
+  - type: LIGHTNING
+    count: 1
+  - type: FIGHTING
+    count: 1
+  effects:
+  - text: Discard all Energy from this Pokémon. During your opponent’s next turn,
+      they can’t play any Item cards from their hand.
+    type: DISCARD
+  base_damage: 180
+  damage_text: '180'
+effects:
+- text: As long as this Pokémon is on your Bench, prevent all damage done to this
+    Pokémon by attacks (both yours and your opponent’s).
+  type: PREVENT
+  name: Tera

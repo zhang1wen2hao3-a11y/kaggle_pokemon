@@ -1,0 +1,38 @@
+id: 987
+name: Mawile
+expansion: ASC
+collection_no: '144'
+stage: BASIC
+category: Basic Pokémon
+hp: 90
+type: METAL
+weakness:
+- FIRE
+resistance:
+- GRASS
+retreat: 1
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: call_for_family
+  name: Call for Family
+  cost:
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: Search your deck for up to 2 Basic Pokémon and put them onto your Bench.
+      Then, shuffle your deck.
+    type: SEARCH
+- id: bite
+  name: Bite
+  cost:
+  - type: METAL
+    count: 1
+  - type: COLORLESS
+    count: 2
+  effects: []
+  base_damage: 90
+  damage_text: '90'

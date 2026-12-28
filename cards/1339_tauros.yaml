@@ -1,0 +1,28 @@
+id: 1339
+name: Tauros
+expansion: CRI
+collection_no: '69'
+stage: BASIC
+category: Basic Pokémon
+hp: 130
+type: COLORLESS
+weakness:
+- FIGHTING
+resistance: null
+retreat: 2
+previous_stage: null
+species: Wild Bull
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: target_together
+  name: Target Together
+  cost:
+  - type: COLORLESS
+    count: 2
+  effects:
+  - text: Choose 1 of your opponent’s Pokémon and flip a coin for each of your Pokémon
+      in play that has “Tauros” in its name. This attack does 50 damage to the chosen
+      Pokémon for each heads. (Don’t apply Weakness and Resistance for Benched Pokémon.)
+    type: COIN_FLIP

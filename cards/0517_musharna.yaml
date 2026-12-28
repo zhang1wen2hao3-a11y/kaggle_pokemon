@@ -1,0 +1,38 @@
+id: 517
+name: Musharna
+expansion: BLK
+collection_no: '36'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 120
+type: PSYCHIC
+weakness:
+- DARKNESS
+resistance:
+- FIGHTING
+retreat: 2
+previous_stage: Munna
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: dream_calling
+  name: Dream Calling
+  cost:
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: You may search your deck for any number of Fennel cards, reveal them, and
+      put them into your hand. Then, shuffle your deck.
+    type: SEARCH
+- id: sleep_pulse
+  name: Sleep Pulse
+  cost:
+  - type: PSYCHIC
+    count: 1
+  effects:
+  - text: Your opponent’s Active Pokémon is now Asleep.
+    type: STATUS
+  base_damage: 50
+  damage_text: '50'

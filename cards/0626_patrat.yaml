@@ -1,0 +1,35 @@
+id: 626
+name: Patrat
+expansion: WHT
+collection_no: '72'
+stage: BASIC
+category: Basic Pokémon
+hp: 60
+type: COLORLESS
+weakness:
+- FIGHTING
+resistance: null
+retreat: 1
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: procurement
+  name: Procurement
+  cost:
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: Search your deck for an Item card, reveal it, and put it into your hand.
+      Then, shuffle your deck.
+    type: SEARCH
+- id: gnaw
+  name: Gnaw
+  cost:
+  - type: COLORLESS
+    count: 1
+  effects: []
+  base_damage: 10
+  damage_text: '10'

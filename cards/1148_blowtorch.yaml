@@ -1,0 +1,23 @@
+id: 1148
+name: Blowtorch
+expansion: PFL
+collection_no: '86'
+stage: ITEM
+category: Item
+hp: null
+type: null
+weakness: null
+resistance: null
+retreat: null
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+effects:
+- text: You can use this card only if you discard a Basic {R} Energy card from your
+    hand.
+  type: DISCARD
+- text: Discard a Pokémon Tool or Special Energy card from 1 of your opponent’s Pokémon,
+    or discard a Stadium in play.
+  type: DISCARD

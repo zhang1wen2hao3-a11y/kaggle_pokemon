@@ -1,0 +1,39 @@
+id: 401
+name: Team Rocket's Spidops
+expansion: DRI
+collection_no: '20'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 130
+type: GRASS
+weakness:
+- FIRE
+resistance: null
+retreat: 2
+previous_stage: Team Rocket's Tarountula
+species: null
+rule: null
+rule_box: null
+category_tag: Trainer's Pokémon(Team Rocket)
+attacks:
+- id: rocket_rush
+  name: Rocket Rush
+  cost:
+  - type: GRASS
+    count: 1
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: This attack does 30 damage for each of your Team Rocket’s Pokémon in play.
+    type: DAMAGE
+    damage_value: 30
+  base_damage: 30
+  damage_modifier: ×
+  damage_text: 30×
+abilities:
+- id: charging_up
+  name: Charging Up
+  effects:
+  - text: Once during your turn, you may attach a Basic Energy card from your discard
+      pile to this Pokémon.
+    type: DISCARD

@@ -1,0 +1,35 @@
+id: 132
+name: Dusclops
+expansion: SFA
+collection_no: '19'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 90
+type: PSYCHIC
+weakness:
+- DARKNESS
+resistance:
+- FIGHTING
+retreat: 2
+previous_stage: Duskull
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: will_o_wisp
+  name: Will-O-Wisp
+  cost:
+  - type: PSYCHIC
+    count: 2
+  effects: []
+  base_damage: 50
+  damage_text: '50'
+abilities:
+- id: cursed_blast
+  name: Cursed Blast
+  effects:
+  - text: Once during your turn, you may put 5 damage counters on 1 of your opponent’s
+      Pokémon. If you use this Ability, this Pokémon is Knocked Out.
+    type: DAMAGE
+    damage_value: 5

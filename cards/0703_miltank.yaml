@@ -1,0 +1,35 @@
+id: 703
+name: Miltank
+expansion: MEG
+collection_no: '106'
+stage: BASIC
+category: Basic Pokémon
+hp: 120
+type: COLORLESS
+weakness:
+- FIGHTING
+resistance: null
+retreat: 2
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: bellyful_of_milk
+  name: Bellyful of Milk
+  cost:
+  - type: COLORLESS
+    count: 2
+  effects:
+  - text: Flip 2 coins. If both of them are heads, heal all damage from 1 of your
+      Pokémon.
+    type: COIN_FLIP
+- id: tackle
+  name: Tackle
+  cost:
+  - type: COLORLESS
+    count: 3
+  effects: []
+  base_damage: 60
+  damage_text: '60'

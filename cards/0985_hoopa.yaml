@@ -1,0 +1,39 @@
+id: 985
+name: Hoopa
+expansion: ASC
+collection_no: '141'
+stage: BASIC
+category: Basic Pokémon
+hp: 120
+type: DARKNESS
+weakness:
+- GRASS
+resistance: null
+retreat: 2
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: filch
+  name: Filch
+  cost:
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: Draw 2 cards.
+    type: DRAW
+    draw_count: 2
+- id: knuckle_impact
+  name: Knuckle Impact
+  cost:
+  - type: DARKNESS
+    count: 2
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: During your next turn, this Pokémon can’t use attacks.
+    type: RESTRICTION
+  base_damage: 130
+  damage_text: '130'

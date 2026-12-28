@@ -1,0 +1,38 @@
+id: 435
+name: Team Rocket's Dottler
+expansion: DRI
+collection_no: '88'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 80
+type: PSYCHIC
+weakness:
+- DARKNESS
+resistance:
+- FIGHTING
+retreat: 2
+previous_stage: Team Rocket's Blipbug
+species: null
+rule: null
+rule_box: null
+category_tag: Trainer's Pokémon(Team Rocket)
+attacks:
+- id: disruptive_radar
+  name: Disruptive Radar
+  cost:
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: Look at the top 5 cards of your opponent’s deck and put them back in any
+      order.
+    type: LOOK
+- id: super_psy_bolt
+  name: Super Psy Bolt
+  cost:
+  - type: PSYCHIC
+    count: 1
+  - type: COLORLESS
+    count: 1
+  effects: []
+  base_damage: 30
+  damage_text: '30'

@@ -1,0 +1,28 @@
+id: 554
+name: Audino
+expansion: BLK
+collection_no: '74'
+stage: BASIC
+category: Basic Pokémon
+hp: 100
+type: COLORLESS
+weakness:
+- FIGHTING
+resistance: null
+retreat: 1
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: return
+  name: Return
+  cost:
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: You may draw cards until you have 6 cards in your hand.
+    type: DRAW
+  base_damage: 30
+  damage_text: '30'

@@ -1,0 +1,37 @@
+id: 123
+name: Farfetch'd
+expansion: TWM
+collection_no: '132'
+stage: BASIC
+category: Basic Pokémon
+hp: 70
+type: COLORLESS
+weakness:
+- LIGHTNING
+resistance:
+- FIGHTING
+retreat: 1
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: mach_cut
+  name: Mach Cut
+  cost:
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: Discard a Special Energy from your opponent’s Active Pokémon.
+    type: DISCARD
+  base_damage: 30
+  damage_text: '30'
+abilities:
+- id: impromptu_carrier
+  name: Impromptu Carrier
+  effects:
+  - text: When you play this Pokémon from your hand onto your Bench during your turn,
+      you may search your deck for a Pokémon Tool card and attach it to this Pokémon.
+      Then, shuffle your deck.
+    type: SEARCH

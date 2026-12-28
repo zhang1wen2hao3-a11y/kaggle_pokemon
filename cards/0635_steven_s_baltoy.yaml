@@ -1,0 +1,36 @@
+id: 635
+name: Steven's Baltoy
+expansion: DRI
+collection_no: '83'
+stage: BASIC
+category: Basic Pokémon
+hp: 60
+type: PSYCHIC
+weakness:
+- DARKNESS
+resistance:
+- FIGHTING
+retreat: 1
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: Trainer's Pokémon(Steven)
+attacks:
+- id: summoning_sign
+  name: Summoning Sign
+  cost:
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: Search your deck for up to 2 Basic Steven’s Pokémon and put them onto your
+      Bench. Then, shuffle your deck.
+    type: SEARCH
+- id: psychic_sphere
+  name: Psychic Sphere
+  cost:
+  - type: PSYCHIC
+    count: 1
+  effects: []
+  base_damage: 20
+  damage_text: '20'

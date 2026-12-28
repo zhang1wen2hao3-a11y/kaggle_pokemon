@@ -1,0 +1,29 @@
+id: 937
+name: Totodile
+expansion: ASC
+collection_no: '41'
+stage: BASIC
+category: Basic Pokémon
+hp: 80
+type: WATER
+weakness:
+- LIGHTNING
+resistance: null
+retreat: 1
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: slight_intrusion
+  name: Slight Intrusion
+  cost:
+  - type: WATER
+    count: 2
+  effects:
+  - text: This Pokémon also does 10 damage to itself.
+    type: DAMAGE
+    damage_value: 10
+  base_damage: 40
+  damage_text: '40'

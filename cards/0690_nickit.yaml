@@ -1,0 +1,26 @@
+id: 690
+name: Nickit
+expansion: MEG
+collection_no: '89'
+stage: BASIC
+category: Basic Pokémon
+hp: 70
+type: DARKNESS
+weakness:
+- GRASS
+resistance: null
+retreat: 1
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: darkness_fang
+  name: Darkness Fang
+  cost:
+  - type: DARKNESS
+    count: 1
+  effects: []
+  base_damage: 20
+  damage_text: '20'

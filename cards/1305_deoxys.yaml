@@ -1,0 +1,32 @@
+id: 1305
+name: Deoxys
+expansion: CRI
+collection_no: '33'
+stage: BASIC
+category: Basic Pokémon
+hp: 130
+type: PSYCHIC
+weakness:
+- DARKNESS
+resistance:
+- FIGHTING
+retreat: 3
+previous_stage: null
+species: DNA
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: psy_protection
+  name: Psy Protection
+  cost:
+  - type: PSYCHIC
+    count: 2
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: During your opponent’s next turn, prevent all damage done to this Pokémon
+      by attacks from Pokémon that have an Ability.
+    type: PREVENT
+  base_damage: 80
+  damage_text: '80'

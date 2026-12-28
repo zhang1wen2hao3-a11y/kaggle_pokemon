@@ -1,0 +1,36 @@
+id: 671
+name: Onix
+expansion: MEG
+collection_no: '70'
+stage: BASIC
+category: Basic Pokémon
+hp: 120
+type: FIGHTING
+weakness:
+- GRASS
+resistance: null
+retreat: 4
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: bind
+  name: Bind
+  cost:
+  - type: COLORLESS
+    count: 2
+  effects:
+  - text: Flip a coin. If heads, your opponent’s Active Pokémon is now Paralyzed.
+    type: COIN_FLIP
+  base_damage: 30
+  damage_text: '30'
+- id: strength
+  name: Strength
+  cost:
+  - type: COLORLESS
+    count: 4
+  effects: []
+  base_damage: 100
+  damage_text: '100'

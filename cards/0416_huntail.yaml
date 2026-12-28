@@ -1,0 +1,36 @@
+id: 416
+name: Huntail
+expansion: DRI
+collection_no: '55'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 110
+type: WATER
+weakness:
+- LIGHTNING
+resistance: null
+retreat: 1
+previous_stage: Clamperl
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: wave_splash
+  name: Wave Splash
+  cost:
+  - type: WATER
+    count: 1
+  - type: COLORLESS
+    count: 2
+  effects: []
+  base_damage: 80
+  damage_text: '80'
+abilities:
+- id: diver_s_catch
+  name: Diver’s Catch
+  effects:
+  - text: When 1 of your {W} Pokémon is Knocked Out by damage from an attack from
+      your opponent’s Pokémon, you may put all Basic {W} Energy attached to that Pokémon
+      into your hand instead of the discard pile.
+    type: DAMAGE

@@ -1,0 +1,26 @@
+id: 149
+name: Applin
+expansion: SCR
+collection_no: '12'
+stage: BASIC
+category: Basic Pokémon
+hp: 40
+type: GRASS
+weakness:
+- FIRE
+resistance: null
+retreat: 1
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: spray_fluid
+  name: Spray Fluid
+  cost:
+  - type: GRASS
+    count: 1
+  effects: []
+  base_damage: 20
+  damage_text: '20'

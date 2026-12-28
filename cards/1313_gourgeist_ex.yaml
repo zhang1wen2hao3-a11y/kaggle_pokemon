@@ -1,0 +1,40 @@
+id: 1313
+name: Gourgeist ex
+expansion: CRI
+collection_no: '41'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 270
+type: PSYCHIC
+weakness:
+- DARKNESS
+resistance:
+- FIGHTING
+retreat: 2
+previous_stage: Pumpkaboo
+species: Pumpkin
+rule: Pokémon ex
+rule_box: Pokémon ex
+category_tag: null
+attacks:
+- id: horrifying_rondo
+  name: Horrifying Rondo
+  cost:
+  - type: PSYCHIC
+    count: 1
+  effects:
+  - text: This attack does 50 more damage for each of your Benched Pokémon that has
+      any damage counters on it.
+    type: DAMAGE
+  base_damage: 30
+  damage_text: '30'
+- id: ghostly_touch
+  name: Ghostly Touch
+  cost:
+  - type: PSYCHIC
+    count: 2
+  effects:
+  - text: Discard a random card from your opponent’s hand.
+    type: DISCARD
+  base_damage: 140
+  damage_text: '140'

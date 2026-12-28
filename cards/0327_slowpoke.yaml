@@ -1,0 +1,36 @@
+id: 327
+name: Slowpoke
+expansion: PRE
+collection_no: '18'
+stage: BASIC
+category: Basic Pokémon
+hp: 70
+type: WATER
+weakness:
+- LIGHTNING
+resistance: null
+retreat: 2
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: water_gun
+  name: Water Gun
+  cost:
+  - type: WATER
+    count: 1
+  effects: []
+  base_damage: 10
+  damage_text: '10'
+- id: tail_whap
+  name: Tail Whap
+  cost:
+  - type: WATER
+    count: 1
+  - type: COLORLESS
+    count: 1
+  effects: []
+  base_damage: 30
+  damage_text: '30'

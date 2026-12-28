@@ -1,0 +1,20 @@
+id: 1108
+name: Chill Teaser Toy
+expansion: SSP
+collection_no: '166'
+stage: ITEM
+category: Item
+hp: null
+type: null
+weakness: null
+resistance: null
+retreat: null
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+effects:
+- text: "You can use this card only if you go second, and only during your first turn.\r\
+    \nPut an Energy attached to 1 of your opponent’s Pokémon into their hand."
+  type: ATTACH

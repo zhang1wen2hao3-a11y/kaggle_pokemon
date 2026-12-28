@@ -1,0 +1,36 @@
+id: 152
+name: Raboot
+expansion: SCR
+collection_no: '27'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 90
+type: FIRE
+weakness:
+- WATER
+resistance: null
+retreat: 1
+previous_stage: Scorbunny
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: low_sweep
+  name: Low Sweep
+  cost:
+  - type: FIRE
+    count: 1
+  effects: []
+  base_damage: 30
+  damage_text: '30'
+- id: combustion
+  name: Combustion
+  cost:
+  - type: FIRE
+    count: 1
+  - type: COLORLESS
+    count: 2
+  effects: []
+  base_damage: 60
+  damage_text: '60'

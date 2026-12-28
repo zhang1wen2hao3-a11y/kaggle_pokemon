@@ -1,0 +1,45 @@
+id: 1368
+name: Vikavolt
+expansion: PBL
+collection_no: '26'
+stage: STAGE_2
+category: Stage 2 Pokémon
+hp: 160
+type: LIGHTNING
+weakness:
+- FIGHTING
+resistance: null
+retreat: 2
+previous_stage: Charjabug
+species: Stag Beetle
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: quick_dive
+  name: Quick Dive
+  cost:
+  - type: LIGHTNING
+    count: 1
+  effects:
+  - text: This attack does 50 damage to 1 of your opponent’s Pokémon. (Don’t apply
+      Weakness and Resistance for Benched Pokémon.)
+    type: DAMAGE
+    damage_value: 50
+- id: giga_railgun
+  name: Giga Railgun
+  cost:
+  - type: LIGHTNING
+    count: 2
+  effects:
+  - type: CONDITIONAL
+    text: If this Pokémon has no Voltaic {L} Energy attached, this attack does nothing.
+    condition:
+      type: TEXT
+      text: this Pokémon has no Voltaic {L} Energy attached
+    then:
+    - text: this attack does nothing.
+      type: DAMAGE
+    else: []
+  base_damage: 260
+  damage_text: '260'

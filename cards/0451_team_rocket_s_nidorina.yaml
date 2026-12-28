@@ -1,0 +1,36 @@
+id: 451
+name: Team Rocket's Nidorina
+expansion: DRI
+collection_no: '115'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 90
+type: DARKNESS
+weakness:
+- FIGHTING
+resistance: null
+retreat: 2
+previous_stage: Team Rocket's Nidoran♀
+species: null
+rule: null
+rule_box: null
+category_tag: Trainer's Pokémon(Team Rocket)
+attacks:
+- id: dark_awakening
+  name: Dark Awakening
+  cost:
+  - type: DARKNESS
+    count: 1
+  effects:
+  - text: Choose up to 2 of your {D} Pokémon. For each of those Pokémon, search your
+      deck for a card that evolves from that Pokémon and put it onto that Pokémon
+      to evolve it. Then, shuffle your deck.
+    type: SEARCH
+- id: scratch
+  name: Scratch
+  cost:
+  - type: DARKNESS
+    count: 2
+  effects: []
+  base_damage: 50
+  damage_text: '50'

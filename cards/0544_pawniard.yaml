@@ -1,0 +1,29 @@
+id: 544
+name: Pawniard
+expansion: BLK
+collection_no: '64'
+stage: BASIC
+category: Basic Pokémon
+hp: 60
+type: METAL
+weakness:
+- FIRE
+resistance:
+- GRASS
+retreat: 1
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: corner
+  name: Corner
+  cost:
+  - type: METAL
+    count: 1
+  effects:
+  - text: During your opponent’s next turn, the Defending Pokémon can’t retreat.
+    type: RESTRICTION
+  base_damage: 10
+  damage_text: '10'

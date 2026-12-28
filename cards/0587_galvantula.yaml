@@ -1,0 +1,31 @@
+id: 587
+name: Galvantula
+expansion: WHT
+collection_no: '34'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 90
+type: LIGHTNING
+weakness:
+- FIGHTING
+resistance: null
+retreat: 1
+previous_stage: Joltik
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: discharge
+  name: Discharge
+  cost:
+  - type: LIGHTNING
+    count: 1
+  effects:
+  - text: Discard all {L} Energy from this Pokémon. This attack does 50 damage for
+      each card you discarded in this way.
+    type: DAMAGE
+    damage_value: 50
+  base_damage: 50
+  damage_modifier: ×
+  damage_text: 50×

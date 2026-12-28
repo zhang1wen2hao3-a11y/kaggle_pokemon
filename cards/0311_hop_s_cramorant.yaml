@@ -1,0 +1,37 @@
+id: 311
+name: Hop’s Cramorant
+expansion: JTG
+collection_no: '138'
+stage: BASIC
+category: Basic Pokémon
+hp: 110
+type: COLORLESS
+weakness:
+- LIGHTNING
+resistance:
+- FIGHTING
+retreat: 1
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: Trainer's Pokémon(Hop)
+attacks:
+- id: fickle_spitting
+  name: Fickle Spitting
+  cost:
+  - type: COLORLESS
+    count: 1
+  effects:
+  - type: CONDITIONAL
+    text: If your opponent doesn’t have exactly 3 or 4 Prize cards remaining, this
+      attack does nothing.
+    condition:
+      type: TEXT
+      text: your opponent doesn’t have exactly 3 or 4 Prize cards remaining
+    then:
+    - text: this attack does nothing.
+      type: DAMAGE
+    else: []
+  base_damage: 120
+  damage_text: '120'

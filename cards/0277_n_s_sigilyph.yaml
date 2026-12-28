@@ -1,0 +1,45 @@
+id: 277
+name: N’s Sigilyph
+expansion: JTG
+collection_no: '64'
+stage: BASIC
+category: Basic Pokémon
+hp: 110
+type: PSYCHIC
+weakness:
+- LIGHTNING
+resistance:
+- FIGHTING
+retreat: 1
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: Trainer's Pokémon(N)
+attacks:
+- id: psychic_sphere
+  name: Psychic Sphere
+  cost:
+  - type: PSYCHIC
+    count: 1
+  effects: []
+  base_damage: 20
+  damage_text: '20'
+- id: victory_symbol
+  name: Victory Symbol
+  cost:
+  - type: PSYCHIC
+    count: 1
+  - type: COLORLESS
+    count: 2
+  effects:
+  - type: CONDITIONAL
+    text: If you use this attack when you have exactly 1 Prize card remaining, you
+      win this game.
+    condition:
+      type: TEXT
+      text: you use this attack when you have exactly 1 Prize card remaining
+    then:
+    - text: you win this game.
+      type: TEXT
+    else: []

@@ -1,0 +1,43 @@
+id: 465
+name: Forretress
+expansion: DRI
+collection_no: '140'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 130
+type: METAL
+weakness:
+- FIRE
+resistance:
+- GRASS
+retreat: 2
+previous_stage: Pineco
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: iron_shake_up
+  name: Iron Shake-Up
+  cost:
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: You may move any amount of {M} Energy from your Pokémon to your other Pokémon
+      in any way you like.
+    type: MOVE
+  base_damage: 20
+  damage_text: '20'
+- id: hurricane_of_needles
+  name: Hurricane of Needles
+  cost:
+  - type: METAL
+    count: 1
+  - type: COLORLESS
+    count: 3
+  effects:
+  - text: Flip 4 coins. This attack does 80 damage for each heads.
+    type: COIN_FLIP
+  base_damage: 80
+  damage_modifier: ×
+  damage_text: 80×

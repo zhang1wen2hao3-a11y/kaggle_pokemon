@@ -1,0 +1,29 @@
+id: 1342
+name: Minccino
+expansion: CRI
+collection_no: '72'
+stage: BASIC
+category: Basic Pokémon
+hp: 70
+type: COLORLESS
+weakness:
+- FIGHTING
+resistance: null
+retreat: 1
+previous_stage: null
+species: Chinchilla
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: take_down
+  name: Take Down
+  cost:
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: This Pokémon also does 10 damage to itself.
+    type: DAMAGE
+    damage_value: 10
+  base_damage: 30
+  damage_text: '30'

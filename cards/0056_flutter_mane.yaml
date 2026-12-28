@@ -1,0 +1,37 @@
+id: 56
+name: Flutter Mane
+expansion: TEF
+collection_no: '78'
+stage: BASIC
+category: Basic Pokémon
+hp: 90
+type: PSYCHIC
+weakness:
+- METAL
+resistance: null
+retreat: 1
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: Ancient
+attacks:
+- id: hex_hurl
+  name: Hex Hurl
+  cost:
+  - type: COLORLESS
+    count: 3
+  effects:
+  - text: Put 2 damage counters on your opponent’s Benched Pokémon in any way you
+      like.
+    type: DAMAGE
+    damage_value: 2
+  base_damage: 90
+  damage_text: '90'
+abilities:
+- id: midnight_fluttering
+  name: Midnight Fluttering
+  effects:
+  - text: As long as this Pokémon is in the Active Spot, your opponent’s Active Pokémon
+      has no Abilities, except for Midnight Fluttering.
+    type: PASSIVE

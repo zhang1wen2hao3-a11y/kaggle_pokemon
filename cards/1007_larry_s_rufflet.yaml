@@ -1,0 +1,37 @@
+id: 1007
+name: Larry's Rufflet
+expansion: ASC
+collection_no: '173'
+stage: BASIC
+category: Basic Pokémon
+hp: 70
+type: COLORLESS
+weakness:
+- LIGHTNING
+resistance:
+- FIGHTING
+retreat: 1
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: Trainer's Pokémon(Larry)
+attacks:
+- id: peck_the_wound
+  name: Peck the Wound
+  cost:
+  - type: COLORLESS
+    count: 2
+  effects:
+  - type: CONDITIONAL
+    text: If your opponent’s Active Pokémon already has any damage counters on it,
+      this attack does 80 more damage.
+    condition:
+      type: TEXT
+      text: your opponent’s Active Pokémon already has any damage counters on it
+    then:
+    - text: this attack does 80 more damage.
+      type: DAMAGE
+    else: []
+  base_damage: 20
+  damage_text: '20'

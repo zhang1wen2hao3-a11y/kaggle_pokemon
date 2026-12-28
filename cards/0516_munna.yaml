@@ -1,0 +1,36 @@
+id: 516
+name: Munna
+expansion: BLK
+collection_no: '35'
+stage: BASIC
+category: Basic Pokémon
+hp: 70
+type: PSYCHIC
+weakness:
+- DARKNESS
+resistance:
+- FIGHTING
+retreat: 1
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: rest
+  name: Rest
+  cost:
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: This Pokémon is now Asleep. Heal 30 damage from it.
+    type: HEAL
+    heal_count: 30
+- id: mumble
+  name: Mumble
+  cost:
+  - type: PSYCHIC
+    count: 1
+  effects: []
+  base_damage: 10
+  damage_text: '10'

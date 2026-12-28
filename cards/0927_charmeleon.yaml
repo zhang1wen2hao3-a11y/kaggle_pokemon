@@ -1,0 +1,28 @@
+id: 927
+name: Charmeleon
+expansion: ASC
+collection_no: '21'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 100
+type: FIRE
+weakness:
+- WATER
+resistance: null
+retreat: 1
+previous_stage: Charmander
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: heat_blast
+  name: Heat Blast
+  cost:
+  - type: FIRE
+    count: 1
+  - type: COLORLESS
+    count: 1
+  effects: []
+  base_damage: 50
+  damage_text: '50'

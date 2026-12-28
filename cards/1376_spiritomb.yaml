@@ -1,0 +1,38 @@
+id: 1376
+name: Spiritomb
+expansion: PBL
+collection_no: '35'
+stage: BASIC
+category: Basic Pokémon
+hp: 60
+type: PSYCHIC
+weakness:
+- DARKNESS
+resistance:
+- FIGHTING
+retreat: 1
+previous_stage: null
+species: Forbidden
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: spiritual_end
+  name: Spiritual End
+  cost:
+  - type: PSYCHIC
+    count: 1
+  effects:
+  - type: CONDITIONAL
+    text: If you have 13 or more Pokémon that have the Hide ’n’ Sneak Ability in your
+      discard pile, choose 2 of your opponent’s Pokémon and quadruple the number of
+      damage counters on each of them.
+    condition:
+      type: TEXT
+      text: you have 13 or more Pokémon that have the Hide ’n’ Sneak Ability in your
+        discard pile
+    then:
+    - text: choose 2 of your opponent’s Pokémon and quadruple the number of damage
+        counters on each of them.
+      type: DAMAGE
+    else: []

@@ -1,0 +1,28 @@
+id: 1326
+name: Trubbish
+expansion: CRI
+collection_no: '56'
+stage: BASIC
+category: Basic Pokémon
+hp: 70
+type: DARKNESS
+weakness:
+- FIGHTING
+resistance: null
+retreat: 2
+previous_stage: null
+species: Trash Bag
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: acid_spray
+  name: Acid Spray
+  cost:
+  - type: DARKNESS
+    count: 1
+  effects:
+  - text: Flip a coin. If heads, discard an Energy from your opponent’s Active Pokémon.
+    type: COIN_FLIP
+  base_damage: 10
+  damage_text: '10'

@@ -1,0 +1,37 @@
+id: 728
+name: Inteleon
+expansion: MEG
+collection_no: '41'
+stage: STAGE_2
+category: Stage 2 Pokémon
+hp: 150
+type: WATER
+weakness:
+- LIGHTNING
+resistance: null
+retreat: 1
+previous_stage: Drizzile
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: bring_down
+  name: Bring Down
+  cost:
+  - type: WATER
+    count: 1
+  effects:
+  - text: Choose a Pokémon in play (yours or your opponent’s) that has the least HP
+      remaining, except for this Pokémon, and it is Knocked Out.
+    type: KNOCKOUT
+- id: water_shot
+  name: Water Shot
+  cost:
+  - type: WATER
+    count: 1
+  effects:
+  - text: Discard an Energy from this Pokémon.
+    type: DISCARD
+  base_damage: 110
+  damage_text: '110'

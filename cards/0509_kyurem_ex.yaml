@@ -1,0 +1,41 @@
+id: 509
+name: Kyurem ex
+expansion: BLK
+collection_no: '28'
+stage: BASIC
+category: Basic Pokémon
+hp: 230
+type: WATER
+weakness:
+- METAL
+resistance: null
+retreat: 2
+previous_stage: null
+species: null
+rule: Pokémon ex
+rule_box: Pokémon ex
+category_tag: null
+attacks:
+- id: slash
+  name: Slash
+  cost:
+  - type: COLORLESS
+    count: 2
+  effects: []
+  base_damage: 50
+  damage_text: '50'
+- id: blizzard_burst
+  name: Blizzard Burst
+  cost:
+  - type: WATER
+    count: 2
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: This attack also does 10 damage to each of your opponent’s Benched Pokémon
+      for each Prize card your opponent has taken. (Don’t apply Weakness and Resistance
+      for Benched Pokémon.)
+    type: DAMAGE
+    damage_value: 10
+  base_damage: 130
+  damage_text: '130'

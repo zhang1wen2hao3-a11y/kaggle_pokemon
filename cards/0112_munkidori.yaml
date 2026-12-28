@@ -1,0 +1,40 @@
+id: 112
+name: Munkidori
+expansion: TWM
+collection_no: '95'
+stage: BASIC
+category: Basic Pokémon
+hp: 110
+type: PSYCHIC
+weakness:
+- DARKNESS
+resistance:
+- FIGHTING
+retreat: 1
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: mind_bend
+  name: Mind Bend
+  cost:
+  - type: PSYCHIC
+    count: 1
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: Your opponent’s Active Pokémon is now Confused.
+    type: STATUS
+  base_damage: 60
+  damage_text: '60'
+abilities:
+- id: adrena_brain
+  name: Adrena-Brain
+  effects:
+  - text: Once during your turn, if this Pokémon has any {D} Energy attached, you
+      may move up to 3 damage counters from 1 of your Pokémon to 1 of your opponent’s
+      Pokémon.
+    type: DAMAGE
+    damage_value: 3

@@ -1,0 +1,29 @@
+id: 555
+name: Minccino
+expansion: BLK
+collection_no: '75'
+stage: BASIC
+category: Basic Pokémon
+hp: 60
+type: COLORLESS
+weakness:
+- FIGHTING
+resistance: null
+retreat: 1
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: tail_slap
+  name: Tail Slap
+  cost:
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: Flip 2 coins. This attack does 20 damage for each heads.
+    type: COIN_FLIP
+  base_damage: 20
+  damage_modifier: ×
+  damage_text: 20×

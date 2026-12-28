@@ -1,0 +1,35 @@
+id: 1013
+name: Shaymin
+expansion: POR
+collection_no: '3'
+stage: BASIC
+category: Basic Pokémon
+hp: 70
+type: GRASS
+weakness:
+- FIRE
+resistance: null
+retreat: null
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: send_flowers
+  name: Send Flowers
+  cost:
+  - type: GRASS
+    count: 1
+  effects:
+  - text: Search your deck for an Energy card and attach it to 1 of your Benched {G}
+      Pokémon. Then, shuffle your deck.
+    type: SEARCH
+- id: leaf_step
+  name: Leaf Step
+  cost:
+  - type: GRASS
+    count: 1
+  effects: []
+  base_damage: 30
+  damage_text: '30'

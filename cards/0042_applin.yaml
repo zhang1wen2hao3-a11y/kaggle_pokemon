@@ -1,0 +1,36 @@
+id: 42
+name: Applin
+expansion: TWM
+collection_no: '126'
+stage: BASIC
+category: Basic Pokémon
+hp: 40
+type: DRAGON
+weakness: null
+resistance: null
+retreat: 1
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: find_a_friend
+  name: Find a Friend
+  cost:
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: Search your deck for a Pokémon, reveal it, and put it into your hand. Then,
+      shuffle your deck.
+    type: SEARCH
+- id: rolling_tackle
+  name: Rolling Tackle
+  cost:
+  - type: GRASS
+    count: 1
+  - type: FIRE
+    count: 1
+  effects: []
+  base_damage: 30
+  damage_text: '30'

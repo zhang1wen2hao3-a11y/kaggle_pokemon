@@ -1,0 +1,16 @@
+id: 8
+name: Basic {M} Energy
+expansion: SVE
+collection_no: '8'
+stage: BASIC_ENERGY
+category: Basic Energy
+hp: null
+type: METAL
+weakness: null
+resistance: null
+retreat: null
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null

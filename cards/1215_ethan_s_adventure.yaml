@@ -1,0 +1,21 @@
+id: 1215
+name: Ethan's Adventure
+expansion: DRI
+collection_no: '165'
+stage: SUPPORTER
+category: Supporter
+hp: null
+type: null
+weakness: null
+resistance: null
+retreat: null
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+effects:
+- text: Search your deck for up to 3 in any combination of Ethan’s Pokémon and Basic
+    {R} Energy cards, reveal them, and put them into your hand. Then, shuffle your
+    deck.
+  type: SEARCH

@@ -1,0 +1,39 @@
+id: 328
+name: Pikachu ex
+expansion: PRE
+collection_no: '28'
+stage: BASIC
+category: Basic Pokémon
+hp: 190
+type: LIGHTNING
+weakness:
+- FIGHTING
+resistance: null
+retreat: 1
+previous_stage: null
+species: null
+rule: Pokémon ex
+rule_box: Pokémon ex
+category_tag: null
+attacks:
+- id: tail_whap
+  name: Tail Whap
+  cost:
+  - type: COLORLESS
+    count: 1
+  effects: []
+  base_damage: 30
+  damage_text: '30'
+- id: thunder
+  name: Thunder
+  cost:
+  - type: LIGHTNING
+    count: 2
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: This Pokémon also does 30 damage to itself.
+    type: DAMAGE
+    damage_value: 30
+  base_damage: 220
+  damage_text: '220'

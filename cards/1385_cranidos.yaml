@@ -1,0 +1,29 @@
+id: 1385
+name: Cranidos
+expansion: PBL
+collection_no: '44'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 100
+type: FIGHTING
+weakness:
+- GRASS
+resistance: null
+retreat: 2
+previous_stage: Antique Skull Fossil
+species: Head Butt
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: push_down
+  name: Push Down
+  cost:
+  - type: FIGHTING
+    count: 2
+  effects:
+  - text: Switch out your opponent’s Active Pokémon to the Bench. (Your opponent chooses
+      the new Active Pokémon.)
+    type: SWITCH
+  base_damage: 70
+  damage_text: '70'

@@ -1,0 +1,30 @@
+id: 869
+name: Stunfisk
+expansion: ASC
+collection_no: '62'
+stage: BASIC
+category: Basic Pokémon
+hp: 110
+type: LIGHTNING
+weakness:
+- FIGHTING
+resistance: null
+retreat: 2
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: pouncing_trap
+  name: Pouncing Trap
+  cost:
+  - type: LIGHTNING
+    count: 1
+  effects:
+  - text: During your opponent’s next turn, the Defending Pokémon can’t retreat. During
+      your next turn, the Defending Pokémon takes 100 more damage from attacks (after
+      applying Weakness and Resistance).
+    type: RESTRICTION
+  base_damage: 30
+  damage_text: '30'

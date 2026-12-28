@@ -1,0 +1,35 @@
+id: 330
+name: Sylveon
+expansion: PRE
+collection_no: '40'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 120
+type: PSYCHIC
+weakness:
+- METAL
+resistance: null
+retreat: 1
+previous_stage: Eevee
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: magical_shot
+  name: Magical Shot
+  cost:
+  - type: PSYCHIC
+    count: 1
+  - type: COLORLESS
+    count: 2
+  effects: []
+  base_damage: 100
+  damage_text: '100'
+abilities:
+- id: safeguard
+  name: Safeguard
+  effects:
+  - text: Prevent all damage done to this Pokémon by attacks from your opponent’s
+      Pokémon {ex}.
+    type: PREVENT

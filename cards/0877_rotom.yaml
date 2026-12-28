@@ -1,0 +1,41 @@
+id: 877
+name: Rotom
+expansion: ASC
+collection_no: '92'
+stage: BASIC
+category: Basic Pokémon
+hp: 60
+type: PSYCHIC
+weakness:
+- DARKNESS
+resistance:
+- FIGHTING
+retreat: 1
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: roto_call
+  name: Roto Call
+  cost:
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: You may search your deck for any number of Pokémon that have “Rotom” in
+      their name and put them onto your Bench. Then, shuffle your deck.
+    type: SEARCH
+- id: gadget_show
+  name: Gadget Show
+  cost:
+  - type: COLORLESS
+    count: 2
+  effects:
+  - text: This attack does 30 damage for each Pokémon Tool attached to all of your
+      Pokémon.
+    type: DAMAGE
+    damage_value: 30
+  base_damage: 30
+  damage_modifier: ×
+  damage_text: 30×

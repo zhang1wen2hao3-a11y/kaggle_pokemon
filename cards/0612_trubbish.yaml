@@ -1,0 +1,36 @@
+id: 612
+name: Trubbish
+expansion: WHT
+collection_no: '59'
+stage: BASIC
+category: Basic Pokémon
+hp: 70
+type: DARKNESS
+weakness:
+- FIGHTING
+resistance: null
+retreat: 2
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: drool
+  name: Drool
+  cost:
+  - type: DARKNESS
+    count: 1
+  effects: []
+  base_damage: 10
+  damage_text: '10'
+- id: sludge_bomb
+  name: Sludge Bomb
+  cost:
+  - type: DARKNESS
+    count: 1
+  - type: COLORLESS
+    count: 1
+  effects: []
+  base_damage: 20
+  damage_text: '20'

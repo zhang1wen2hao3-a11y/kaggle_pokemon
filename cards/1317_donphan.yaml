@@ -1,0 +1,41 @@
+id: 1317
+name: Donphan
+expansion: CRI
+collection_no: '45'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 150
+type: FIGHTING
+weakness:
+- GRASS
+resistance: null
+retreat: 3
+previous_stage: Phanpy
+species: Armor
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: no_reprieve
+  name: No Reprieve
+  cost:
+  - type: FIGHTING
+    count: 1
+  effects:
+  - text: During your next turn, attacks used by this Pokémon do 120 more damage to
+      your opponent’s Active Pokémon (before applying Weakness and Resistance).
+    type: DAMAGE
+  base_damage: 20
+  damage_text: '20'
+- id: smashing_headbutt
+  name: Smashing Headbutt
+  cost:
+  - type: FIGHTING
+    count: 1
+  - type: COLORLESS
+    count: 3
+  effects:
+  - text: Discard 2 Energy from this Pokémon.
+    type: DISCARD
+  base_damage: 180
+  damage_text: '180'

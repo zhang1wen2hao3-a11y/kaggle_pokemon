@@ -1,0 +1,43 @@
+id: 444
+name: Probopass
+expansion: DRI
+collection_no: '98'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 140
+type: FIGHTING
+weakness:
+- GRASS
+resistance: null
+retreat: 3
+previous_stage: Nosepass
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: power_gem
+  name: Power Gem
+  cost:
+  - type: FIGHTING
+    count: 1
+  effects: []
+  base_damage: 40
+  damage_text: '40'
+- id: mountain_drop
+  name: Mountain Drop
+  cost:
+  - type: COLORLESS
+    count: 3
+  effects:
+  - type: CONDITIONAL
+    text: If a Stadium is in play, this attack does 70 more damage.
+    condition:
+      type: TEXT
+      text: a Stadium is in play
+    then:
+    - text: this attack does 70 more damage.
+      type: DAMAGE
+    else: []
+  base_damage: 70
+  damage_text: '70'

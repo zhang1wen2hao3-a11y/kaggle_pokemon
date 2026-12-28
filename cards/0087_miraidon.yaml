@@ -1,0 +1,38 @@
+id: 87
+name: Miraidon
+expansion: TEF
+collection_no: '121'
+stage: BASIC
+category: Basic Pokémon
+hp: 110
+type: DRAGON
+weakness: null
+resistance: null
+retreat: 2
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: Future
+attacks:
+- id: peak_acceleration
+  name: Peak Acceleration
+  cost:
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: Search your deck for up to 2 Basic Energy cards and attach them to your
+      Future Pokémon in any way you like. Then, shuffle your deck.
+    type: SEARCH
+  base_damage: 40
+  damage_text: '40'
+- id: sparking_strike
+  name: Sparking Strike
+  cost:
+  - type: LIGHTNING
+    count: 2
+  - type: PSYCHIC
+    count: 1
+  effects: []
+  base_damage: 160
+  damage_text: '160'

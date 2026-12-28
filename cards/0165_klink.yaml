@@ -1,0 +1,36 @@
+id: 165
+name: Klink
+expansion: SCR
+collection_no: '99'
+stage: BASIC
+category: Basic Pokémon
+hp: 60
+type: METAL
+weakness:
+- FIRE
+resistance:
+- GRASS
+retreat: 2
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: allure
+  name: Allure
+  cost:
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: Draw a card.
+    type: DRAW
+    draw_count: 1
+- id: beam
+  name: Beam
+  cost:
+  - type: COLORLESS
+    count: 2
+  effects: []
+  base_damage: 20
+  damage_text: '20'

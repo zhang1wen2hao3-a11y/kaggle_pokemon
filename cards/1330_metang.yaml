@@ -1,0 +1,40 @@
+id: 1330
+name: Metang
+expansion: CRI
+collection_no: '60'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 100
+type: METAL
+weakness:
+- FIRE
+resistance:
+- GRASS
+retreat: 2
+previous_stage: Beldum
+species: Iron Claw
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: metal_claw
+  name: Metal Claw
+  cost:
+  - type: METAL
+    count: 1
+  effects: []
+  base_damage: 30
+  damage_text: '30'
+- id: guard_press
+  name: Guard Press
+  cost:
+  - type: METAL
+    count: 2
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: During your opponent’s next turn, this Pokémon takes 30 less damage from
+      attacks (after applying Weakness and Resistance).
+    type: MODIFIER
+  base_damage: 70
+  damage_text: '70'

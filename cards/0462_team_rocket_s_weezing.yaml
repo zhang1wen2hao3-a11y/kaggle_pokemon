@@ -1,0 +1,33 @@
+id: 462
+name: Team Rocket's Weezing
+expansion: DRI
+collection_no: '126'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 130
+type: DARKNESS
+weakness:
+- FIGHTING
+resistance: null
+retreat: 2
+previous_stage: Team Rocket's Koffing
+species: null
+rule: null
+rule_box: null
+category_tag: Trainer's Pokémon(Team Rocket)
+attacks:
+- id: explode_together_now
+  name: Explode Together Now
+  cost:
+  - type: DARKNESS
+    count: 1
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: This attack does 40 damage for each Pokémon in play that has “Koffing” or
+      “Weezing” in its name (both yours and your opponent’s).
+    type: DAMAGE
+    damage_value: 40
+  base_damage: 40
+  damage_modifier: ×
+  damage_text: 40×

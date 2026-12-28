@@ -1,0 +1,36 @@
+id: 572
+name: Heatmor
+expansion: WHT
+collection_no: '19'
+stage: BASIC
+category: Basic Pokémon
+hp: 120
+type: FIRE
+weakness:
+- WATER
+resistance: null
+retreat: 2
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: licking_catch
+  name: Licking Catch
+  cost:
+  - type: FIRE
+    count: 1
+  effects:
+  - text: Search your deck for up to 3 in any combination of {R} Pokémon and Basic
+      {R} Energy cards, reveal them, and put them into your hand. Then, shuffle your
+      deck.
+    type: SEARCH
+- id: fire_claws
+  name: Fire Claws
+  cost:
+  - type: FIRE
+    count: 2
+  effects: []
+  base_damage: 60
+  damage_text: '60'

@@ -1,0 +1,38 @@
+id: 713
+name: Ninjask
+expansion: MEG
+collection_no: '17'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 80
+type: GRASS
+weakness:
+- FIRE
+resistance: null
+retreat: null
+previous_stage: Nincada
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: u_turn
+  name: U-turn
+  cost:
+  - type: GRASS
+    count: 1
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: Switch this Pokémon with 1 of your Benched Pokémon.
+    type: SWITCH
+  base_damage: 90
+  damage_text: '90'
+abilities:
+- id: cast_off_shell
+  name: Cast-Off Shell
+  effects:
+  - text: Once during your turn, when you play this Pokémon from your hand to evolve
+      1 of your Pokémon, you may use this Ability. Search your deck for a Shedinja
+      and put it onto your Bench. Then, shuffle your deck.
+    type: SEARCH

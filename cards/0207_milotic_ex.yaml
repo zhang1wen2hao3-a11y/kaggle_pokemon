@@ -1,0 +1,37 @@
+id: 207
+name: Milotic ex
+expansion: SSP
+collection_no: '42'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 270
+type: WATER
+weakness:
+- LIGHTNING
+resistance: null
+retreat: 2
+previous_stage: Feebas
+species: null
+rule: Pokémon ex
+rule_box: Pokémon ex
+category_tag: null
+attacks:
+- id: hypno_splash
+  name: Hypno Splash
+  cost:
+  - type: WATER
+    count: 1
+  - type: COLORLESS
+    count: 2
+  effects:
+  - text: Your opponent’s Active Pokémon is now Asleep.
+    type: STATUS
+  base_damage: 160
+  damage_text: '160'
+abilities:
+- id: sparkling_scales
+  name: Sparkling Scales
+  effects:
+  - text: Prevent all damage from and effects of attacks from your opponent’s Tera
+      Pokémon done to this Pokémon.
+    type: PREVENT

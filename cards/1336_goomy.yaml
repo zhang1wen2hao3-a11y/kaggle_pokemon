@@ -1,0 +1,30 @@
+id: 1336
+name: Goomy
+expansion: CRI
+collection_no: '66'
+stage: BASIC
+category: Basic Pokémon
+hp: 60
+type: DRAGON
+weakness: null
+resistance: null
+retreat: 2
+previous_stage: null
+species: Soft Tissue
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: absorb
+  name: Absorb
+  cost:
+  - type: WATER
+    count: 1
+  - type: PSYCHIC
+    count: 1
+  effects:
+  - text: Heal 30 damage from this Pokémon.
+    type: HEAL
+    heal_count: 30
+  base_damage: 30
+  damage_text: '30'

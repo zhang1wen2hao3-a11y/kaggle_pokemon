@@ -1,0 +1,20 @@
+id: 1137
+name: Tool Scrapper
+expansion: WHT
+collection_no: '85'
+stage: ITEM
+category: Item
+hp: null
+type: null
+weakness: null
+resistance: null
+retreat: null
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+effects:
+- text: Choose up to 2 Pokémon Tools attached to Pokémon (yours or your opponent’s)
+    and discard them.
+  type: DISCARD

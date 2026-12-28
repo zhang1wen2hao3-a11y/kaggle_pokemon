@@ -1,0 +1,21 @@
+id: 1260
+name: Risky Ruins
+expansion: MEG
+collection_no: '127'
+stage: STADIUM
+category: Stadium
+hp: null
+type: null
+weakness: null
+resistance: null
+retreat: null
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+effects:
+- text: Whenever any player puts a Basic non-{D} Pokémon onto their Bench during their
+    turn, place 2 damage counters on that Pokémon.
+  type: DAMAGE
+  damage_value: 2

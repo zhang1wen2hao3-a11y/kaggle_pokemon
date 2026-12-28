@@ -1,0 +1,30 @@
+id: 929
+name: Magmar
+expansion: null
+collection_no: '20'
+stage: BASIC
+category: Basic Pokémon
+hp: 80
+type: FIRE
+weakness:
+- WATER
+resistance: null
+retreat: 2
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: searing_flame
+  name: Searing Flame
+  cost:
+  - type: FIRE
+    count: 1
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: Flip a coin. If heads, your opponent’s Active Pokémon is now Burned.
+    type: COIN_FLIP
+  base_damage: 30
+  damage_text: '30'

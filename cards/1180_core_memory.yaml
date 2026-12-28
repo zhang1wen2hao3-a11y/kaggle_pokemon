@@ -1,0 +1,31 @@
+id: 1180
+name: Core Memory
+expansion: POR
+collection_no: '70'
+stage: TOOL
+category: Pokémon Tool
+hp: null
+type: null
+weakness: null
+resistance: null
+retreat: null
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: Technical Machine
+attacks:
+- id: geobuster
+  name: Geobuster
+  cost:
+  - type: FIGHTING
+    count: 4
+  effects:
+  - text: Discard all Energy from this Pokémon.
+    type: DISCARD
+  base_damage: 350
+  damage_text: '350'
+effects:
+- text: The Mega Zygarde {ex} this card is attached to can use the attack on this
+    card. (You still need the necessary Energy to use this attack.)
+  type: ATTACH

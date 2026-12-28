@@ -1,0 +1,39 @@
+id: 638
+name: Steven's Skarmory
+expansion: DRI
+collection_no: '142'
+stage: BASIC
+category: Basic Pokémon
+hp: 120
+type: METAL
+weakness:
+- LIGHTNING
+resistance:
+- FIGHTING
+retreat: 1
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: Trainer's Pokémon(Steven)
+attacks:
+- id: razor_wing
+  name: Razor Wing
+  cost:
+  - type: COLORLESS
+    count: 2
+  effects: []
+  base_damage: 30
+  damage_text: '30'
+- id: sonic_double
+  name: Sonic Double
+  cost:
+  - type: METAL
+    count: 2
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: This attack does 50 damage to 2 of your opponent’s Pokémon. (Don’t apply
+      Weakness and Resistance for Benched Pokémon.)
+    type: DAMAGE
+    damage_value: 50

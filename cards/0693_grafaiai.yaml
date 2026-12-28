@@ -1,0 +1,31 @@
+id: 693
+name: Grafaiai
+expansion: MEG
+collection_no: '92'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 100
+type: DARKNESS
+weakness:
+- FIGHTING
+resistance: null
+retreat: 1
+previous_stage: Shroodle
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: miraculous_paint
+  name: Miraculous Paint
+  cost:
+  - type: DARKNESS
+    count: 1
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: Flip a coin. If heads, choose a Special Condition. Your opponent’s Active
+      Pokémon is now affected by that Special Condition.
+    type: COIN_FLIP
+  base_damage: 90
+  damage_text: '90'

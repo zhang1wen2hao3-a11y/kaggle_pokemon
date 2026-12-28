@@ -1,0 +1,43 @@
+id: 315
+name: Azumarill
+expansion: SSP
+collection_no: '74'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 120
+type: PSYCHIC
+weakness:
+- METAL
+resistance: null
+retreat: 2
+previous_stage: Marill
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: double_edge
+  name: Double-Edge
+  cost:
+  - type: PSYCHIC
+    count: 4
+  effects:
+  - text: This Pokémon also does 50 damage to itself.
+    type: DAMAGE
+    damage_value: 50
+  base_damage: 230
+  damage_text: '230'
+abilities:
+- id: glistening_bubbles
+  name: Glistening Bubbles
+  effects:
+  - type: CONDITIONAL
+    text: If you have any Tera Pokémon in play, this Pokémon can use the Double-Edge
+      attack for {P}.
+    condition:
+      type: TEXT
+      text: you have any Tera Pokémon in play
+    then:
+    - text: this Pokémon can use the Double-Edge attack for {P}.
+      type: TEXT
+    else: []

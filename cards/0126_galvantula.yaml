@@ -1,0 +1,44 @@
+id: 126
+name: Galvantula
+expansion: SFA
+collection_no: '2'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 100
+type: GRASS
+weakness:
+- FIRE
+resistance: null
+retreat: 1
+previous_stage: Joltik
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: shocking_web
+  name: Shocking Web
+  cost:
+  - type: GRASS
+    count: 1
+  - type: COLORLESS
+    count: 1
+  effects:
+  - type: CONDITIONAL
+    text: If this Pokémon has any {L} Energy attached, this attack does 80 more damage.
+    condition:
+      type: TEXT
+      text: this Pokémon has any {L} Energy attached
+    then:
+    - text: this attack does 80 more damage.
+      type: DAMAGE
+    else: []
+  base_damage: 50
+  damage_text: '50'
+abilities:
+- id: compound_eyes
+  name: Compound Eyes
+  effects:
+  - text: Attacks used by this Pokémon do 50 more damage to your opponent’s Active
+      Pokémon that has an Ability (before applying Weakness and Resistance).
+    type: DAMAGE

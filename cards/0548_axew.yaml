@@ -1,0 +1,26 @@
+id: 548
+name: Axew
+expansion: BLK
+collection_no: '68'
+stage: BASIC
+category: Basic Pokémon
+hp: 70
+type: DRAGON
+weakness: null
+resistance: null
+retreat: 2
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: gather_strength
+  name: Gather Strength
+  cost:
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: Search your deck for up to 2 Basic Energy cards, reveal them, and put them
+      into your hand. Then, shuffle your deck.
+    type: SEARCH

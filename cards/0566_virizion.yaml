@@ -1,0 +1,41 @@
+id: 566
+name: Virizion
+expansion: WHT
+collection_no: '10'
+stage: BASIC
+category: Basic Pokémon
+hp: 120
+type: GRASS
+weakness:
+- FIRE
+resistance: null
+retreat: 1
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: giga_drain
+  name: Giga Drain
+  cost:
+  - type: GRASS
+    count: 1
+  effects:
+  - text: Heal from this Pokémon the same amount of damage you did to your opponent’s
+      Active Pokémon.
+    type: HEAL
+  base_damage: 30
+  damage_text: '30'
+- id: emerald_blade
+  name: Emerald Blade
+  cost:
+  - type: GRASS
+    count: 2
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: During your next turn, this Pokémon can’t use attacks.
+    type: RESTRICTION
+  base_damage: 130
+  damage_text: '130'

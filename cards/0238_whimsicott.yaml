@@ -1,0 +1,34 @@
+id: 238
+name: Whimsicott
+expansion: PRE
+collection_no: '8'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 100
+type: GRASS
+weakness:
+- FIRE
+resistance: null
+retreat: 1
+previous_stage: Cottonee
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: seed_bomb
+  name: Seed Bomb
+  cost:
+  - type: GRASS
+    count: 1
+  effects: []
+  base_damage: 40
+  damage_text: '40'
+abilities:
+- id: wafting_heal
+  name: Wafting Heal
+  effects:
+  - text: When you play this Pokémon from your hand to evolve 1 of your Pokémon during
+      your turn, you may heal all damage from your Active {G} Pokémon. If you healed
+      any damage in this way, discard all Energy from that Pokémon.
+    type: DISCARD

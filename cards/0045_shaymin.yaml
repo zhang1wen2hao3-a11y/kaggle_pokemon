@@ -1,0 +1,36 @@
+id: 45
+name: Shaymin
+expansion: TEF
+collection_no: '13'
+stage: BASIC
+category: Basic Pokémon
+hp: 70
+type: GRASS
+weakness:
+- FIRE
+resistance: null
+retreat: null
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: pinpoint_dive
+  name: Pinpoint Dive
+  cost:
+  - type: GRASS
+    count: 1
+  effects:
+  - text: This attack does 60 damage to 1 of your opponent’s Benched Pokémon {ex}
+      or Benched Pokémon {V}. (Don’t apply Weakness and Resistance for Benched Pokémon.)
+    type: DAMAGE
+    damage_value: 60
+- id: rear_kick
+  name: Rear Kick
+  cost:
+  - type: COLORLESS
+    count: 2
+  effects: []
+  base_damage: 50
+  damage_text: '50'

@@ -1,0 +1,39 @@
+id: 349
+name: Teal Mask Ogerpon
+expansion: DRI
+collection_no: '26'
+stage: BASIC
+category: Basic Pokémon
+hp: 110
+type: GRASS
+weakness:
+- FIRE
+resistance: null
+retreat: 1
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: grass_kagura
+  name: Grass Kagura
+  cost:
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: Search your deck for a Basic {G} Energy card and attach it to 1 of your
+      Pokémon. Then, shuffle your deck.
+    type: SEARCH
+- id: ogre_s_hammer
+  name: Ogre’s Hammer
+  cost:
+  - type: GRASS
+    count: 2
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: During your next turn, this Pokémon can’t use Ogre’s Hammer.
+    type: RESTRICTION
+  base_damage: 120
+  damage_text: '120'

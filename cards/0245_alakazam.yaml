@@ -1,0 +1,40 @@
+id: 245
+name: Alakazam
+expansion: TWM
+collection_no: '82'
+stage: STAGE_2
+category: Stage 2 Pokémon
+hp: 140
+type: PSYCHIC
+weakness:
+- DARKNESS
+resistance:
+- FIGHTING
+retreat: 1
+previous_stage: Kadabra
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: strange_hacking
+  name: Strange Hacking
+  cost:
+  - type: PSYCHIC
+    count: 1
+  effects:
+  - text: Your opponent’s Active Pokémon is now Confused. You may move any number
+      of damage counters on your opponent’s Pokémon to their other Pokémon in any
+      way you like.
+    type: DAMAGE
+- id: psychic
+  name: Psychic
+  cost:
+  - type: PSYCHIC
+    count: 1
+  effects:
+  - text: This attack does 50 more damage for each Energy attached to your opponent’s
+      Active Pokémon.
+    type: DAMAGE
+  base_damage: 10
+  damage_text: '10'

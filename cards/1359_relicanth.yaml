@@ -1,0 +1,29 @@
+id: 1359
+name: Relicanth
+expansion: PBL
+collection_no: '17'
+stage: BASIC
+category: Basic Pokémon
+hp: 100
+type: WATER
+weakness:
+- LIGHTNING
+resistance: null
+retreat: 1
+previous_stage: null
+species: Longevity
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: fossil_beatdown
+  name: Fossil Beatdown
+  cost:
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: This attack does 30 more damage for each of your Benched Pokémon that has
+      “Antique” in its name.
+    type: DAMAGE
+  base_damage: 10
+  damage_text: '10'

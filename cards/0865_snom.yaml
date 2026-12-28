@@ -1,0 +1,26 @@
+id: 865
+name: Snom
+expansion: ASC
+collection_no: '52'
+stage: BASIC
+category: Basic Pokémon
+hp: 50
+type: WATER
+weakness:
+- METAL
+resistance: null
+retreat: 1
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: icicle
+  name: Icicle
+  cost:
+  - type: WATER
+    count: 1
+  effects: []
+  base_damage: 20
+  damage_text: '20'

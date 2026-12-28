@@ -1,0 +1,26 @@
+id: 887
+name: Rolycoly
+expansion: ASC
+collection_no: '118'
+stage: BASIC
+category: Basic Pokémon
+hp: 80
+type: FIGHTING
+weakness:
+- GRASS
+resistance: null
+retreat: 3
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: mud_slap
+  name: Mud-Slap
+  cost:
+  - type: FIGHTING
+    count: 1
+  effects: []
+  base_damage: 20
+  damage_text: '20'

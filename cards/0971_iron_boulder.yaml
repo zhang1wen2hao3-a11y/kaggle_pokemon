@@ -1,0 +1,39 @@
+id: 971
+name: Iron Boulder
+expansion: SCR
+collection_no: '71'
+stage: BASIC
+category: Basic Pokémon
+hp: 140
+type: PSYCHIC
+weakness:
+- DARKNESS
+resistance:
+- FIGHTING
+retreat: 3
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: Future
+attacks:
+- id: adjusted_horn
+  name: Adjusted Horn
+  cost:
+  - type: PSYCHIC
+    count: 1
+  - type: COLORLESS
+    count: 1
+  effects:
+  - type: CONDITIONAL
+    text: If you don’t have the same number of cards in your hand as your opponent,
+      this attack does nothing.
+    condition:
+      type: TEXT
+      text: you don’t have the same number of cards in your hand as your opponent
+    then:
+    - text: this attack does nothing.
+      type: DAMAGE
+    else: []
+  base_damage: 170
+  damage_text: '170'

@@ -1,0 +1,46 @@
+id: 897
+name: Pangoro
+expansion: ASC
+collection_no: '140'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 140
+type: DARKNESS
+weakness:
+- GRASS
+resistance: null
+retreat: 3
+previous_stage: Pancham
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: corkscrew_punch
+  name: Corkscrew Punch
+  cost:
+  - type: DARKNESS
+    count: 1
+  effects: []
+  base_damage: 40
+  damage_text: '40'
+- id: master_s_punch
+  name: Master’s Punch
+  cost:
+  - type: DARKNESS
+    count: 2
+  - type: COLORLESS
+    count: 1
+  effects:
+  - type: CONDITIONAL
+    text: If any of your Benched Pancham have any damage counters on them, this attack
+      does 120 more damage.
+    condition:
+      type: TEXT
+      text: any of your Benched Pancham have any damage counters on them
+    then:
+    - text: this attack does 120 more damage.
+      type: DAMAGE
+    else: []
+  base_damage: 80
+  damage_text: '80'

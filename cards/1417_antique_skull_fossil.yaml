@@ -1,0 +1,39 @@
+id: 1417
+name: Antique Skull Fossil
+expansion: PBL
+collection_no: '73'
+stage: ITEM
+category: Item
+hp: 60
+type: null
+weakness: null
+resistance: null
+retreat: null
+previous_stage: Evolve to Cranidos
+species: null
+rule: null
+rule_box: null
+category_tag: Fossil
+abilities:
+- id: spiny_skull
+  name: Spiny Skull
+  effects:
+  - type: CONDITIONAL
+    text: If this Pokémon is in the Active Spot and is damaged by an attack from your
+      opponent’s Pokémon (even if this Pokémon is Knocked Out), place 3 damage counters
+      on the Attacking Pokémon.
+    condition:
+      type: TEXT
+      text: this Pokémon is in the Active Spot and is damaged by an attack from your
+        opponent’s Pokémon (even if this Pokémon is Knocked Out)
+    then:
+    - text: place 3 damage counters on the Attacking Pokémon.
+      type: DAMAGE
+      damage_value: 3
+    else: []
+effects:
+- text: Play this card as if it were a 60-HP Basic {C} Pokémon. This card can’t be
+    affected by any Special Conditions and can’t retreat.
+  type: RESTRICTION
+- text: At any time during your turn, you may discard this card from play.
+  type: DISCARD

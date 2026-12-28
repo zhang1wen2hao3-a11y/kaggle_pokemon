@@ -1,0 +1,36 @@
+id: 994
+name: Fraxure
+expansion: SFA
+collection_no: '45'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 100
+type: DRAGON
+weakness: null
+resistance: null
+retreat: 2
+previous_stage: Axew
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: dragon_pulse
+  name: Dragon Pulse
+  cost:
+  - type: FIGHTING
+    count: 1
+  - type: METAL
+    count: 1
+  effects:
+  - text: Discard the top card of your deck.
+    type: DISCARD
+  base_damage: 80
+  damage_text: '80'
+abilities:
+- id: unnerve
+  name: Unnerve
+  effects:
+  - text: Whenever your opponent plays an Item or Supporter card from their hand,
+      prevent all effects of that card done to this Pokémon.
+    type: PREVENT

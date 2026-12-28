@@ -1,0 +1,30 @@
+id: 1418
+name: Antique Armor Fossil
+expansion: PBL
+collection_no: '72'
+stage: ITEM
+category: Item
+hp: 60
+type: null
+weakness: null
+resistance: null
+retreat: null
+previous_stage: Evolve to Shieldon
+species: null
+rule: null
+rule_box: null
+category_tag: Fossil
+abilities:
+- id: protective_armor
+  name: Protective Armor
+  effects:
+  - text: As long as this Pokémon is in the Active Spot, all of your Pokémon take
+      10 less damage from attacks from your opponent’s Pokémon (after applying Weakness
+      and Resistance).
+    type: MODIFIER
+effects:
+- text: Play this card as if it were a 60-HP Basic {C} Pokémon. This card can’t be
+    affected by any Special Conditions and can’t retreat.
+  type: RESTRICTION
+- text: At any time during your turn, you may discard this card from play.
+  type: DISCARD

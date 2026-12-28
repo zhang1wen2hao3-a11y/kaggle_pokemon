@@ -1,0 +1,33 @@
+id: 467
+name: Zamazenta
+expansion: DRI
+collection_no: '146'
+stage: BASIC
+category: Basic Pokémon
+hp: 130
+type: METAL
+weakness:
+- FIRE
+resistance:
+- GRASS
+retreat: 2
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: strong_bash
+  name: Strong Bash
+  cost:
+  - type: METAL
+    count: 2
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: During your opponent’s next turn, if this Pokémon is damaged by an attack
+      (even if this Pokémon is Knocked Out), put damage counters on the Attacking
+      Pokémon equal to the damage done to this Pokémon.
+    type: DAMAGE
+  base_damage: 70
+  damage_text: '70'

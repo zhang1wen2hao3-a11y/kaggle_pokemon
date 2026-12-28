@@ -1,0 +1,44 @@
+id: 826
+name: Weavile
+expansion: PROMO
+collection_no: '21'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 90
+type: DARKNESS
+weakness:
+- GRASS
+resistance: null
+retreat: 1
+previous_stage: Sneasel
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: retaliatory_claw
+  name: Retaliatory Claw
+  cost:
+  - type: DARKNESS
+    count: 2
+  effects:
+  - type: CONDITIONAL
+    text: If this Pokémon’s remaining HP is 50 or less, this attack does 170 more
+      damage.
+    condition:
+      type: TEXT
+      text: this Pokémon’s remaining HP is 50 or less
+    then:
+    - text: this attack does 170 more damage.
+      type: DAMAGE
+    else: []
+  base_damage: 20
+  damage_text: '20'
+- id: cut
+  name: Cut
+  cost:
+  - type: DARKNESS
+    count: 2
+  effects: []
+  base_damage: 60
+  damage_text: '60'

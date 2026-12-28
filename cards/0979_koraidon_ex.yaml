@@ -1,0 +1,56 @@
+id: 979
+name: Koraidon ex
+expansion: ASC
+collection_no: '121'
+stage: BASIC
+category: Basic Pokémon
+hp: 230
+type: FIGHTING
+weakness:
+- PSYCHIC
+resistance: null
+retreat: 2
+previous_stage: null
+species: null
+rule: Pokémon ex
+rule_box: Pokémon ex
+category_tag: Tera(Fighting)
+attacks:
+- id: orichalcum_fang
+  name: Orichalcum Fang
+  cost:
+  - type: FIGHTING
+    count: 1
+  - type: COLORLESS
+    count: 1
+  effects:
+  - type: CONDITIONAL
+    text: If any of your Pokémon were Knocked Out by damage from an attack during
+      your opponent’s last turn, this attack does 120 more damage.
+    condition:
+      type: TEXT
+      text: any of your Pokémon were Knocked Out by damage from an attack during your
+        opponent’s last turn
+    then:
+    - text: this attack does 120 more damage.
+      type: DAMAGE
+    else: []
+  base_damage: 50
+  damage_text: '50'
+- id: impact_blow
+  name: Impact Blow
+  cost:
+  - type: FIGHTING
+    count: 2
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: During your next turn, this Pokémon can’t use Impact Blow.
+    type: RESTRICTION
+  base_damage: 200
+  damage_text: '200'
+effects:
+- text: As long as this Pokémon is on your Bench, prevent all damage done to this
+    Pokémon by attacks (both yours and your opponent’s).
+  type: PREVENT
+  name: Tera

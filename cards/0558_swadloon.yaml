@@ -1,0 +1,35 @@
+id: 558
+name: Swadloon
+expansion: WHT
+collection_no: '2'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 80
+type: GRASS
+weakness:
+- FIRE
+resistance: null
+retreat: 2
+previous_stage: Sewaddle
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: bug_buzz
+  name: Bug Buzz
+  cost:
+  - type: GRASS
+    count: 1
+  - type: COLORLESS
+    count: 1
+  effects: []
+  base_damage: 40
+  damage_text: '40'
+abilities:
+- id: healing_leaves
+  name: Healing Leaves
+  effects:
+  - text: Once during your turn, you may heal 20 damage from your Active Pokémon.
+    type: HEAL
+    heal_count: 20

@@ -1,0 +1,40 @@
+id: 487
+name: Karrablast
+expansion: BLK
+collection_no: '9'
+stage: BASIC
+category: Basic Pokémon
+hp: 60
+type: GRASS
+weakness:
+- FIRE
+resistance: null
+retreat: 1
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: horn_attack
+  name: Horn Attack
+  cost:
+  - type: COLORLESS
+    count: 1
+  effects: []
+  base_damage: 10
+  damage_text: '10'
+abilities:
+- id: stimulated_evolution
+  name: Stimulated Evolution
+  effects:
+  - type: CONDITIONAL
+    text: If you have Shelmet in play, this Pokémon can evolve during your first turn
+      or the turn you play it.
+    condition:
+      type: TEXT
+      text: you have Shelmet in play
+    then:
+    - text: this Pokémon can evolve during your first turn or the turn you play it.
+      type: EVOLVE
+    else: []

@@ -1,0 +1,30 @@
+id: 997
+name: Larry's Dudunsparce ex
+expansion: ASC
+collection_no: '164'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 270
+type: COLORLESS
+weakness:
+- FIGHTING
+resistance: null
+retreat: 3
+previous_stage: Larry's Dunsparce
+species: null
+rule: Pokémon ex
+rule_box: Pokémon ex
+category_tag: Trainer's Pokémon(Larry)
+attacks:
+- id: work_rush
+  name: Work Rush
+  cost:
+  - type: COLORLESS
+    count: 3
+  effects:
+  - text: Flip a coin for each Energy attached to this Pokémon. This attack does 80
+      damage for each heads.
+    type: COIN_FLIP
+  base_damage: 80
+  damage_modifier: ×
+  damage_text: 80×

@@ -1,0 +1,29 @@
+id: 73
+name: Rellor
+expansion: TEF
+collection_no: '23'
+stage: BASIC
+category: Basic Pokémon
+hp: 50
+type: GRASS
+weakness:
+- FIRE
+resistance: null
+retreat: 1
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: slight_intrusion
+  name: Slight Intrusion
+  cost:
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: This Pokémon also does 10 damage to itself.
+    type: DAMAGE
+    damage_value: 10
+  base_damage: 30
+  damage_text: '30'

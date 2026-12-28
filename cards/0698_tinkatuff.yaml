@@ -1,0 +1,35 @@
+id: 698
+name: Tinkatuff
+expansion: MEG
+collection_no: '97'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 90
+type: METAL
+weakness:
+- FIRE
+resistance:
+- GRASS
+retreat: 2
+previous_stage: Tinkatink
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: light_punch
+  name: Light Punch
+  cost:
+  - type: METAL
+    count: 1
+  effects: []
+  base_damage: 30
+  damage_text: '30'
+abilities:
+- id: haphazard_hammer
+  name: Haphazard Hammer
+  effects:
+  - text: Once during your turn, when you play this Pokémon from your hand to evolve
+      1 of your Pokémon, you may use this Ability. Flip a coin. If heads, discard
+      an Energy from your opponent’s Active Pokémon.
+    type: COIN_FLIP

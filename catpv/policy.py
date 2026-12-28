@@ -141,11 +141,30 @@ class ActionPolicy(nn.Module):
         option_mask: torch.Tensor,
         prefix_indices: torch.Tensor | None = None,
         prefix_mask: torch.Tensor | None = None,
+        *,
+        token_type: torch.Tensor | None = None,
+        min_count: torch.Tensor | None = None,
+        max_count: torch.Tensor | None = None,
     ) -> torch.Tensor:
         query = self.decoder(
             memory, option_mask, prefix_indices, prefix_mask
         )
-        return self.scorer(query, memory, option_mask)
+        logits = self.scorer(query, memory, option_mask)
+        if token_type is None or (min_count is None and max_count is None):
+            return logits
+        # Decoder position q predicts the next pick after q picks have been
+        # made, so the host contract is enforced per position (not per row).
+        b, steps, length = logits.shape
+        is_stop = (token_type == int(TokenType.STOP))[:, None, :]
+        q = torch.arange(steps, device=logits.device).view(1, steps, 1)
+        allowed = option_mask[:, None, :].expand(b, steps, length).clone()
+        if min_count is not None:
+            allowed = allowed & (~is_stop | (q >= min_count[:, None, None]))
+        if max_count is not None:
+            allowed = allowed & (is_stop | (q < max_count[:, None, None]))
+        return logits.masked_fill(
+            ~allowed, torch.tensor(-1e9, device=logits.device)
+        )
 
     @torch.no_grad()
     def greedy_decode(
@@ -155,6 +174,8 @@ class ActionPolicy(nn.Module):
         token_type: torch.Tensor,
         *,
         max_steps: int | None = None,
+        min_count: torch.Tensor | None = None,
+        max_count: torch.Tensor | None = None,
     ) -> list[list[int]]:
         """Greedy no-repeat decode for a batch; returns picked positions."""
         b, length, _ = memory.shape
@@ -186,6 +207,17 @@ class ActionPolicy(nn.Module):
                     legal.unsqueeze(0),
                     indices,
                     prefix_mask,
+                    token_type=token_type[batch_index : batch_index + 1],
+                    min_count=(
+                        None
+                        if min_count is None
+                        else min_count[batch_index : batch_index + 1]
+                    ),
+                    max_count=(
+                        None
+                        if max_count is None
+                        else max_count[batch_index : batch_index + 1]
+                    ),
                 )[0, -1]
                 pick = int(logits.argmax().item())
                 picks.append(pick)

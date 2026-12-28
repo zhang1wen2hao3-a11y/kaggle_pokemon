@@ -1,0 +1,44 @@
+id: 976
+name: Carbink
+expansion: ASC
+collection_no: '117'
+stage: BASIC
+category: Basic Pokémon
+hp: 90
+type: FIGHTING
+weakness:
+- GRASS
+resistance: null
+retreat: 1
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: counter_jewel
+  name: Counter Jewel
+  cost:
+  - type: FIGHTING
+    count: 2
+  - type: COLORLESS
+    count: 1
+  effects:
+  - type: CONDITIONAL
+    text: If your opponent has 2 or fewer Prize cards remaining, this attack does
+      100 more damage.
+    condition:
+      type: TEXT
+      text: your opponent has 2 or fewer Prize cards remaining
+    then:
+    - text: this attack does 100 more damage.
+      type: DAMAGE
+    else: []
+  base_damage: 70
+  damage_text: '70'
+abilities:
+- id: double_type
+  name: Double Type
+  effects:
+  - text: As long as this Pokémon is in play, it is {F} and {P} type.
+    type: PASSIVE

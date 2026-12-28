@@ -1,0 +1,21 @@
+id: 1414
+name: Great Haul Net
+expansion: CRI
+collection_no: '78'
+stage: ITEM
+category: Item
+hp: null
+type: null
+weakness: null
+resistance: null
+retreat: null
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+effects:
+- text: "Choose 1 or both:\r\n• Shuffle up to 3 {W} Pokémon from your discard pile\
+    \ into your deck.\r\n• Shuffle up to 3 Basic {W} Energy cards from your discard\
+    \ pile into your deck."
+  type: DISCARD

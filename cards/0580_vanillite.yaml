@@ -1,0 +1,38 @@
+id: 580
+name: Vanillite
+expansion: WHT
+collection_no: '27'
+stage: BASIC
+category: Basic Pokémon
+hp: 60
+type: WATER
+weakness:
+- METAL
+resistance: null
+retreat: 1
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: beat
+  name: Beat
+  cost:
+  - type: COLORLESS
+    count: 1
+  effects: []
+  base_damage: 10
+  damage_text: '10'
+- id: ice_edge
+  name: Ice Edge
+  cost:
+  - type: WATER
+    count: 1
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: Flip a coin. If heads, this attack does 20 more damage.
+    type: COIN_FLIP
+  base_damage: 20
+  damage_text: '20'

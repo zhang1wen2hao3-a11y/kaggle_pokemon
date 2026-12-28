@@ -1,0 +1,39 @@
+id: 514
+name: Thundurus
+expansion: BLK
+collection_no: '33'
+stage: BASIC
+category: Basic Pokémon
+hp: 120
+type: LIGHTNING
+weakness:
+- FIGHTING
+resistance: null
+retreat: 1
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: charge
+  name: Charge
+  cost:
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: Search your deck for a Basic {L} Energy card and attach it to this Pokémon.
+      Then, shuffle your deck.
+    type: SEARCH
+- id: disaster_volt
+  name: Disaster Volt
+  cost:
+  - type: LIGHTNING
+    count: 1
+  - type: COLORLESS
+    count: 2
+  effects:
+  - text: Discard an Energy from this Pokémon.
+    type: DISCARD
+  base_damage: 110
+  damage_text: '110'

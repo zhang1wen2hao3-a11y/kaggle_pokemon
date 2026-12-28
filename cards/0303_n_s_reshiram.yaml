@@ -1,0 +1,43 @@
+id: 303
+name: N’s Reshiram
+expansion: JTG
+collection_no: '116'
+stage: BASIC
+category: Basic Pokémon
+hp: 130
+type: DRAGON
+weakness: null
+resistance: null
+retreat: 2
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: Trainer's Pokémon(N)
+attacks:
+- id: powerful_rage
+  name: Powerful Rage
+  cost:
+  - type: FIRE
+    count: 1
+  - type: LIGHTNING
+    count: 1
+  effects:
+  - text: This attack does 20 damage for each damage counter on this Pokémon.
+    type: DAMAGE
+    damage_value: 20
+  base_damage: 20
+  damage_modifier: ×
+  damage_text: 20×
+- id: virtuous_flame
+  name: Virtuous Flame
+  cost:
+  - type: FIRE
+    count: 2
+  - type: LIGHTNING
+    count: 1
+  - type: COLORLESS
+    count: 1
+  effects: []
+  base_damage: 170
+  damage_text: '170'

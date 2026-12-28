@@ -1,0 +1,37 @@
+id: 968
+name: Dachsbun ex
+expansion: SCR
+collection_no: '67'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 250
+type: PSYCHIC
+weakness:
+- METAL
+resistance: null
+retreat: 2
+previous_stage: Fidough
+species: null
+rule: Pokémon ex
+rule_box: Pokémon ex
+category_tag: null
+attacks:
+- id: wonder_shine
+  name: Wonder Shine
+  cost:
+  - type: COLORLESS
+    count: 2
+  effects:
+  - text: Your opponent’s Active Pokémon is now Confused.
+    type: STATUS
+  base_damage: 130
+  damage_text: '130'
+abilities:
+- id: time_to_chow_down
+  name: Time to Chow Down
+  effects:
+  - text: Once during your turn, when you play this Pokémon from your hand to evolve
+      1 of your Pokémon, you may use this Ability. Heal all damage from each of your
+      Evolution Pokémon. If you healed any damage in this way, discard all Energy
+      from those Pokémon.
+    type: DISCARD

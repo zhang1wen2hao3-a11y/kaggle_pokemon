@@ -1,0 +1,36 @@
+id: 228
+name: Zweilous
+expansion: SSP
+collection_no: '118'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 100
+type: DARKNESS
+weakness:
+- GRASS
+resistance: null
+retreat: 2
+previous_stage: Deino
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: stomp_off
+  name: Stomp Off
+  cost:
+  - type: DARKNESS
+    count: 1
+  effects:
+  - text: Discard the top 2 cards of your opponent’s deck.
+    type: DISCARD
+- id: darkness_fang
+  name: Darkness Fang
+  cost:
+  - type: DARKNESS
+    count: 1
+  - type: COLORLESS
+    count: 2
+  effects: []
+  base_damage: 60
+  damage_text: '60'

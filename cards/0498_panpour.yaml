@@ -1,0 +1,35 @@
+id: 498
+name: Panpour
+expansion: BLK
+collection_no: '17'
+stage: BASIC
+category: Basic Pokémon
+hp: 70
+type: WATER
+weakness:
+- LIGHTNING
+resistance: null
+retreat: 1
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: collect
+  name: Collect
+  cost:
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: Draw a card.
+    type: DRAW
+    draw_count: 1
+- id: scratch
+  name: Scratch
+  cost:
+  - type: COLORLESS
+    count: 2
+  effects: []
+  base_damage: 30
+  damage_text: '30'

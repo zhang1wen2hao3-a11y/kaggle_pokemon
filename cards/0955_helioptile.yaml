@@ -1,0 +1,35 @@
+id: 955
+name: Helioptile
+expansion: TWM
+collection_no: '70'
+stage: BASIC
+category: Basic Pokémon
+hp: 60
+type: LIGHTNING
+weakness:
+- FIGHTING
+resistance: null
+retreat: 1
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: collect
+  name: Collect
+  cost:
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: Draw a card.
+    type: DRAW
+    draw_count: 1
+- id: static_shock
+  name: Static Shock
+  cost:
+  - type: LIGHTNING
+    count: 1
+  effects: []
+  base_damage: 10
+  damage_text: '10'

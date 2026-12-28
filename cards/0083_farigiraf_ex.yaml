@@ -1,0 +1,44 @@
+id: 83
+name: Farigiraf ex
+expansion: TEF
+collection_no: '108'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 260
+type: DARKNESS
+weakness:
+- GRASS
+resistance: null
+retreat: 2
+previous_stage: Girafarig
+species: null
+rule: Pokémon ex
+rule_box: Pokémon ex
+category_tag: Tera(Darkness)
+attacks:
+- id: dirty_beam
+  name: Dirty Beam
+  cost:
+  - type: PSYCHIC
+    count: 1
+  - type: COLORLESS
+    count: 2
+  effects:
+  - text: This attack also does 30 damage to 1 of your opponent’s Benched Pokémon.
+      (Don’t apply Weakness and Resistance for Benched Pokémon.)
+    type: DAMAGE
+    damage_value: 30
+  base_damage: 160
+  damage_text: '160'
+abilities:
+- id: armor_tail
+  name: Armor Tail
+  effects:
+  - text: Prevent all damage done to this Pokémon by attacks from your opponent’s
+      Basic Pokémon {ex}.
+    type: PREVENT
+effects:
+- text: As long as this Pokémon is on your Bench, prevent all damage done to this
+    Pokémon by attacks (both yours and your opponent’s).
+  type: PREVENT
+  name: Tera

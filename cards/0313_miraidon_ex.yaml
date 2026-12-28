@@ -1,0 +1,51 @@
+id: 313
+name: Miraidon ex
+expansion: TEF
+collection_no: '122'
+stage: BASIC
+category: Basic Pokémon
+hp: 220
+type: DRAGON
+weakness: null
+resistance: null
+retreat: 1
+previous_stage: null
+species: null
+rule: Pokémon ex
+rule_box: Pokémon ex
+category_tag: Future
+attacks:
+- id: repulsion_bolt
+  name: Repulsion Bolt
+  cost:
+  - type: LIGHTNING
+    count: 1
+  - type: PSYCHIC
+    count: 1
+  effects:
+  - type: CONDITIONAL
+    text: If your opponent’s Active Pokémon already has any damage counters on it,
+      this attack does 100 more damage.
+    condition:
+      type: TEXT
+      text: your opponent’s Active Pokémon already has any damage counters on it
+    then:
+    - text: this attack does 100 more damage.
+      type: DAMAGE
+    else: []
+  base_damage: 60
+  damage_text: '60'
+- id: cyber_drive
+  name: Cyber Drive
+  cost:
+  - type: LIGHTNING
+    count: 1
+  - type: PSYCHIC
+    count: 1
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: During your next turn, this Pokémon can’t use Cyber Drive.
+    type: RESTRICTION
+  base_damage: 220
+  damage_text: '220'

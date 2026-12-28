@@ -1,0 +1,34 @@
+id: 1009
+name: Larry's Komala
+expansion: ASC
+collection_no: '175'
+stage: BASIC
+category: Basic Pokémon
+hp: 90
+type: COLORLESS
+weakness:
+- FIGHTING
+resistance: null
+retreat: 2
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: Trainer's Pokémon(Larry)
+attacks:
+- id: dozing_draw
+  name: Dozing Draw
+  cost:
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: This Pokémon is now Asleep. Draw 2 cards.
+    type: DRAW
+    draw_count: 2
+abilities:
+- id: lethargic_charge
+  name: Lethargic Charge
+  effects:
+  - text: Once during your turn, if this Pokémon is on your Bench, you may use this
+      Ability. Attach an Energy card from your hand to your Active Larry’s Pokémon.
+    type: ATTACH

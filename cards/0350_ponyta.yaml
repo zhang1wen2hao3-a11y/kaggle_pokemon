@@ -1,0 +1,29 @@
+id: 350
+name: Ponyta
+expansion: DRI
+collection_no: '29'
+stage: BASIC
+category: Basic Pokémon
+hp: 70
+type: FIRE
+weakness:
+- WATER
+resistance: null
+retreat: 1
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: double_headbutt
+  name: Double Headbutt
+  cost:
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: Flip 2 coins. This attack does 10 damage for each heads.
+    type: COIN_FLIP
+  base_damage: 10
+  damage_modifier: ×
+  damage_text: 10×

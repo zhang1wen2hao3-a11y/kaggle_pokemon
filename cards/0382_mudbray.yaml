@@ -1,0 +1,31 @@
+id: 382
+name: Mudbray
+expansion: DRI
+collection_no: '107'
+stage: BASIC
+category: Basic Pokémon
+hp: 90
+type: FIGHTING
+weakness:
+- GRASS
+resistance: null
+retreat: 3
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: running_charge
+  name: Running Charge
+  cost:
+  - type: FIGHTING
+    count: 1
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: Flip a coin until you get tails. This attack does 40 damage for each heads.
+    type: COIN_FLIP
+  base_damage: 40
+  damage_modifier: ×
+  damage_text: 40×

@@ -1,0 +1,37 @@
+id: 719
+name: Chi-Yu
+expansion: MEG
+collection_no: '31'
+stage: BASIC
+category: Basic Pokémon
+hp: 110
+type: FIRE
+weakness:
+- WATER
+resistance: null
+retreat: 1
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: scorching_earth
+  name: Scorching Earth
+  cost:
+  - type: FIRE
+    count: 1
+  effects:
+  - type: CONDITIONAL
+    text: If your opponent has a Stadium in play, discard it. If you do, your opponent
+      can’t play any Stadium cards from their hand during their next turn.
+    condition:
+      type: TEXT
+      text: your opponent has a Stadium in play
+    then:
+    - text: discard it. If you do, your opponent can’t play any Stadium cards from
+        their hand during their next turn.
+      type: DISCARD
+    else: []
+  base_damage: 40
+  damage_text: '40'

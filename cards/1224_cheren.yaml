@@ -1,0 +1,20 @@
+id: 1224
+name: Cheren
+expansion: WHT
+collection_no: '81'
+stage: SUPPORTER
+category: Supporter
+hp: null
+type: null
+weakness: null
+resistance: null
+retreat: null
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+effects:
+- text: Draw 3 cards.
+  type: DRAW
+  draw_count: 3

@@ -1,0 +1,34 @@
+id: 722
+name: Snover
+expansion: MEG
+collection_no: '35'
+stage: BASIC
+category: Basic Pokémon
+hp: 90
+type: WATER
+weakness:
+- METAL
+resistance: null
+retreat: 3
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: beat
+  name: Beat
+  cost:
+  - type: WATER
+    count: 1
+  effects: []
+  base_damage: 10
+  damage_text: '10'
+- id: icy_snow
+  name: Icy Snow
+  cost:
+  - type: WATER
+    count: 2
+  effects: []
+  base_damage: 30
+  damage_text: '30'

@@ -1,0 +1,40 @@
+id: 1369
+name: Mega Zeraora ex
+expansion: PBL
+collection_no: '27'
+stage: BASIC
+category: Basic Pokémon
+hp: 270
+type: LIGHTNING
+weakness:
+- FIGHTING
+resistance: null
+retreat: 1
+previous_stage: null
+species: null
+rule: Mega Pokémon ex
+rule_box: Mega Pokémon ex
+category_tag: null
+attacks:
+- id: thunderous_fist
+  name: Thunderous Fist
+  cost:
+  - type: LIGHTNING
+    count: 1
+  effects:
+  - text: This attack does 60 damage for each {L} Energy attached to this Pokémon.
+    type: DAMAGE
+    damage_value: 60
+  base_damage: 60
+  damage_modifier: ×
+  damage_text: 60×
+- id: zepto_turn
+  name: Zepto Turn
+  cost:
+  - type: LIGHTNING
+    count: 3
+  effects:
+  - text: Switch this Pokémon with 1 of your Benched Pokémon.
+    type: SWITCH
+  base_damage: 150
+  damage_text: '150'

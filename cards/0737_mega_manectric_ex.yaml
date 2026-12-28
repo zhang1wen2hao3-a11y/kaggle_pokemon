@@ -1,0 +1,40 @@
+id: 737
+name: Mega Manectric ex
+expansion: MEG
+collection_no: '50'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 330
+type: LIGHTNING
+weakness:
+- FIGHTING
+resistance: null
+retreat: null
+previous_stage: Electrike
+species: null
+rule: Mega Pokémon ex
+rule_box: Mega Pokémon ex
+category_tag: null
+attacks:
+- id: flash_ray
+  name: Flash Ray
+  cost:
+  - type: LIGHTNING
+    count: 2
+  effects:
+  - text: During your opponent’s next turn, prevent all damage done to this Pokémon
+      by attacks from Basic Pokémon.
+    type: PREVENT
+  base_damage: 120
+  damage_text: '120'
+- id: riotous_blasting
+  name: Riotous Blasting
+  cost:
+  - type: LIGHTNING
+    count: 3
+  effects:
+  - text: You may discard all Energy from this Pokémon and have this attack do 130
+      more damage.
+    type: DAMAGE
+  base_damage: 200
+  damage_text: '200'

@@ -1,0 +1,44 @@
+id: 52
+name: Wugtrio ex
+expansion: TEF
+collection_no: '60'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 250
+type: LIGHTNING
+weakness:
+- FIGHTING
+resistance: null
+retreat: 1
+previous_stage: Wiglett
+species: null
+rule: Pokémon ex
+rule_box: Pokémon ex
+category_tag: Tera(Lightning)
+attacks:
+- id: tricolor_pump
+  name: Tricolor Pump
+  cost:
+  - type: WATER
+    count: 1
+  effects:
+  - text: Discard up to 3 Energy cards from your hand. This attack does 60 damage
+      to 1 of your opponent’s Pokémon for each Energy card you discarded in this way.
+      (Don’t apply Weakness and Resistance for Benched Pokémon.)
+    type: DAMAGE
+    damage_value: 60
+- id: numbing_hold
+  name: Numbing Hold
+  cost:
+  - type: WATER
+    count: 2
+  effects:
+  - text: During your opponent’s next turn, the Defending Pokémon can’t retreat.
+    type: RESTRICTION
+  base_damage: 120
+  damage_text: '120'
+effects:
+- text: As long as this Pokémon is on your Bench, prevent all damage done to this
+    Pokémon by attacks (both yours and your opponent’s).
+  type: PREVENT
+  name: Tera

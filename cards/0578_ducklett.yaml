@@ -1,0 +1,35 @@
+id: 578
+name: Ducklett
+expansion: WHT
+collection_no: '25'
+stage: BASIC
+category: Basic Pokémon
+hp: 70
+type: WATER
+weakness:
+- LIGHTNING
+resistance:
+- FIGHTING
+retreat: 1
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: firefighting
+  name: Firefighting
+  cost:
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: Discard a {R} Energy from your opponent’s Active Pokémon.
+    type: DISCARD
+- id: wing_attack
+  name: Wing Attack
+  cost:
+  - type: COLORLESS
+    count: 2
+  effects: []
+  base_damage: 20
+  damage_text: '20'

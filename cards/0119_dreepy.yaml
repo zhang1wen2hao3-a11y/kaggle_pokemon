@@ -1,0 +1,35 @@
+id: 119
+name: Dreepy
+expansion: TWM
+collection_no: '128'
+stage: BASIC
+category: Basic Pokémon
+hp: 70
+type: DRAGON
+weakness: null
+resistance: null
+retreat: 1
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: petty_grudge
+  name: Petty Grudge
+  cost:
+  - type: PSYCHIC
+    count: 1
+  effects: []
+  base_damage: 10
+  damage_text: '10'
+- id: bite
+  name: Bite
+  cost:
+  - type: FIRE
+    count: 1
+  - type: PSYCHIC
+    count: 1
+  effects: []
+  base_damage: 40
+  damage_text: '40'

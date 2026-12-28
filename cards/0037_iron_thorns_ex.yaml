@@ -1,0 +1,38 @@
+id: 37
+name: Iron Thorns ex
+expansion: TWM
+collection_no: '77'
+stage: BASIC
+category: Basic Pokémon
+hp: 230
+type: LIGHTNING
+weakness:
+- FIGHTING
+resistance: null
+retreat: 4
+previous_stage: null
+species: null
+rule: Pokémon ex
+rule_box: Pokémon ex
+category_tag: Future
+attacks:
+- id: volt_cyclone
+  name: Volt Cyclone
+  cost:
+  - type: LIGHTNING
+    count: 1
+  - type: COLORLESS
+    count: 2
+  effects:
+  - text: Move an Energy from this Pokémon to 1 of your Benched Pokémon.
+    type: MOVE
+  base_damage: 140
+  damage_text: '140'
+abilities:
+- id: initialization
+  name: Initialization
+  effects:
+  - text: As long as this Pokémon is in the Active Spot, Pokémon with a Rule Box in
+      play (both yours and your opponent’s) have no Abilities, except for Future Pokémon.
+      (Pokémon {ex}, Pokémon {V}, etc. have Rule Boxes.)
+    type: RESTRICTION

@@ -1,0 +1,47 @@
+id: 39
+name: Enamorus
+expansion: TWM
+collection_no: '93'
+stage: BASIC
+category: Basic Pokémon
+hp: 120
+type: PSYCHIC
+weakness:
+- METAL
+resistance: null
+retreat: 1
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: heart_sign
+  name: Heart Sign
+  cost:
+  - type: COLORLESS
+    count: 1
+  effects: []
+  base_damage: 30
+  damage_text: '30'
+- id: love_resonance
+  name: Love Resonance
+  cost:
+  - type: PSYCHIC
+    count: 1
+  - type: COLORLESS
+    count: 2
+  effects:
+  - type: CONDITIONAL
+    text: If any of your Pokémon in play are the same type as any of your opponent’s
+      Pokémon in play, this attack does 120 more damage.
+    condition:
+      type: TEXT
+      text: any of your Pokémon in play are the same type as any of your opponent’s
+        Pokémon in play
+    then:
+    - text: this attack does 120 more damage.
+      type: DAMAGE
+    else: []
+  base_damage: 80
+  damage_text: '80'

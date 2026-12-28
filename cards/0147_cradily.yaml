@@ -1,0 +1,39 @@
+id: 147
+name: Cradily
+expansion: SCR
+collection_no: '6'
+stage: STAGE_2
+category: Stage 2 Pokémon
+hp: 150
+type: GRASS
+weakness:
+- FIRE
+resistance: null
+retreat: 3
+previous_stage: Lileep
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: miasma_wind
+  name: Miasma Wind
+  cost:
+  - type: GRASS
+    count: 1
+  effects:
+  - text: This attack does 100 damage for each Special Condition affecting your opponent’s
+      Active Pokémon.
+    type: DAMAGE
+    damage_value: 100
+  base_damage: 100
+  damage_modifier: ×
+  damage_text: 100×
+abilities:
+- id: selective_slime
+  name: Selective Slime
+  effects:
+  - text: Once during your turn, you may flip a coin. If heads, choose Burned, Confused,
+      or Poisoned. Your opponent’s Active Pokémon is now affected by that Special
+      Condition.
+    type: COIN_FLIP

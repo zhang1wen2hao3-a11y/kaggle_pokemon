@@ -1,0 +1,39 @@
+id: 404
+name: Arboliva ex
+expansion: DRI
+collection_no: '23'
+stage: STAGE_2
+category: Stage 2 Pokémon
+hp: 310
+type: GRASS
+weakness:
+- FIRE
+resistance: null
+retreat: 2
+previous_stage: Dolliv
+species: null
+rule: Pokémon ex
+rule_box: Pokémon ex
+category_tag: null
+attacks:
+- id: oil_salvo
+  name: Oil Salvo
+  cost:
+  - type: GRASS
+    count: 1
+  effects:
+  - text: Choose 1 of your opponent’s Pokémon 6 times. (You can choose the same Pokémon
+      more than once.) For each time you chose a Pokémon, do 20 damage to it. This
+      damage isn’t affected by Weakness or Resistance.
+    type: DAMAGE
+    damage_value: 20
+- id: aroma_shot
+  name: Aroma Shot
+  cost:
+  - type: COLORLESS
+    count: 3
+  effects:
+  - text: This Pokémon recovers from all Special Conditions.
+    type: MODIFIER
+  base_damage: 160
+  damage_text: '160'

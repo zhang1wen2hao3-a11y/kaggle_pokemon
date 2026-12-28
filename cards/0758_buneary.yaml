@@ -1,0 +1,35 @@
+id: 758
+name: Buneary
+expansion: MEG
+collection_no: '107'
+stage: BASIC
+category: Basic Pokémon
+hp: 70
+type: COLORLESS
+weakness:
+- FIGHTING
+resistance: null
+retreat: 1
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: charm
+  name: Charm
+  cost:
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: During your opponent’s next turn, attacks used by the Defending Pokémon
+      do 20 less damage (before applying Weakness and Resistance).
+    type: DAMAGE
+- id: skip
+  name: Skip
+  cost:
+  - type: COLORLESS
+    count: 1
+  effects: []
+  base_damage: 10
+  damage_text: '10'

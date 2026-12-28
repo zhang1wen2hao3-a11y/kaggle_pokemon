@@ -1,0 +1,28 @@
+id: 556
+name: Cinccino
+expansion: BLK
+collection_no: '76'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 100
+type: COLORLESS
+weakness:
+- FIGHTING
+resistance: null
+retreat: 1
+previous_stage: Minccino
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: do_the_wave
+  name: Do the Wave
+  cost:
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: This attack does 20 more damage for each of your Benched Pokémon.
+    type: DAMAGE
+  base_damage: 20
+  damage_text: '20'

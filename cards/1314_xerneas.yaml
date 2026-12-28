@@ -1,0 +1,30 @@
+id: 1314
+name: Xerneas
+expansion: CRI
+collection_no: '42'
+stage: BASIC
+category: Basic Pokémon
+hp: 130
+type: PSYCHIC
+weakness:
+- METAL
+resistance: null
+retreat: 2
+previous_stage: null
+species: Life
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: geo_storm
+  name: Geo Storm
+  cost:
+  - type: PSYCHIC
+    count: 3
+  effects:
+  - text: This attack does 30 damage for each {P} Energy attached to all of your Pokémon.
+    type: DAMAGE
+    damage_value: 30
+  base_damage: 30
+  damage_modifier: ×
+  damage_text: 30×

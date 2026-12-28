@@ -1,0 +1,32 @@
+id: 978
+name: Passimian
+expansion: SSP
+collection_no: '111'
+stage: BASIC
+category: Basic Pokémon
+hp: 110
+type: FIGHTING
+weakness:
+- PSYCHIC
+resistance: null
+retreat: 1
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: coordinated_throwing
+  name: Coordinated Throwing
+  cost:
+  - type: FIGHTING
+    count: 1
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: This attack does 20 damage for each of your Basic Pokémon in play.
+    type: DAMAGE
+    damage_value: 20
+  base_damage: 20
+  damage_modifier: ×
+  damage_text: 20×

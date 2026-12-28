@@ -1,0 +1,35 @@
+id: 72
+name: Sawsbuck
+expansion: TEF
+collection_no: '17'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 130
+type: GRASS
+weakness:
+- FIRE
+resistance: null
+retreat: 2
+previous_stage: Deerling
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: superpowered_horns
+  name: Superpowered Horns
+  cost:
+  - type: GRASS
+    count: 1
+  - type: COLORLESS
+    count: 2
+  effects: []
+  base_damage: 110
+  damage_text: '110'
+abilities:
+- id: changing_seasons
+  name: Changing Seasons
+  effects:
+  - text: Once during your turn, you may search your deck for a Stadium card, reveal
+      it, and put it into your hand. Then, shuffle your deck.
+    type: SEARCH

@@ -1,0 +1,27 @@
+id: 814
+name: Cottonee
+expansion: PROMO
+collection_no: '18'
+stage: BASIC
+category: Basic Pokémon
+hp: 60
+type: PSYCHIC
+weakness:
+- METAL
+resistance: null
+retreat: 1
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: collect
+  name: Collect
+  cost:
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: Draw a card.
+    type: DRAW
+    draw_count: 1

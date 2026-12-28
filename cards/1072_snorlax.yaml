@@ -1,0 +1,38 @@
+id: 1072
+name: Snorlax
+expansion: POR
+collection_no: '63'
+stage: BASIC
+category: Basic Pokémon
+hp: 160
+type: COLORLESS
+weakness:
+- FIGHTING
+resistance: null
+retreat: 4
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: gormandizer
+  name: Gormandizer
+  cost:
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: Flip a coin until you get tails. Search your deck for an amount of Basic
+      Energy up to the number of heads and attach it to this Pokémon. Then, shuffle
+      your deck.
+    type: COIN_FLIP
+- id: collapse
+  name: Collapse
+  cost:
+  - type: COLORLESS
+    count: 4
+  effects:
+  - text: This Pokémon is now Asleep.
+    type: STATUS
+  base_damage: 160
+  damage_text: '160'

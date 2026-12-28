@@ -1,0 +1,46 @@
+id: 1027
+name: Turtonator
+expansion: POR
+collection_no: '17'
+stage: BASIC
+category: Basic Pokémon
+hp: 120
+type: FIRE
+weakness:
+- WATER
+resistance: null
+retreat: 2
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: heat_breath
+  name: Heat Breath
+  cost:
+  - type: FIRE
+    count: 2
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: Flip a coin. If heads, this attack does 80 more damage.
+    type: COIN_FLIP
+  base_damage: 80
+  damage_text: '80'
+abilities:
+- id: shell_spikes
+  name: Shell Spikes
+  effects:
+  - type: CONDITIONAL
+    text: If this Pokémon is in the Active Spot and is damaged by an attack from your
+      opponent’s Pokémon (even if this Pokémon is Knocked Out), discard an Energy
+      from the Attacking Pokémon.
+    condition:
+      type: TEXT
+      text: this Pokémon is in the Active Spot and is damaged by an attack from your
+        opponent’s Pokémon (even if this Pokémon is Knocked Out)
+    then:
+    - text: discard an Energy from the Attacking Pokémon.
+      type: DISCARD
+    else: []

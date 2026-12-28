@@ -1,0 +1,44 @@
+id: 1022
+name: Decidueye ex
+expansion: POR
+collection_no: '12'
+stage: STAGE_2
+category: Stage 2 Pokémon
+hp: 320
+type: GRASS
+weakness:
+- FIRE
+resistance: null
+retreat: 2
+previous_stage: Dartrix
+species: null
+rule: Pokémon ex
+rule_box: Pokémon ex
+category_tag: null
+attacks:
+- id: crushing_arrow
+  name: Crushing Arrow
+  cost:
+  - type: GRASS
+    count: 1
+  - type: COLORLESS
+    count: 3
+  effects:
+  - text: Discard an Energy from your opponent’s Active Pokémon.
+    type: DISCARD
+  base_damage: 240
+  damage_text: '240'
+abilities:
+- id: sniper_s_eye
+  name: Sniper’s Eye
+  effects:
+  - type: CONDITIONAL
+    text: If your opponent has exactly 4 cards in their hand, ignore all {C} Energy
+      in the costs of attacks used by this Pokémon.
+    condition:
+      type: TEXT
+      text: your opponent has exactly 4 cards in their hand
+    then:
+    - text: ignore all {C} Energy in the costs of attacks used by this Pokémon.
+      type: TEXT
+    else: []

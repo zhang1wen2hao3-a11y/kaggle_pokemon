@@ -1,0 +1,19 @@
+id: 1095
+name: Dangerous Laser
+expansion: SFA
+collection_no: '58'
+stage: ITEM
+category: Item
+hp: null
+type: null
+weakness: null
+resistance: null
+retreat: null
+previous_stage: null
+species: null
+rule: ACE SPEC
+rule_box: ACE SPEC
+category_tag: null
+effects:
+- text: Your opponent’s Active Pokémon is now Burned and Confused.
+  type: STATUS

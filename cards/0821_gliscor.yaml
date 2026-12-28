@@ -1,0 +1,29 @@
+id: 821
+name: Gliscor
+expansion: PFL
+collection_no: '50'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 120
+type: FIGHTING
+weakness:
+- GRASS
+resistance: null
+retreat: 1
+previous_stage: Gligar
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: poison_ring
+  name: Poison Ring
+  cost:
+  - type: FIGHTING
+    count: 1
+  effects:
+  - text: Your opponent’s Active Pokémon is now Poisoned. During your opponent’s next
+      turn, that Pokémon can’t retreat.
+    type: STATUS
+  base_damage: 50
+  damage_text: '50'

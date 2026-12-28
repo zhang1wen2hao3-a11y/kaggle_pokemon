@@ -1,0 +1,38 @@
+id: 613
+name: Garbodor
+expansion: WHT
+collection_no: '60'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 140
+type: DARKNESS
+weakness:
+- FIGHTING
+resistance: null
+retreat: 3
+previous_stage: Trubbish
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: suffocating_gas
+  name: Suffocating Gas
+  cost:
+  - type: DARKNESS
+    count: 1
+  effects: []
+  base_damage: 40
+  damage_text: '40'
+- id: gunk_shot
+  name: Gunk Shot
+  cost:
+  - type: DARKNESS
+    count: 2
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: Your opponent’s Active Pokémon is now Poisoned.
+    type: STATUS
+  base_damage: 120
+  damage_text: '120'

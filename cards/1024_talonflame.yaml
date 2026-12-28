@@ -1,0 +1,34 @@
+id: 1024
+name: Talonflame
+expansion: POR
+collection_no: '14'
+stage: STAGE_2
+category: Stage 2 Pokémon
+hp: 150
+type: FIRE
+weakness:
+- LIGHTNING
+resistance:
+- FIGHTING
+retreat: 1
+previous_stage: Fletchinder
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: fire_wing
+  name: Fire Wing
+  cost:
+  - type: FIRE
+    count: 2
+  effects: []
+  base_damage: 110
+  damage_text: '110'
+abilities:
+- id: sky_hunt
+  name: Sky Hunt
+  effects:
+  - text: Once during your turn, you may use this Ability. Flip a coin. If heads,
+      discard a random card from your opponent’s hand.
+    type: COIN_FLIP

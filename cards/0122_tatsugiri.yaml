@@ -1,0 +1,35 @@
+id: 122
+name: Tatsugiri
+expansion: TWM
+collection_no: '131'
+stage: BASIC
+category: Basic Pokémon
+hp: 70
+type: DRAGON
+weakness: null
+resistance: null
+retreat: 1
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: surf
+  name: Surf
+  cost:
+  - type: FIRE
+    count: 1
+  - type: WATER
+    count: 1
+  effects: []
+  base_damage: 50
+  damage_text: '50'
+abilities:
+- id: attract_customers
+  name: Attract Customers
+  effects:
+  - text: Once during your turn, if this Pokémon is in the Active Spot, you may look
+      at the top 6 cards of your deck, reveal a Supporter card you find there, and
+      put it into your hand. Shuffle the other cards back into your deck.
+    type: SHUFFLE

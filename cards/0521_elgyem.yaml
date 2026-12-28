@@ -1,0 +1,35 @@
+id: 521
+name: Elgyem
+expansion: BLK
+collection_no: '40'
+stage: BASIC
+category: Basic Pokémon
+hp: 60
+type: PSYCHIC
+weakness:
+- DARKNESS
+resistance:
+- FIGHTING
+retreat: 1
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: slight_shift
+  name: Slight Shift
+  cost:
+  - type: PSYCHIC
+    count: 1
+  effects:
+  - text: Move an Energy from 1 of your opponent’s Pokémon to another of their Pokémon.
+    type: MOVE
+- id: beam
+  name: Beam
+  cost:
+  - type: COLORLESS
+    count: 3
+  effects: []
+  base_damage: 40
+  damage_text: '40'

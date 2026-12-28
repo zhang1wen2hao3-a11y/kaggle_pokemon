@@ -1,0 +1,41 @@
+id: 1303
+name: Deoxys
+expansion: CRI
+collection_no: '31'
+stage: BASIC
+category: Basic Pokémon
+hp: 110
+type: PSYCHIC
+weakness:
+- DARKNESS
+resistance:
+- FIGHTING
+retreat: 1
+previous_stage: null
+species: DNA
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: genome_charge
+  name: Genome Charge
+  cost:
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: Search your deck for up to 2 Basic {P} Energy cards and attach them to this
+      Pokémon. Then, shuffle your deck.
+    type: SEARCH
+- id: psychic
+  name: Psychic
+  cost:
+  - type: PSYCHIC
+    count: 2
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: This attack does 20 more damage for each Energy attached to your opponent’s
+      Active Pokémon.
+    type: DAMAGE
+  base_damage: 80
+  damage_text: '80'

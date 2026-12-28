@@ -1,0 +1,28 @@
+id: 846
+name: Zigzagoon
+expansion: PFL
+collection_no: '81'
+stage: BASIC
+category: Basic Pokémon
+hp: 70
+type: COLORLESS
+weakness:
+- FIGHTING
+resistance: null
+retreat: 1
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: surprise_attack
+  name: Surprise Attack
+  cost:
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: Flip a coin. If tails, this attack does nothing.
+    type: COIN_FLIP
+  base_damage: 30
+  damage_text: '30'

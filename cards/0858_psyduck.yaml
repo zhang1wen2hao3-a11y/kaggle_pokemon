@@ -1,0 +1,33 @@
+id: 858
+name: Psyduck
+expansion: ASC
+collection_no: '39'
+stage: BASIC
+category: Basic Pokémon
+hp: 70
+type: WATER
+weakness:
+- LIGHTNING
+resistance: null
+retreat: 1
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: ram
+  name: Ram
+  cost:
+  - type: COLORLESS
+    count: 2
+  effects: []
+  base_damage: 20
+  damage_text: '20'
+abilities:
+- id: damp
+  name: Damp
+  effects:
+  - text: Pokémon in play (both yours and your opponent’s) lose any Ability that requires
+      the Pokémon using it to Knock Out itself.
+    type: KNOCKOUT

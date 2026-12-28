@@ -1,0 +1,41 @@
+id: 889
+name: Coalossal
+expansion: ASC
+collection_no: '120'
+stage: STAGE_2
+category: Stage 2 Pokémon
+hp: 180
+type: FIGHTING
+weakness:
+- GRASS
+resistance: null
+retreat: 4
+previous_stage: Carkol
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: tar_cannon
+  name: Tar Cannon
+  cost:
+  - type: FIGHTING
+    count: 1
+  effects:
+  - text: This attack does 140 damage to 1 of your opponent’s Pokémon. If you don’t
+      have 10 or more Basic {F} Energy cards in your discard pile, this attack does
+      nothing. (Don’t apply Weakness and Resistance for Benched Pokémon.)
+    type: DAMAGE
+    damage_value: 140
+- id: bulky_bump
+  name: Bulky Bump
+  cost:
+  - type: FIGHTING
+    count: 1
+  - type: COLORLESS
+    count: 3
+  effects:
+  - text: Discard 3 Energy from this Pokémon.
+    type: DISCARD
+  base_damage: 220
+  damage_text: '220'

@@ -1,0 +1,47 @@
+id: 27
+name: Iron Leaves
+expansion: TWM
+collection_no: '19'
+stage: BASIC
+category: Basic Pokémon
+hp: 120
+type: GRASS
+weakness:
+- FIRE
+resistance: null
+retreat: 1
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: Future
+attacks:
+- id: recovery_net
+  name: Recovery Net
+  cost:
+  - type: GRASS
+    count: 1
+  effects:
+  - text: Put up to 2 Pokémon from your discard pile into your hand.
+    type: DISCARD
+- id: avenging_edge
+  name: Avenging Edge
+  cost:
+  - type: GRASS
+    count: 1
+  - type: COLORLESS
+    count: 2
+  effects:
+  - type: CONDITIONAL
+    text: If any of your Pokémon were Knocked Out by damage from an attack during
+      your opponent’s last turn, this attack does 60 more damage.
+    condition:
+      type: TEXT
+      text: any of your Pokémon were Knocked Out by damage from an attack during your
+        opponent’s last turn
+    then:
+    - text: this attack does 60 more damage.
+      type: DAMAGE
+    else: []
+  base_damage: 100
+  damage_text: '100'

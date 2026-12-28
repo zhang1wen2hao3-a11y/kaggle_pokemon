@@ -1,0 +1,37 @@
+id: 129
+name: Decidueye
+expansion: SFA
+collection_no: '5'
+stage: STAGE_2
+category: Stage 2 Pokémon
+hp: 150
+type: GRASS
+weakness:
+- FIRE
+resistance: null
+retreat: 2
+previous_stage: Dartrix
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: stock_up_on_feathers
+  name: Stock Up on Feathers
+  cost:
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: Draw cards until you have 7 cards in your hand.
+    type: DRAW
+- id: power_shot
+  name: Power Shot
+  cost:
+  - type: GRASS
+    count: 1
+  effects:
+  - text: Discard a Basic {G} Energy card from your hand. If you can’t, this attack
+      does nothing.
+    type: DISCARD
+  base_damage: 170
+  damage_text: '170'

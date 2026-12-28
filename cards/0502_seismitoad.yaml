@@ -1,0 +1,41 @@
+id: 502
+name: Seismitoad
+expansion: BLK
+collection_no: '21'
+stage: STAGE_2
+category: Stage 2 Pokémon
+hp: 170
+type: WATER
+weakness:
+- LIGHTNING
+resistance: null
+retreat: 3
+previous_stage: Palpitoad
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: round
+  name: Round
+  cost:
+  - type: COLORLESS
+    count: 3
+  effects:
+  - text: This attack does 70 damage for each of your Pokémon in play that has the
+      Round attack.
+    type: DAMAGE
+    damage_value: 70
+  base_damage: 70
+  damage_modifier: ×
+  damage_text: 70×
+- id: hyper_voice
+  name: Hyper Voice
+  cost:
+  - type: WATER
+    count: 1
+  - type: COLORLESS
+    count: 3
+  effects: []
+  base_damage: 160
+  damage_text: '160'

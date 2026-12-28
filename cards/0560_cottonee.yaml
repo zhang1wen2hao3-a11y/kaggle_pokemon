@@ -1,0 +1,29 @@
+id: 560
+name: Cottonee
+expansion: WHT
+collection_no: '4'
+stage: BASIC
+category: Basic Pokémon
+hp: 60
+type: GRASS
+weakness:
+- FIRE
+resistance: null
+retreat: 1
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: absorb
+  name: Absorb
+  cost:
+  - type: GRASS
+    count: 1
+  effects:
+  - text: Heal 10 damage from this Pokémon.
+    type: HEAL
+    heal_count: 10
+  base_damage: 10
+  damage_text: '10'

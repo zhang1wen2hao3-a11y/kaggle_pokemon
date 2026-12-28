@@ -1,0 +1,28 @@
+id: 586
+name: Joltik
+expansion: WHT
+collection_no: '33'
+stage: BASIC
+category: Basic Pokémon
+hp: 40
+type: LIGHTNING
+weakness:
+- FIGHTING
+resistance: null
+retreat: 1
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: surprise_attack
+  name: Surprise Attack
+  cost:
+  - type: LIGHTNING
+    count: 1
+  effects:
+  - text: Flip a coin. If tails, this attack does nothing.
+    type: COIN_FLIP
+  base_damage: 30
+  damage_text: '30'

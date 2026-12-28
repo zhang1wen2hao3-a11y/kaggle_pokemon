@@ -1,0 +1,29 @@
+id: 951
+name: Voltorb ex
+expansion: ASC
+collection_no: '58'
+stage: BASIC
+category: Basic Pokémon
+hp: 170
+type: LIGHTNING
+weakness:
+- FIGHTING
+resistance: null
+retreat: 1
+previous_stage: null
+species: null
+rule: Pokémon ex
+rule_box: Pokémon ex
+category_tag: null
+attacks:
+- id: hundred_hitting_ball
+  name: Hundred-Hitting Ball
+  cost:
+  - type: COLORLESS
+    count: 3
+  effects:
+  - text: Flip a coin until you get tails. This attack does 100 more damage for each
+      heads.
+    type: COIN_FLIP
+  base_damage: 100
+  damage_text: '100'

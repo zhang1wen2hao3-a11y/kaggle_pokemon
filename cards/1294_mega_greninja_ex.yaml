@@ -1,0 +1,38 @@
+id: 1294
+name: Mega Greninja ex
+expansion: CRI
+collection_no: '22'
+stage: STAGE_2
+category: Stage 2 Pokémon
+hp: 350
+type: WATER
+weakness:
+- LIGHTNING
+resistance: null
+retreat: 1
+previous_stage: Frogadier
+species: null
+rule: Mega Pokémon ex
+rule_box: Mega Pokémon ex
+category_tag: null
+attacks:
+- id: ninja_spinner
+  name: Ninja Spinner
+  cost:
+  - type: WATER
+    count: 2
+  effects:
+  - text: You may put a {W} Energy attached to this Pokémon into your hand and have
+      this attack do 80 more damage.
+    type: DAMAGE
+  base_damage: 120
+  damage_text: '120'
+abilities:
+- id: mortal_shuriken
+  name: Mortal Shuriken
+  effects:
+  - text: Once during your turn, if this Pokémon is in the Active Spot, you may discard
+      a Basic {W} Energy card from your hand in order to use this Ability. Place 6
+      damage counters on 1 of your opponent’s Pokémon.
+    type: DAMAGE
+    damage_value: 6

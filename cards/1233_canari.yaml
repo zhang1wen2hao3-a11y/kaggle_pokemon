@@ -1,0 +1,22 @@
+id: 1233
+name: Canari
+expansion: ASC
+collection_no: '185'
+stage: SUPPORTER
+category: Supporter
+hp: null
+type: null
+weakness: null
+resistance: null
+retreat: null
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+effects:
+- text: You can use this card only if you discard another card from your hand.
+  type: DISCARD
+- text: Search your deck for up to 4 {L} Pokémon, reveal them, and put them into your
+    hand. Then, shuffle your deck.
+  type: SEARCH

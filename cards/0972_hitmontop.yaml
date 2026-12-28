@@ -1,0 +1,37 @@
+id: 972
+name: Hitmontop
+expansion: ASC
+collection_no: '102'
+stage: BASIC
+category: Basic Pokémon
+hp: 100
+type: FIGHTING
+weakness:
+- PSYCHIC
+resistance: null
+retreat: 1
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: spin_and_draw
+  name: Spin and Draw
+  cost:
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: Shuffle your hand into your deck. Then, draw 6 cards.
+    type: DRAW
+    draw_count: 6
+- id: low_kick
+  name: Low Kick
+  cost:
+  - type: FIGHTING
+    count: 1
+  - type: COLORLESS
+    count: 1
+  effects: []
+  base_damage: 50
+  damage_text: '50'

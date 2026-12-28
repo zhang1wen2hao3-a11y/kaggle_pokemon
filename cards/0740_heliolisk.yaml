@@ -1,0 +1,38 @@
+id: 740
+name: Heliolisk
+expansion: MEG
+collection_no: '53'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 120
+type: LIGHTNING
+weakness:
+- FIGHTING
+resistance: null
+retreat: 1
+previous_stage: Helioptile
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: dazzle_blast
+  name: Dazzle Blast
+  cost:
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: Your opponent’s Active Pokémon is now Confused.
+    type: STATUS
+  base_damage: 20
+  damage_text: '20'
+- id: head_bolt
+  name: Head Bolt
+  cost:
+  - type: LIGHTNING
+    count: 1
+  - type: COLORLESS
+    count: 1
+  effects: []
+  base_damage: 70
+  damage_text: '70'

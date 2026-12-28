@@ -1,0 +1,50 @@
+id: 540
+name: Krookodile
+expansion: BLK
+collection_no: '59'
+stage: STAGE_2
+category: Stage 2 Pokémon
+hp: 170
+type: DARKNESS
+weakness:
+- GRASS
+resistance: null
+retreat: 3
+previous_stage: Krokorok
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: tighten_up
+  name: Tighten Up
+  cost:
+  - type: DARKNESS
+    count: 1
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: Your opponent discards 2 cards from their hand.
+    type: DISCARD
+  base_damage: 60
+  damage_text: '60'
+- id: cursed_slug
+  name: Cursed Slug
+  cost:
+  - type: DARKNESS
+    count: 2
+  - type: COLORLESS
+    count: 1
+  effects:
+  - type: CONDITIONAL
+    text: If your opponent has 3 or fewer cards in their hand, this attack does 120
+      more damage.
+    condition:
+      type: TEXT
+      text: your opponent has 3 or fewer cards in their hand
+    then:
+    - text: this attack does 120 more damage.
+      type: DAMAGE
+    else: []
+  base_damage: 120
+  damage_text: '120'

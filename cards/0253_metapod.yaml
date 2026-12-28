@@ -1,0 +1,27 @@
+id: 253
+name: Metapod
+expansion: JTG
+collection_no: '2'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 90
+type: GRASS
+weakness:
+- FIRE
+resistance: null
+retreat: 3
+previous_stage: Caterpie
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: harden
+  name: Harden
+  cost:
+  - type: GRASS
+    count: 1
+  effects:
+  - text: During your opponent’s next turn, prevent all damage done to this Pokémon
+      by attacks if that damage is 60 or less.
+    type: PREVENT

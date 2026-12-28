@@ -1,0 +1,38 @@
+id: 731
+name: Eiscue
+expansion: MEG
+collection_no: '44'
+stage: BASIC
+category: Basic Pokémon
+hp: 110
+type: WATER
+weakness:
+- METAL
+resistance: null
+retreat: 1
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: freezing_headbutt
+  name: Freezing Headbutt
+  cost:
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: Flip a coin. If heads, your opponent’s Active Pokémon is now Paralyzed.
+    type: COIN_FLIP
+  base_damage: 20
+  damage_text: '20'
+- id: tackle
+  name: Tackle
+  cost:
+  - type: WATER
+    count: 1
+  - type: COLORLESS
+    count: 2
+  effects: []
+  base_damage: 90
+  damage_text: '90'

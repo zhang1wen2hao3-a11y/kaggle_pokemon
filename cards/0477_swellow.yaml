@@ -1,0 +1,36 @@
+id: 477
+name: Swellow
+expansion: DRI
+collection_no: '157'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 100
+type: COLORLESS
+weakness:
+- LIGHTNING
+resistance:
+- FIGHTING
+retreat: null
+previous_stage: Taillow
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: add_on
+  name: Add On
+  cost:
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: Draw 3 cards.
+    type: DRAW
+    draw_count: 3
+- id: speed_wing
+  name: Speed Wing
+  cost:
+  - type: COLORLESS
+    count: 2
+  effects: []
+  base_damage: 70
+  damage_text: '70'

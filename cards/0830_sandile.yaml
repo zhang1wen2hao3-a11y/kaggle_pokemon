@@ -1,0 +1,36 @@
+id: 830
+name: Sandile
+expansion: PFL
+collection_no: '64'
+stage: BASIC
+category: Basic Pokémon
+hp: 70
+type: DARKNESS
+weakness:
+- GRASS
+resistance: null
+retreat: 2
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: ram
+  name: Ram
+  cost:
+  - type: DARKNESS
+    count: 1
+  effects: []
+  base_damage: 10
+  damage_text: '10'
+- id: rear_kick
+  name: Rear Kick
+  cost:
+  - type: DARKNESS
+    count: 1
+  - type: COLORLESS
+    count: 1
+  effects: []
+  base_damage: 20
+  damage_text: '20'

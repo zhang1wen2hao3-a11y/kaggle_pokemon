@@ -1,0 +1,35 @@
+id: 403
+name: Dolliv
+expansion: DRI
+collection_no: '22'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 90
+type: GRASS
+weakness:
+- FIRE
+resistance: null
+retreat: 1
+previous_stage: Smoliv
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: nutrients
+  name: Nutrients
+  cost:
+  - type: GRASS
+    count: 1
+  effects:
+  - text: Heal 40 damage from 1 of your Pokémon.
+    type: HEAL
+    heal_count: 40
+- id: tackle
+  name: Tackle
+  cost:
+  - type: COLORLESS
+    count: 2
+  effects: []
+  base_damage: 40
+  damage_text: '40'

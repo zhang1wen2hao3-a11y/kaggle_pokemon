@@ -1,0 +1,41 @@
+id: 503
+name: Tirtouga
+expansion: BLK
+collection_no: '22'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 100
+type: WATER
+weakness:
+- LIGHTNING
+resistance: null
+retreat: 3
+previous_stage: Antique Cover Fossil
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: ancient_seaweed
+  name: Ancient Seaweed
+  cost:
+  - type: WATER
+    count: 1
+  effects:
+  - text: This attack does 30 damage for each Item card in your opponent’s discard
+      pile.
+    type: DAMAGE
+    damage_value: 30
+  base_damage: 30
+  damage_modifier: ×
+  damage_text: 30×
+- id: surf
+  name: Surf
+  cost:
+  - type: WATER
+    count: 1
+  - type: COLORLESS
+    count: 2
+  effects: []
+  base_damage: 80
+  damage_text: '80'

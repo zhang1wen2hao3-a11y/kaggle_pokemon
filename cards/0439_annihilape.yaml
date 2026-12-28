@@ -1,0 +1,44 @@
+id: 439
+name: Annihilape
+expansion: DRI
+collection_no: '92'
+stage: STAGE_2
+category: Stage 2 Pokémon
+hp: 150
+type: FIGHTING
+weakness:
+- PSYCHIC
+resistance: null
+retreat: 2
+previous_stage: Primeape
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: impact_blow
+  name: Impact Blow
+  cost:
+  - type: FIGHTING
+    count: 2
+  effects:
+  - text: During your next turn, this Pokémon can’t use Impact Blow.
+    type: RESTRICTION
+  base_damage: 160
+  damage_text: '160'
+abilities:
+- id: lose_cool
+  name: Lose Cool
+  effects:
+  - type: CONDITIONAL
+    text: If this Pokémon has 2 or more damage counters on it, attacks used by this
+      Pokémon do 120 more damage to your opponent’s Active Pokémon (before applying
+      Weakness and Resistance).
+    condition:
+      type: TEXT
+      text: this Pokémon has 2 or more damage counters on it
+    then:
+    - text: attacks used by this Pokémon do 120 more damage to your opponent’s Active
+        Pokémon (before applying Weakness and Resistance).
+      type: DAMAGE
+    else: []

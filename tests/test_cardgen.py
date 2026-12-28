@@ -135,7 +135,9 @@ class GenericAstTest(unittest.TestCase):
                 for edge in graph["edges"]
             )
         )
-        self.assertEqual(len(graph["diagnostics"]), 2)
+        # DRAW/HEAL are now known parser effect types; unknown-type
+        # diagnostics are covered by the dedicated test below.
+        self.assertEqual(len(graph["diagnostics"]), 0)
 
     def test_unresolved_ref_is_an_error(self):
         with self.assertRaises(CardGraphError):

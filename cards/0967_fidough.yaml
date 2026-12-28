@@ -1,0 +1,35 @@
+id: 967
+name: Fidough
+expansion: SCR
+collection_no: '66'
+stage: BASIC
+category: Basic Pokémon
+hp: 60
+type: PSYCHIC
+weakness:
+- METAL
+resistance: null
+retreat: 2
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: pleasant_aroma
+  name: Pleasant Aroma
+  cost:
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: Search your deck for a Basic Pokémon and put it onto your Bench. Then, shuffle
+      your deck.
+    type: SEARCH
+- id: stampede
+  name: Stampede
+  cost:
+  - type: COLORLESS
+    count: 1
+  effects: []
+  base_damage: 10
+  damage_text: '10'

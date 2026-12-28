@@ -1,0 +1,46 @@
+id: 489
+name: Amoonguss
+expansion: BLK
+collection_no: '11'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 120
+type: GRASS
+weakness:
+- FIRE
+resistance: null
+retreat: 2
+previous_stage: Foongus
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: dangerous_reaction
+  name: Dangerous Reaction
+  cost:
+  - type: COLORLESS
+    count: 1
+  effects:
+  - type: CONDITIONAL
+    text: If your opponent’s Active Pokémon is affected by a Special Condition, this
+      attack does 120 more damage.
+    condition:
+      type: TEXT
+      text: your opponent’s Active Pokémon is affected by a Special Condition
+    then:
+    - text: this attack does 120 more damage.
+      type: DAMAGE
+    else: []
+  base_damage: 30
+  damage_text: '30'
+- id: seed_bomb
+  name: Seed Bomb
+  cost:
+  - type: GRASS
+    count: 1
+  - type: COLORLESS
+    count: 1
+  effects: []
+  base_damage: 60
+  damage_text: '60'

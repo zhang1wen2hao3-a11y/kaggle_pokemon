@@ -1,0 +1,48 @@
+id: 975
+name: Stunfisk ex
+expansion: ASC
+collection_no: '114'
+stage: BASIC
+category: Basic Pokémon
+hp: 210
+type: FIGHTING
+weakness:
+- GRASS
+resistance: null
+retreat: 2
+previous_stage: null
+species: null
+rule: Pokémon ex
+rule_box: Pokémon ex
+category_tag: null
+attacks:
+- id: big_bite
+  name: Big Bite
+  cost:
+  - type: FIGHTING
+    count: 1
+  effects:
+  - text: During your opponent’s next turn, the Defending Pokémon can’t retreat.
+    type: RESTRICTION
+  base_damage: 30
+  damage_text: '30'
+- id: flopping_trap
+  name: Flopping Trap
+  cost:
+  - type: FIGHTING
+    count: 1
+  - type: COLORLESS
+    count: 2
+  effects:
+  - type: CONDITIONAL
+    text: If this Pokémon has any damage counters on it, this attack does 100 more
+      damage.
+    condition:
+      type: TEXT
+      text: this Pokémon has any damage counters on it
+    then:
+    - text: this attack does 100 more damage.
+      type: DAMAGE
+    else: []
+  base_damage: 100
+  damage_text: '100'

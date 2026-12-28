@@ -1,0 +1,21 @@
+id: 1199
+name: Lacey
+expansion: SCR
+collection_no: '139'
+stage: SUPPORTER
+category: Supporter
+hp: null
+type: null
+weakness: null
+resistance: null
+retreat: null
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+effects:
+- text: Shuffle your hand into your deck. Then, draw 4 cards. If your opponent has
+    3 or fewer Prize cards remaining, draw 8 cards instead.
+  type: DRAW
+  draw_count: 4

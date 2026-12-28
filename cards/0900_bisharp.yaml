@@ -1,0 +1,30 @@
+id: 900
+name: Bisharp
+expansion: ASC
+collection_no: '147'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 120
+type: METAL
+weakness:
+- FIRE
+resistance:
+- GRASS
+retreat: 1
+previous_stage: Pawniard
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: rapid_draw
+  name: Rapid Draw
+  cost:
+  - type: METAL
+    count: 1
+  effects:
+  - text: Draw 2 cards.
+    type: DRAW
+    draw_count: 2
+  base_damage: 50
+  damage_text: '50'

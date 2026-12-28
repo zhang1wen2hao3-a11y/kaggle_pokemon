@@ -1,0 +1,36 @@
+id: 761
+name: Bewear
+expansion: MEG
+collection_no: '112'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 130
+type: COLORLESS
+weakness:
+- FIGHTING
+resistance: null
+retreat: 3
+previous_stage: Stufful
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: knuckle_punch
+  name: Knuckle Punch
+  cost:
+  - type: COLORLESS
+    count: 2
+  effects: []
+  base_damage: 50
+  damage_text: '50'
+- id: hyper_lariat
+  name: Hyper Lariat
+  cost:
+  - type: COLORLESS
+    count: 3
+  effects:
+  - text: Flip 2 coins. If both of them are heads, this attack does 100 more damage.
+    type: COIN_FLIP
+  base_damage: 100
+  damage_text: '100'

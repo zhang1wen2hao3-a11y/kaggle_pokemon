@@ -1,0 +1,39 @@
+id: 53
+name: Marill
+expansion: TEF
+collection_no: '64'
+stage: BASIC
+category: Basic Pokémon
+hp: 70
+type: PSYCHIC
+weakness:
+- METAL
+resistance: null
+retreat: 2
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: ball_roll
+  name: Ball Roll
+  cost:
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: Flip a coin until you get tails. This attack does 10 damage for each heads.
+    type: COIN_FLIP
+  base_damage: 10
+  damage_modifier: ×
+  damage_text: 10×
+- id: magical_shot
+  name: Magical Shot
+  cost:
+  - type: PSYCHIC
+    count: 1
+  - type: COLORLESS
+    count: 2
+  effects: []
+  base_damage: 40
+  damage_text: '40'

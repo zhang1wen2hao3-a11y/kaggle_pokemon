@@ -1,0 +1,40 @@
+id: 1351
+name: Sizzlipede
+expansion: PBL
+collection_no: '9'
+stage: BASIC
+category: Basic Pokémon
+hp: 80
+type: FIRE
+weakness:
+- WATER
+resistance: null
+retreat: 2
+previous_stage: null
+species: Radiator
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: controlled_burn
+  name: Controlled Burn
+  cost:
+  - type: FIRE
+    count: 1
+  effects:
+  - text: Discard the top card of your opponent’s deck.
+    type: DISCARD
+- id: bug_out
+  name: Bug Out
+  cost:
+  - type: COLORLESS
+    count: 3
+  effects:
+  - text: Reveal the bottom 7 cards of your deck, and this attack does 50 damage for
+      each Pokémon you find there that has the Bug Out attack. Then, shuffle any revealed
+      Pokémon back into your deck. Discard the other cards.
+    type: DAMAGE
+    damage_value: 50
+  base_damage: 50
+  damage_modifier: ×
+  damage_text: 50×

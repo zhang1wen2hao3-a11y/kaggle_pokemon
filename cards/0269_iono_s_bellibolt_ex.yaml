@@ -1,0 +1,37 @@
+id: 269
+name: Iono’s Bellibolt ex
+expansion: JTG
+collection_no: '53'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 280
+type: LIGHTNING
+weakness:
+- FIGHTING
+resistance: null
+retreat: 2
+previous_stage: Iono’s Tadbulb
+species: null
+rule: Pokémon ex
+rule_box: Pokémon ex
+category_tag: Trainer's Pokémon(Iono)
+attacks:
+- id: thunderous_bolt
+  name: Thunderous Bolt
+  cost:
+  - type: LIGHTNING
+    count: 3
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: During your next turn, this Pokémon can’t use attacks.
+    type: RESTRICTION
+  base_damage: 230
+  damage_text: '230'
+abilities:
+- id: electric_streamer
+  name: Electric Streamer
+  effects:
+  - text: As often as you like during your turn, you may attach a Basic {L} Energy
+      card from your hand to 1 of your Iono’s Pokémon.
+    type: ATTACH

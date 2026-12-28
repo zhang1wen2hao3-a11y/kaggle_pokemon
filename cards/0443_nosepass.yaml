@@ -1,0 +1,34 @@
+id: 443
+name: Nosepass
+expansion: DRI
+collection_no: '97'
+stage: BASIC
+category: Basic Pokémon
+hp: 80
+type: FIGHTING
+weakness:
+- GRASS
+resistance: null
+retreat: 3
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: headbutt
+  name: Headbutt
+  cost:
+  - type: FIGHTING
+    count: 1
+  effects: []
+  base_damage: 20
+  damage_text: '20'
+- id: rock_throw
+  name: Rock Throw
+  cost:
+  - type: COLORLESS
+    count: 3
+  effects: []
+  base_damage: 40
+  damage_text: '40'

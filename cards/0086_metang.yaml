@@ -1,0 +1,38 @@
+id: 86
+name: Metang
+expansion: TEF
+collection_no: '114'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 100
+type: METAL
+weakness:
+- FIRE
+resistance:
+- GRASS
+retreat: 2
+previous_stage: Beldum
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: beam
+  name: Beam
+  cost:
+  - type: METAL
+    count: 1
+  - type: COLORLESS
+    count: 2
+  effects: []
+  base_damage: 60
+  damage_text: '60'
+abilities:
+- id: metal_maker
+  name: Metal Maker
+  effects:
+  - text: Once during your turn, you may look at the top 4 cards of your deck and
+      attach any number of Basic {M} Energy cards you find there to your Pokémon in
+      any way you like. Shuffle the other cards and put them on the bottom of your
+      deck.
+    type: ATTACH

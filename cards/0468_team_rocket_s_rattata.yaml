@@ -1,0 +1,28 @@
+id: 468
+name: Team Rocket's Rattata
+expansion: DRI
+collection_no: '147'
+stage: BASIC
+category: Basic Pokémon
+hp: 50
+type: COLORLESS
+weakness:
+- FIGHTING
+resistance: null
+retreat: 1
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: Trainer's Pokémon(Team Rocket)
+attacks:
+- id: dangerous_incisors
+  name: Dangerous Incisors
+  cost:
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: Your opponent’s Active Pokémon is now Poisoned.
+    type: STATUS
+  base_damage: 10
+  damage_text: '10'

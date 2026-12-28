@@ -1,0 +1,19 @@
+id: 1213
+name: Judge
+expansion: SVI
+collection_no: '176'
+stage: SUPPORTER
+category: Supporter
+hp: null
+type: null
+weakness: null
+resistance: null
+retreat: null
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+effects:
+- text: Each player shuffles their hand into their deck and draws 4 cards.
+  type: DRAW

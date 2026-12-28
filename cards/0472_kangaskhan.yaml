@@ -1,0 +1,37 @@
+id: 472
+name: Kangaskhan
+expansion: DRI
+collection_no: '151'
+stage: BASIC
+category: Basic Pokémon
+hp: 120
+type: COLORLESS
+weakness:
+- FIGHTING
+resistance: null
+retreat: 2
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: gentle_slap
+  name: Gentle Slap
+  cost:
+  - type: COLORLESS
+    count: 2
+  effects: []
+  base_damage: 50
+  damage_text: '50'
+- id: dizzy_punch
+  name: Dizzy Punch
+  cost:
+  - type: COLORLESS
+    count: 3
+  effects:
+  - text: Flip 2 coins. This attack does 90 damage for each heads.
+    type: COIN_FLIP
+  base_damage: 90
+  damage_modifier: ×
+  damage_text: 90×

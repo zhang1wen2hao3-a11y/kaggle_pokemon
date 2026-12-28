@@ -1,0 +1,26 @@
+id: 493
+name: Litwick
+expansion: WHT
+collection_no: '16'
+stage: BASIC
+category: Basic Pokémon
+hp: 60
+type: FIRE
+weakness:
+- WATER
+resistance: null
+retreat: 1
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: brighten_and_burn
+  name: Brighten and Burn
+  cost:
+  - type: FIRE
+    count: 1
+  effects:
+  - text: Look at the top card of your deck. You may discard that card.
+    type: DISCARD

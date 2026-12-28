@@ -1,0 +1,28 @@
+id: 792
+name: Darumaka
+expansion: PFL
+collection_no: '15'
+stage: BASIC
+category: Basic Pokémon
+hp: 80
+type: FIRE
+weakness:
+- WATER
+resistance: null
+retreat: 2
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: blaze_ball
+  name: Blaze Ball
+  cost:
+  - type: COLORLESS
+    count: 3
+  effects:
+  - text: This attack does 20 more damage for each {R} Energy attached to this Pokémon.
+    type: DAMAGE
+  base_damage: 10
+  damage_text: '10'

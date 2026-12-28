@@ -1,0 +1,37 @@
+id: 304
+name: Hop’s Snorlax
+expansion: JTG
+collection_no: '117'
+stage: BASIC
+category: Basic Pokémon
+hp: 150
+type: COLORLESS
+weakness:
+- FIGHTING
+resistance: null
+retreat: 4
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: Trainer's Pokémon(Hop)
+attacks:
+- id: dynamic_press
+  name: Dynamic Press
+  cost:
+  - type: COLORLESS
+    count: 3
+  effects:
+  - text: This Pokémon also does 80 damage to itself.
+    type: DAMAGE
+    damage_value: 80
+  base_damage: 140
+  damage_text: '140'
+abilities:
+- id: extra_helpings
+  name: Extra Helpings
+  effects:
+  - text: Attacks used by your Hop’s Pokémon do 30 more damage to your opponent’s
+      Active Pokémon (before applying Weakness and Resistance). The effect of Extra
+      Helpings doesn’t stack.
+    type: DAMAGE

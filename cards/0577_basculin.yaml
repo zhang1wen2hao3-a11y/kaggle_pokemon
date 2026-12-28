@@ -1,0 +1,45 @@
+id: 577
+name: Basculin
+expansion: WHT
+collection_no: '24'
+stage: BASIC
+category: Basic Pokémon
+hp: 90
+type: WATER
+weakness:
+- LIGHTNING
+resistance: null
+retreat: 1
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: bite
+  name: Bite
+  cost:
+  - type: COLORLESS
+    count: 1
+  effects: []
+  base_damage: 10
+  damage_text: '10'
+- id: bared_fangs
+  name: Bared Fangs
+  cost:
+  - type: WATER
+    count: 1
+  effects:
+  - type: CONDITIONAL
+    text: If your opponent’s Active Pokémon has no damage counters on it before this
+      attack does damage, this attack does nothing.
+    condition:
+      type: TEXT
+      text: your opponent’s Active Pokémon has no damage counters on it before this
+        attack does damage
+    then:
+    - text: this attack does nothing.
+      type: DAMAGE
+    else: []
+  base_damage: 50
+  damage_text: '50'

@@ -1,0 +1,37 @@
+id: 464
+name: Team Rocket's Sneasel
+expansion: DRI
+collection_no: '128'
+stage: BASIC
+category: Basic Pokémon
+hp: 80
+type: DARKNESS
+weakness:
+- GRASS
+resistance: null
+retreat: 1
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: Trainer's Pokémon(Team Rocket)
+attacks:
+- id: scratch
+  name: Scratch
+  cost:
+  - type: DARKNESS
+    count: 1
+  effects: []
+  base_damage: 20
+  damage_text: '20'
+- id: strike_the_sleeper
+  name: Strike the Sleeper
+  cost:
+  - type: DARKNESS
+    count: 2
+  effects:
+  - text: This attack does 20 damage to 1 of your opponent’s Benched Pokémon for each
+      damage counter on that Pokémon. (Don’t apply Weakness and Resistance for Benched
+      Pokémon.)
+    type: DAMAGE
+    damage_value: 20

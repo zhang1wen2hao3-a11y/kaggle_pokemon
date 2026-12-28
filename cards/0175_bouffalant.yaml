@@ -1,0 +1,36 @@
+id: 175
+name: Bouffalant
+expansion: SCR
+collection_no: '119'
+stage: BASIC
+category: Basic Pokémon
+hp: 100
+type: COLORLESS
+weakness:
+- FIGHTING
+resistance: null
+retreat: 2
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: boundless_power
+  name: Boundless Power
+  cost:
+  - type: COLORLESS
+    count: 3
+  effects:
+  - text: During your next turn, this Pokémon can’t use attacks.
+    type: RESTRICTION
+  base_damage: 130
+  damage_text: '130'
+abilities:
+- id: curly_wall
+  name: Curly Wall
+  effects:
+  - text: As long as you have at least 1 other Bouffalant in play, all of your Basic
+      {C} Pokémon take 60 less damage from attacks from your opponent’s Pokémon (after
+      applying Weakness and Resistance). The effect of Curly Wall doesn’t stack.
+    type: MODIFIER

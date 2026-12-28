@@ -1,0 +1,30 @@
+id: 597
+name: Frillish
+expansion: WHT
+collection_no: '44'
+stage: BASIC
+category: Basic Pokémon
+hp: 80
+type: PSYCHIC
+weakness:
+- DARKNESS
+resistance:
+- FIGHTING
+retreat: 3
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: oceanic_gloom
+  name: Oceanic Gloom
+  cost:
+  - type: PSYCHIC
+    count: 1
+  effects:
+  - text: During your opponent’s next turn, they can’t play any Item cards from their
+      hand.
+    type: RESTRICTION
+  base_damage: 20
+  damage_text: '20'

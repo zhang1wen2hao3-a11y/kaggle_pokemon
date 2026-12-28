@@ -1,0 +1,36 @@
+id: 916
+name: Scyther
+expansion: null
+collection_no: '1'
+stage: BASIC
+category: Basic Pokémon
+hp: 90
+type: GRASS
+weakness:
+- FIRE
+resistance: null
+retreat: 1
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: cut_up
+  name: Cut Up
+  cost:
+  - type: COLORLESS
+    count: 1
+  effects: []
+  base_damage: 10
+  damage_text: '10'
+- id: slashing_strike
+  name: Slashing Strike
+  cost:
+  - type: COLORLESS
+    count: 2
+  effects:
+  - text: During your next turn, this Pokémon can’t use Slashing Strike.
+    type: RESTRICTION
+  base_damage: 60
+  damage_text: '60'

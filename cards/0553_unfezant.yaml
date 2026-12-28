@@ -1,0 +1,39 @@
+id: 553
+name: Unfezant
+expansion: BLK
+collection_no: '73'
+stage: STAGE_2
+category: Stage 2 Pokémon
+hp: 150
+type: COLORLESS
+weakness:
+- LIGHTNING
+resistance:
+- FIGHTING
+retreat: null
+previous_stage: Tranquill
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: add_on
+  name: Add On
+  cost:
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: Draw 4 cards.
+    type: DRAW
+    draw_count: 4
+- id: swift_flight
+  name: Swift Flight
+  cost:
+  - type: COLORLESS
+    count: 2
+  effects:
+  - text: Flip a coin. If heads, during your opponent’s next turn, prevent all damage
+      from and effects of attacks done to this Pokémon.
+    type: COIN_FLIP
+  base_damage: 120
+  damage_text: '120'

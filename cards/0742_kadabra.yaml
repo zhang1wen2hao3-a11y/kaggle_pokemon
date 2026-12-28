@@ -1,0 +1,35 @@
+id: 742
+name: Kadabra
+expansion: MEG
+collection_no: '55'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 80
+type: PSYCHIC
+weakness:
+- DARKNESS
+resistance:
+- FIGHTING
+retreat: 1
+previous_stage: Abra
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: super_psy_bolt
+  name: Super Psy Bolt
+  cost:
+  - type: PSYCHIC
+    count: 1
+  effects: []
+  base_damage: 30
+  damage_text: '30'
+abilities:
+- id: psychic_draw
+  name: Psychic Draw
+  effects:
+  - text: Once during your turn, when you play this Pokémon from your hand to evolve
+      1 of your Pokémon, you may use this Ability. Draw 2 cards.
+    type: DRAW
+    draw_count: 2

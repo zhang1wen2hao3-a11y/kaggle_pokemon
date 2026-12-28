@@ -1,0 +1,36 @@
+id: 1276
+name: Carnivine
+expansion: CRI
+collection_no: '4'
+stage: BASIC
+category: Basic Pokémon
+hp: 110
+type: GRASS
+weakness:
+- FIRE
+resistance: null
+retreat: 2
+previous_stage: null
+species: Bug Catcher
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: chomp_whole
+  name: Chomp Whole
+  cost:
+  - type: COLORLESS
+    count: 3
+  effects:
+  - type: CONDITIONAL
+    text: If your opponent’s Active Pokémon has no Retreat Cost, this attack does
+      80 more damage.
+    condition:
+      type: TEXT
+      text: your opponent’s Active Pokémon has no Retreat Cost
+    then:
+    - text: this attack does 80 more damage.
+      type: DAMAGE
+    else: []
+  base_damage: 80
+  damage_text: '80'

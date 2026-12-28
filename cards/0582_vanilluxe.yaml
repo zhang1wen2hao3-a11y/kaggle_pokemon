@@ -1,0 +1,40 @@
+id: 582
+name: Vanilluxe
+expansion: WHT
+collection_no: '29'
+stage: STAGE_2
+category: Stage 2 Pokémon
+hp: 150
+type: WATER
+weakness:
+- METAL
+resistance: null
+retreat: 2
+previous_stage: Vanillish
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: ram
+  name: Ram
+  cost:
+  - type: COLORLESS
+    count: 2
+  effects: []
+  base_damage: 60
+  damage_text: '60'
+- id: double_freeze
+  name: Double Freeze
+  cost:
+  - type: WATER
+    count: 1
+  - type: COLORLESS
+    count: 2
+  effects:
+  - text: Flip 2 coins. This attack does 90 damage for each heads. If either of them
+      is heads, your opponent’s Active Pokémon is now Paralyzed.
+    type: COIN_FLIP
+  base_damage: 90
+  damage_modifier: ×
+  damage_text: 90×

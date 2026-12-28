@@ -1,0 +1,46 @@
+id: 686
+name: Crawdaunt
+expansion: MEG
+collection_no: '85'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 130
+type: DARKNESS
+weakness:
+- GRASS
+resistance: null
+retreat: 3
+previous_stage: Corphish
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: vise_grip
+  name: Vise Grip
+  cost:
+  - type: COLORLESS
+    count: 1
+  effects: []
+  base_damage: 30
+  damage_text: '30'
+- id: cutting_riposte
+  name: Cutting Riposte
+  cost:
+  - type: DARKNESS
+    count: 2
+  - type: COLORLESS
+    count: 1
+  effects:
+  - type: CONDITIONAL
+    text: If this Pokémon has any damage counters on it, this attack can be used for
+      {D}.
+    condition:
+      type: TEXT
+      text: this Pokémon has any damage counters on it
+    then:
+    - text: this attack can be used for {D}.
+      type: TEXT
+    else: []
+  base_damage: 130
+  damage_text: '130'

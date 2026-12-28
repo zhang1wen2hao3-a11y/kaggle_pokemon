@@ -1,0 +1,39 @@
+id: 880
+name: Spectrier
+expansion: ASC
+collection_no: '98'
+stage: BASIC
+category: Basic Pokémon
+hp: 120
+type: PSYCHIC
+weakness:
+- DARKNESS
+resistance:
+- FIGHTING
+retreat: 1
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: spooky_shot
+  name: Spooky Shot
+  cost:
+  - type: PSYCHIC
+    count: 1
+  effects: []
+  base_damage: 30
+  damage_text: '30'
+- id: phantasmal_barrage
+  name: Phantasmal Barrage
+  cost:
+  - type: PSYCHIC
+    count: 2
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: Discard all Energy from this Pokémon and place 12 damage counters on 1 of
+      your opponent’s Pokémon.
+    type: DAMAGE
+    damage_value: 12

@@ -1,0 +1,38 @@
+id: 816
+name: Zacian
+expansion: PFL
+collection_no: '45'
+stage: BASIC
+category: Basic Pokémon
+hp: 130
+type: PSYCHIC
+weakness:
+- METAL
+resistance: null
+retreat: 2
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: limit_break
+  name: Limit Break
+  cost:
+  - type: PSYCHIC
+    count: 1
+  - type: COLORLESS
+    count: 1
+  effects:
+  - type: CONDITIONAL
+    text: If your opponent has 3 or fewer Prize cards remaining, this attack does
+      90 more damage.
+    condition:
+      type: TEXT
+      text: your opponent has 3 or fewer Prize cards remaining
+    then:
+    - text: this attack does 90 more damage.
+      type: DAMAGE
+    else: []
+  base_damage: 50
+  damage_text: '50'

@@ -1,0 +1,35 @@
+id: 1051
+name: Binacle
+expansion: POR
+collection_no: '42'
+stage: BASIC
+category: Basic Pokémon
+hp: 80
+type: FIGHTING
+weakness:
+- GRASS
+resistance: null
+retreat: 2
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: double_draw
+  name: Double Draw
+  cost:
+  - type: FIGHTING
+    count: 1
+  effects:
+  - text: Draw 2 cards.
+    type: DRAW
+    draw_count: 2
+- id: scratch
+  name: Scratch
+  cost:
+  - type: FIGHTING
+    count: 2
+  effects: []
+  base_damage: 30
+  damage_text: '30'

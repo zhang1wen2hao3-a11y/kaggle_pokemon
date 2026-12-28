@@ -1,0 +1,38 @@
+id: 203
+name: Skeledirge
+expansion: SSP
+collection_no: '31'
+stage: STAGE_2
+category: Stage 2 Pokémon
+hp: 180
+type: FIRE
+weakness:
+- WATER
+resistance: null
+retreat: 3
+previous_stage: Crocalor
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: torcherto
+  name: Torcherto
+  cost:
+  - type: FIRE
+    count: 1
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: This attack does 20 more damage for each Benched Pokémon (both yours and
+      your opponent’s).
+    type: DAMAGE
+  base_damage: 60
+  damage_text: '60'
+abilities:
+- id: unaware
+  name: Unaware
+  effects:
+  - text: Prevent all effects of attacks used by your opponent’s Pokémon done to this
+      Pokémon. (Damage is not an effect.)
+    type: PREVENT

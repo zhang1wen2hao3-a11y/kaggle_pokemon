@@ -1,0 +1,16 @@
+id: 2
+name: Basic {R} Energy
+expansion: SVE
+collection_no: '2'
+stage: BASIC_ENERGY
+category: Basic Energy
+hp: null
+type: FIRE
+weakness: null
+resistance: null
+retreat: null
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null

@@ -1,0 +1,20 @@
+id: 1235
+name: Waitress
+expansion: ASC
+collection_no: '215'
+stage: SUPPORTER
+category: Supporter
+hp: null
+type: null
+weakness: null
+resistance: null
+retreat: null
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+effects:
+- text: Look at the top 6 cards of your deck and attach a Basic Energy card you find
+    there to 1 of your Pokémon. Shuffle the other cards back into your deck.
+  type: ATTACH

@@ -1,0 +1,26 @@
+id: 918
+name: Bayleef
+expansion: ASC
+collection_no: '9'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 100
+type: GRASS
+weakness:
+- FIRE
+resistance: null
+retreat: 2
+previous_stage: Chikorita
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: leaf_step
+  name: Leaf Step
+  cost:
+  - type: GRASS
+    count: 2
+  effects: []
+  base_damage: 60
+  damage_text: '60'

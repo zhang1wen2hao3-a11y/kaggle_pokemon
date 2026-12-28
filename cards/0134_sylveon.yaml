@@ -1,0 +1,39 @@
+id: 134
+name: Sylveon
+expansion: SFA
+collection_no: '22'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 120
+type: PSYCHIC
+weakness:
+- METAL
+resistance: null
+retreat: 1
+previous_stage: Eevee
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: mystical_return
+  name: Mystical Return
+  cost:
+  - type: PSYCHIC
+    count: 1
+  effects:
+  - text: Flip a coin. If heads, choose 1 of your opponent’s Benched Pokémon. Shuffle
+      that Pokémon and all attached cards into their deck.
+    type: COIN_FLIP
+- id: disarming_voice
+  name: Disarming Voice
+  cost:
+  - type: PSYCHIC
+    count: 1
+  - type: COLORLESS
+    count: 2
+  effects:
+  - text: Your opponent’s Active Pokémon is now Confused.
+    type: STATUS
+  base_damage: 90
+  damage_text: '90'

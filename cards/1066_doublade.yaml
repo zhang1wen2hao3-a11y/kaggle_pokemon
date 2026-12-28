@@ -1,0 +1,32 @@
+id: 1066
+name: Doublade
+expansion: POR
+collection_no: '57'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 100
+type: METAL
+weakness:
+- FIRE
+resistance:
+- GRASS
+retreat: 2
+previous_stage: Honedge
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: weaponized_swords
+  name: Weaponized Swords
+  cost:
+  - type: COLORLESS
+    count: 2
+  effects:
+  - text: Reveal any number of Honedge, Doublade, and Aegislash from your hand, and
+      this attack does 60 damage for each card you revealed in this way.
+    type: DAMAGE
+    damage_value: 60
+  base_damage: 60
+  damage_modifier: ×
+  damage_text: 60×

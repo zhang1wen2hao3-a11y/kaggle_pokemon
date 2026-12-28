@@ -1,0 +1,43 @@
+id: 525
+name: Meloetta ex
+expansion: BLK
+collection_no: '44'
+stage: BASIC
+category: Basic Pokémon
+hp: 200
+type: PSYCHIC
+weakness:
+- DARKNESS
+resistance:
+- FIGHTING
+retreat: 1
+previous_stage: null
+species: null
+rule: Pokémon ex
+rule_box: Pokémon ex
+category_tag: null
+attacks:
+- id: echoed_voice
+  name: Echoed Voice
+  cost:
+  - type: PSYCHIC
+    count: 1
+  effects:
+  - text: During your next turn, this Pokémon’s Echoed Voice attack does 80 more damage
+      (before applying Weakness and Resistance).
+    type: DAMAGE
+  base_damage: 30
+  damage_text: '30'
+abilities:
+- id: debut_performance
+  name: Debut Performance
+  effects:
+  - type: CONDITIONAL
+    text: If you go first, this Pokémon can use attacks during your first turn.
+    condition:
+      type: TEXT
+      text: you go first
+    then:
+    - text: this Pokémon can use attacks during your first turn.
+      type: TEXT
+    else: []

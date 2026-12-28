@@ -1,0 +1,35 @@
+id: 962
+name: Azumarill ex
+expansion: ASC
+collection_no: '84'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 270
+type: PSYCHIC
+weakness:
+- METAL
+resistance: null
+retreat: 2
+previous_stage: Marill
+species: null
+rule: Pokémon ex
+rule_box: Pokémon ex
+category_tag: null
+attacks:
+- id: energized_balloon
+  name: Energized Balloon
+  cost:
+  - type: COLORLESS
+    count: 3
+  effects:
+  - text: This attack does 40 more damage for each {P} Energy attached to this Pokémon.
+    type: DAMAGE
+  base_damage: 60
+  damage_text: '60'
+abilities:
+- id: bubble_gathering
+  name: Bubble Gathering
+  effects:
+  - text: As often as you like during your turn, you may use this Ability. Move an
+      Energy from 1 of your other Pokémon to this Pokémon.
+    type: MOVE

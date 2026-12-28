@@ -1,0 +1,30 @@
+id: 611
+name: Scrafty
+expansion: WHT
+collection_no: '58'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 120
+type: DARKNESS
+weakness:
+- GRASS
+resistance: null
+retreat: 2
+previous_stage: Scraggy
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: ruffians_attack
+  name: Ruffians Attack
+  cost:
+  - type: DARKNESS
+    count: 2
+  effects:
+  - text: Flip a coin for each {D} Pokémon you have in play. This attack does 60 damage
+      for each heads.
+    type: COIN_FLIP
+  base_damage: 60
+  damage_modifier: ×
+  damage_text: 60×

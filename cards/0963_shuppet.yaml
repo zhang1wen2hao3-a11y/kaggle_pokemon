@@ -1,0 +1,27 @@
+id: 963
+name: Shuppet
+expansion: ASC
+collection_no: '90'
+stage: BASIC
+category: Basic Pokémon
+hp: 60
+type: PSYCHIC
+weakness:
+- DARKNESS
+resistance:
+- FIGHTING
+retreat: 1
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: spooky_shot
+  name: Spooky Shot
+  cost:
+  - type: PSYCHIC
+    count: 1
+  effects: []
+  base_damage: 20
+  damage_text: '20'

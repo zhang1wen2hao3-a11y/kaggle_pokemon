@@ -1,0 +1,19 @@
+id: 1116
+name: Energy Switch
+expansion: SVI
+collection_no: '173'
+stage: ITEM
+category: Item
+hp: null
+type: null
+weakness: null
+resistance: null
+retreat: null
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+effects:
+- text: Move a Basic Energy from 1 of your Pokémon to another of your Pokémon.
+  type: MOVE

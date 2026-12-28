@@ -1,0 +1,30 @@
+id: 543
+name: Escavalier
+expansion: BLK
+collection_no: '60'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 130
+type: METAL
+weakness:
+- FIRE
+resistance:
+- GRASS
+retreat: 3
+previous_stage: Karrablast
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: wild_lances
+  name: Wild Lances
+  cost:
+  - type: METAL
+    count: 1
+  effects:
+  - text: This Pokémon also does 30 damage to itself.
+    type: DAMAGE
+    damage_value: 30
+  base_damage: 90
+  damage_text: '90'

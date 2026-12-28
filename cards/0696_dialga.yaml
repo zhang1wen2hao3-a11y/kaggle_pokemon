@@ -1,0 +1,40 @@
+id: 696
+name: Dialga
+expansion: MEG
+collection_no: '95'
+stage: BASIC
+category: Basic Pokémon
+hp: 140
+type: METAL
+weakness:
+- FIRE
+resistance:
+- GRASS
+retreat: 2
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: beam
+  name: Beam
+  cost:
+  - type: METAL
+    count: 1
+  effects: []
+  base_damage: 30
+  damage_text: '30'
+- id: chrono_burst
+  name: Chrono Burst
+  cost:
+  - type: METAL
+    count: 2
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: You may shuffle all Energy attached to this Pokémon into your deck and have
+      this attack do 80 more damage.
+    type: DAMAGE
+  base_damage: 80
+  damage_text: '80'

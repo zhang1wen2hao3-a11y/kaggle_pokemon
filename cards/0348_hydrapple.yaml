@@ -1,0 +1,37 @@
+id: 348
+name: Hydrapple
+expansion: DRI
+collection_no: '18'
+stage: STAGE_2
+category: Stage 2 Pokémon
+hp: 170
+type: GRASS
+weakness:
+- FIRE
+resistance: null
+retreat: 3
+previous_stage: Dipplin
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: hydra_breath
+  name: Hydra Breath
+  cost:
+  - type: GRASS
+    count: 1
+  effects:
+  - text: Discard 6 Basic {G} Energy cards from your hand, and Knock Out your opponent’s
+      Active Pokémon. If you can’t discard 6 cards in this way, this attack does nothing.
+    type: DISCARD
+- id: whip_smash
+  name: Whip Smash
+  cost:
+  - type: GRASS
+    count: 1
+  - type: COLORLESS
+    count: 2
+  effects: []
+  base_damage: 140
+  damage_text: '140'

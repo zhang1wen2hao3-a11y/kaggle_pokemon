@@ -1,0 +1,35 @@
+id: 234
+name: Terapagos
+expansion: SSP
+collection_no: '161'
+stage: BASIC
+category: Basic Pokémon
+hp: 120
+type: COLORLESS
+weakness:
+- FIGHTING
+resistance: null
+retreat: 2
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: prism_charge
+  name: Prism Charge
+  cost:
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: Search your deck for up to 3 Basic Energy cards of different types and attach
+      them to your Tera Pokémon in any way you like. Then, shuffle your deck.
+    type: SEARCH
+- id: hard_tackle
+  name: Hard Tackle
+  cost:
+  - type: COLORLESS
+    count: 3
+  effects: []
+  base_damage: 100
+  damage_text: '100'

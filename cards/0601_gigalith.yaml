@@ -1,0 +1,39 @@
+id: 601
+name: Gigalith
+expansion: WHT
+collection_no: '48'
+stage: STAGE_2
+category: Stage 2 Pokémon
+hp: 170
+type: FIGHTING
+weakness:
+- GRASS
+resistance: null
+retreat: 3
+previous_stage: Boldore
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: vengeful_cannon
+  name: Vengeful Cannon
+  cost:
+  - type: FIGHTING
+    count: 1
+  effects:
+  - text: This attack does 20 damage for each damage counter on all of your Benched
+      {F} Pokémon.
+    type: DAMAGE
+    damage_value: 20
+  base_damage: 20
+  damage_modifier: ×
+  damage_text: 20×
+- id: heavy_impact
+  name: Heavy Impact
+  cost:
+  - type: FIGHTING
+    count: 3
+  effects: []
+  base_damage: 160
+  damage_text: '160'

@@ -1,0 +1,36 @@
+id: 101
+name: Jynx
+expansion: TWM
+collection_no: '46'
+stage: BASIC
+category: Basic Pokémon
+hp: 90
+type: WATER
+weakness:
+- METAL
+resistance: null
+retreat: 1
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: inviting_kiss
+  name: Inviting Kiss
+  cost:
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: Search your deck for a Basic Pokémon and put it onto your Bench. Then, shuffle
+      your deck. If you put any Pokémon onto your Bench in this way, move an Energy
+      from this Pokémon to the new Benched Pokémon.
+    type: SEARCH
+- id: icy_snow
+  name: Icy Snow
+  cost:
+  - type: WATER
+    count: 1
+  effects: []
+  base_damage: 30
+  damage_text: '30'

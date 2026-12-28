@@ -1,0 +1,47 @@
+id: 414
+name: Team Rocket's Articuno
+expansion: DRI
+collection_no: '51'
+stage: BASIC
+category: Basic Pokémon
+hp: 120
+type: WATER
+weakness:
+- LIGHTNING
+resistance:
+- FIGHTING
+retreat: 1
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: Trainer's Pokémon(Team Rocket)
+attacks:
+- id: dark_frost
+  name: Dark Frost
+  cost:
+  - type: WATER
+    count: 1
+  - type: COLORLESS
+    count: 2
+  effects:
+  - type: CONDITIONAL
+    text: If this Pokémon has any Team Rocket’s Energy attached, this attack does
+      60 more damage.
+    condition:
+      type: TEXT
+      text: this Pokémon has any Team Rocket’s Energy attached
+    then:
+    - text: this attack does 60 more damage.
+      type: DAMAGE
+    else: []
+  base_damage: 60
+  damage_text: '60'
+abilities:
+- id: repelling_veil
+  name: Repelling Veil
+  effects:
+  - text: Prevent all effects of attacks used by your opponent’s Pokémon done to your
+      Basic Team Rocket’s Pokémon. (Existing effects are not removed. Damage is not
+      an effect.)
+    type: PREVENT

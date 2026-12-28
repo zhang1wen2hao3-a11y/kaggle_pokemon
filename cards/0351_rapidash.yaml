@@ -1,0 +1,35 @@
+id: 351
+name: Rapidash
+expansion: DRI
+collection_no: '30'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 110
+type: FIRE
+weakness:
+- WATER
+resistance: null
+retreat: 1
+previous_stage: Ponyta
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: fire_mane
+  name: Fire Mane
+  cost:
+  - type: FIRE
+    count: 1
+  - type: COLORLESS
+    count: 1
+  effects: []
+  base_damage: 60
+  damage_text: '60'
+abilities:
+- id: hurried_gait
+  name: Hurried Gait
+  effects:
+  - text: Once during your turn, you may draw a card.
+    type: DRAW
+    draw_count: 1

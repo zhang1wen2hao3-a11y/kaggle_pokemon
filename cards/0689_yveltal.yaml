@@ -1,0 +1,39 @@
+id: 689
+name: Yveltal
+expansion: MEG
+collection_no: '88'
+stage: BASIC
+category: Basic Pokémon
+hp: 110
+type: DARKNESS
+weakness:
+- LIGHTNING
+resistance:
+- FIGHTING
+retreat: null
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: clutch
+  name: Clutch
+  cost:
+  - type: DARKNESS
+    count: 1
+  effects:
+  - text: During your opponent’s next turn, the Defending Pokémon can’t retreat.
+    type: RESTRICTION
+  base_damage: 20
+  damage_text: '20'
+- id: dark_feather
+  name: Dark Feather
+  cost:
+  - type: DARKNESS
+    count: 2
+  - type: COLORLESS
+    count: 1
+  effects: []
+  base_damage: 110
+  damage_text: '110'

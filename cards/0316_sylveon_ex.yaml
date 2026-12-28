@@ -1,0 +1,50 @@
+id: 316
+name: Sylveon ex
+expansion: SSP
+collection_no: '86'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 270
+type: PSYCHIC
+weakness:
+- METAL
+resistance: null
+retreat: 2
+previous_stage: Eevee
+species: null
+rule: Pokémon ex
+rule_box: Pokémon ex
+category_tag: Tera(Stellar)
+attacks:
+- id: magical_charm
+  name: Magical Charm
+  cost:
+  - type: PSYCHIC
+    count: 1
+  - type: COLORLESS
+    count: 2
+  effects:
+  - text: During your opponent’s next turn, attacks used by the Defending Pokémon
+      do 100 less damage (before applying Weakness and Resistance).
+    type: DAMAGE
+  base_damage: 160
+  damage_text: '160'
+- id: angelite
+  name: Angelite
+  cost:
+  - type: WATER
+    count: 1
+  - type: LIGHTNING
+    count: 1
+  - type: PSYCHIC
+    count: 1
+  effects:
+  - text: Choose 2 of your opponent’s Benched Pokémon. Shuffle those Pokémon and all
+      attached cards into your opponent’s deck. If 1 of your Pokémon used Angelite
+      during your last turn, this attack can’t be used.
+    type: ATTACH
+effects:
+- text: As long as this Pokémon is on your Bench, prevent all damage done to this
+    Pokémon by attacks (both yours and your opponent’s).
+  type: PREVENT
+  name: Tera

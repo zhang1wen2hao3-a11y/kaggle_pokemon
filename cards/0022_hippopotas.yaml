@@ -1,0 +1,29 @@
+id: 22
+name: Hippopotas
+expansion: DRI
+collection_no: '105'
+stage: BASIC
+category: Basic Pokémon
+hp: 90
+type: FIGHTING
+weakness:
+- GRASS
+resistance: null
+retreat: 3
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: push_down
+  name: Push Down
+  cost:
+  - type: FIGHTING
+    count: 1
+  effects:
+  - text: Switch out your opponent’s Active Pokémon to the Bench. (Your opponent chooses
+      the new Active Pokémon.)
+    type: SWITCH
+  base_damage: 10
+  damage_text: '10'

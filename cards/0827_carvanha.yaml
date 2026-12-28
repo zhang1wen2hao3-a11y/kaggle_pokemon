@@ -1,0 +1,29 @@
+id: 827
+name: Carvanha
+expansion: PFL
+collection_no: '60'
+stage: BASIC
+category: Basic Pokémon
+hp: 70
+type: DARKNESS
+weakness:
+- GRASS
+resistance: null
+retreat: 1
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: reckless_charge
+  name: Reckless Charge
+  cost:
+  - type: DARKNESS
+    count: 1
+  effects:
+  - text: This Pokémon also does 10 damage to itself.
+    type: DAMAGE
+    damage_value: 10
+  base_damage: 30
+  damage_text: '30'

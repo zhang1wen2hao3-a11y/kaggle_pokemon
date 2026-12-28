@@ -1,0 +1,35 @@
+id: 33
+name: Froakie
+expansion: TWM
+collection_no: '56'
+stage: BASIC
+category: Basic Pokémon
+hp: 60
+type: WATER
+weakness:
+- LIGHTNING
+resistance: null
+retreat: 1
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: flock
+  name: Flock
+  cost:
+  - type: WATER
+    count: 1
+  effects:
+  - text: Search your deck for up to 2 Froakie and put them onto your Bench. Then,
+      shuffle your deck.
+    type: SEARCH
+- id: flop
+  name: Flop
+  cost:
+  - type: WATER
+    count: 1
+  effects: []
+  base_damage: 10
+  damage_text: '10'

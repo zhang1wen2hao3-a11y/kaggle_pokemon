@@ -1,0 +1,39 @@
+id: 386
+name: Cornerstone Mask Ogerpon
+expansion: DRI
+collection_no: '111'
+stage: BASIC
+category: Basic Pokémon
+hp: 110
+type: FIGHTING
+weakness:
+- GRASS
+resistance: null
+retreat: 1
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: rock_kagura
+  name: Rock Kagura
+  cost:
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: Search your deck for a Basic {F} Energy card and attach it to 1 of your
+      Pokémon. Then, shuffle your deck.
+    type: SEARCH
+- id: mountain_ramming
+  name: Mountain Ramming
+  cost:
+  - type: FIGHTING
+    count: 2
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: Discard the top card of your opponent’s deck.
+    type: DISCARD
+  base_damage: 100
+  damage_text: '100'

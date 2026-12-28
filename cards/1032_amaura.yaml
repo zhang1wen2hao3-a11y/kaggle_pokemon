@@ -1,0 +1,30 @@
+id: 1032
+name: Amaura
+expansion: POR
+collection_no: '23'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 100
+type: WATER
+weakness:
+- METAL
+resistance: null
+retreat: 3
+previous_stage: Antique Sail Fossil
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: icy_wind
+  name: Icy Wind
+  cost:
+  - type: WATER
+    count: 1
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: Your opponent’s Active Pokémon is now Asleep.
+    type: STATUS
+  base_damage: 50
+  damage_text: '50'

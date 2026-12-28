@@ -1,0 +1,38 @@
+id: 1061
+name: Drapion
+expansion: POR
+collection_no: '52'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 140
+type: DARKNESS
+weakness:
+- FIGHTING
+resistance: null
+retreat: 3
+previous_stage: Skorupi
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: wrack_down
+  name: Wrack Down
+  cost:
+  - type: DARKNESS
+    count: 2
+  effects: []
+  base_damage: 60
+  damage_text: '60'
+- id: hazardous_tail
+  name: Hazardous Tail
+  cost:
+  - type: DARKNESS
+    count: 3
+  effects:
+  - text: This Pokémon also does 70 damage to itself. Your opponent’s Active Pokémon
+      is now Paralyzed and Poisoned.
+    type: DAMAGE
+    damage_value: 70
+  base_damage: 100
+  damage_text: '100'

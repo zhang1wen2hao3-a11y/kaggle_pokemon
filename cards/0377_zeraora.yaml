@@ -1,0 +1,37 @@
+id: 377
+name: Zeraora
+expansion: DRI
+collection_no: '78'
+stage: BASIC
+category: Basic Pokémon
+hp: 100
+type: LIGHTNING
+weakness:
+- FIGHTING
+resistance: null
+retreat: 1
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: scratch
+  name: Scratch
+  cost:
+  - type: COLORLESS
+    count: 1
+  effects: []
+  base_damage: 20
+  damage_text: '20'
+- id: thunder_raid
+  name: Thunder Raid
+  cost:
+  - type: LIGHTNING
+    count: 3
+  effects:
+  - text: Discard all Energy from this Pokémon, and this attack does 210 damage to
+      1 of your opponent’s Benched Pokémon {ex}. (Don’t apply Weakness and Resistance
+      for Benched Pokémon.)
+    type: DAMAGE
+    damage_value: 210

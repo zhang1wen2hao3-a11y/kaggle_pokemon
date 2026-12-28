@@ -1,0 +1,28 @@
+id: 325
+name: Combusken
+expansion: JTG
+collection_no: '23'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 90
+type: FIRE
+weakness:
+- WATER
+resistance: null
+retreat: 2
+previous_stage: Torchic
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: slash
+  name: Slash
+  cost:
+  - type: FIRE
+    count: 1
+  - type: COLORLESS
+    count: 1
+  effects: []
+  base_damage: 50
+  damage_text: '50'

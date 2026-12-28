@@ -1,0 +1,31 @@
+id: 531
+name: Throh
+expansion: BLK
+collection_no: '50'
+stage: BASIC
+category: Basic Pokémon
+hp: 130
+type: FIGHTING
+weakness:
+- PSYCHIC
+resistance: null
+retreat: 2
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: shoulder_throw
+  name: Shoulder Throw
+  cost:
+  - type: FIGHTING
+    count: 1
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: This attack does 30 less damage for each {C} in your opponent’s Active Pokémon’s
+      Retreat Cost.
+    type: DAMAGE
+  base_damage: 120
+  damage_text: 120-

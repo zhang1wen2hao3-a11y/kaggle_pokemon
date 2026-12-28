@@ -1,0 +1,36 @@
+id: 536
+name: Whirlipede
+expansion: BLK
+collection_no: '55'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 100
+type: DARKNESS
+weakness:
+- FIGHTING
+resistance: null
+retreat: 3
+previous_stage: Venipede
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: venoshock
+  name: Venoshock
+  cost:
+  - type: COLORLESS
+    count: 1
+  effects:
+  - type: CONDITIONAL
+    text: If your opponent’s Active Pokémon is Poisoned, this attack does 60 more
+      damage.
+    condition:
+      type: TEXT
+      text: your opponent’s Active Pokémon is Poisoned
+    then:
+    - text: this attack does 60 more damage.
+      type: DAMAGE
+    else: []
+  base_damage: 30
+  damage_text: '30'

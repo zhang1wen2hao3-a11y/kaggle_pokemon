@@ -1,0 +1,34 @@
+id: 120
+name: Drakloak
+expansion: TWM
+collection_no: '129'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 90
+type: DRAGON
+weakness: null
+resistance: null
+retreat: 1
+previous_stage: Dreepy
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: dragon_headbutt
+  name: Dragon Headbutt
+  cost:
+  - type: FIRE
+    count: 1
+  - type: PSYCHIC
+    count: 1
+  effects: []
+  base_damage: 70
+  damage_text: '70'
+abilities:
+- id: recon_directive
+  name: Recon Directive
+  effects:
+  - text: Once during your turn, you may look at the top 2 cards of your deck and
+      put 1 of them into your hand. Put the other card on the bottom of your deck.
+    type: PASSIVE

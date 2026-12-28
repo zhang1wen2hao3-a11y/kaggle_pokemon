@@ -1,0 +1,30 @@
+id: 329
+name: Tapu Koko ex
+expansion: JTG
+collection_no: '51'
+stage: BASIC
+category: Basic Pokémon
+hp: 200
+type: LIGHTNING
+weakness:
+- FIGHTING
+resistance: null
+retreat: null
+previous_stage: null
+species: null
+rule: Pokémon ex
+rule_box: Pokémon ex
+category_tag: null
+attacks:
+- id: linked_lightning
+  name: Linked Lightning
+  cost:
+  - type: LIGHTNING
+    count: 1
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: This attack does 20 more damage for each of your Benched Pokémon.
+    type: DAMAGE
+  base_damage: 60
+  damage_text: '60'

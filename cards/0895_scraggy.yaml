@@ -1,0 +1,30 @@
+id: 895
+name: Scraggy
+expansion: ASC
+collection_no: '134'
+stage: BASIC
+category: Basic Pokémon
+hp: 80
+type: DARKNESS
+weakness:
+- GRASS
+resistance: null
+retreat: 2
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: knock_off
+  name: Knock Off
+  cost:
+  - type: DARKNESS
+    count: 1
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: Discard a random card from your opponent’s hand.
+    type: DISCARD
+  base_damage: 20
+  damage_text: '20'

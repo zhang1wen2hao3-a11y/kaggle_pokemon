@@ -1,0 +1,36 @@
+id: 836
+name: Bronzor
+expansion: PFL
+collection_no: '71'
+stage: BASIC
+category: Basic Pokémon
+hp: 80
+type: METAL
+weakness:
+- FIRE
+resistance:
+- GRASS
+retreat: 2
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: iron_defense
+  name: Iron Defense
+  cost:
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: Flip a coin. If heads, during your opponent’s next turn, prevent all damage
+      done to this Pokémon by attacks.
+    type: COIN_FLIP
+- id: rollout
+  name: Rollout
+  cost:
+  - type: COLORLESS
+    count: 3
+  effects: []
+  base_damage: 30
+  damage_text: '30'

@@ -1,0 +1,46 @@
+id: 226
+name: Koraidon
+expansion: SSP
+collection_no: '116'
+stage: BASIC
+category: Basic Pokémon
+hp: 130
+type: FIGHTING
+weakness:
+- PSYCHIC
+resistance: null
+retreat: 2
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: Ancient
+attacks:
+- id: unrelenting_onslaught
+  name: Unrelenting Onslaught
+  cost:
+  - type: COLORLESS
+    count: 2
+  effects:
+  - type: CONDITIONAL
+    text: If 1 of your other Ancient Pokémon used an attack during your last turn,
+      this attack does 150 more damage.
+    condition:
+      type: TEXT
+      text: 1 of your other Ancient Pokémon used an attack during your last turn
+    then:
+    - text: this attack does 150 more damage.
+      type: DAMAGE
+    else: []
+  base_damage: 30
+  damage_text: '30'
+- id: hammer_in
+  name: Hammer In
+  cost:
+  - type: FIGHTING
+    count: 2
+  - type: COLORLESS
+    count: 1
+  effects: []
+  base_damage: 110
+  damage_text: '110'

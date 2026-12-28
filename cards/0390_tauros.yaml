@@ -1,0 +1,44 @@
+id: 390
+name: Tauros
+expansion: DRI
+collection_no: '152'
+stage: BASIC
+category: Basic Pokémon
+hp: 130
+type: COLORLESS
+weakness:
+- FIGHTING
+resistance: null
+retreat: 2
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: horn_attack
+  name: Horn Attack
+  cost:
+  - type: COLORLESS
+    count: 1
+  effects: []
+  base_damage: 30
+  damage_text: '30'
+- id: clean_hit
+  name: Clean Hit
+  cost:
+  - type: COLORLESS
+    count: 2
+  effects:
+  - type: CONDITIONAL
+    text: If your opponent’s Active Pokémon is an Evolution Pokémon, this attack does
+      50 more damage.
+    condition:
+      type: TEXT
+      text: your opponent’s Active Pokémon is an Evolution Pokémon
+    then:
+    - text: this attack does 50 more damage.
+      type: DAMAGE
+    else: []
+  base_damage: 50
+  damage_text: '50'

@@ -1,0 +1,29 @@
+id: 1220
+name: Team Rocket's Proton
+expansion: DRI
+collection_no: '177'
+stage: SUPPORTER
+category: Supporter
+hp: null
+type: null
+weakness: null
+resistance: null
+retreat: null
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+effects:
+- type: CONDITIONAL
+  text: If you go first, you may use this card during your first turn.
+  condition:
+    type: TEXT
+    text: you go first
+  then:
+  - text: you may use this card during your first turn.
+    type: TEXT
+  else: []
+- text: Search your deck for up to 3 Basic Team Rocket’s Pokémon, reveal them, and
+    put them into your hand. Then, shuffle your deck.
+  type: SEARCH

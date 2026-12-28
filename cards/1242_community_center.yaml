@@ -1,0 +1,21 @@
+id: 1242
+name: Community Center
+expansion: TWM
+collection_no: '146'
+stage: STADIUM
+category: Stadium
+hp: null
+type: null
+weakness: null
+resistance: null
+retreat: null
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+effects:
+- text: Once during each player’s turn, if they played a Supporter card from their
+    hand this turn, they may heal 10 damage from each of their Pokémon.
+  type: HEAL
+  heal_count: 10

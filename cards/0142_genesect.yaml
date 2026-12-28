@@ -1,0 +1,43 @@
+id: 142
+name: Genesect
+expansion: SFA
+collection_no: '40'
+stage: BASIC
+category: Basic Pokémon
+hp: 110
+type: METAL
+weakness:
+- FIRE
+resistance:
+- GRASS
+retreat: 1
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: magnetic_blast
+  name: Magnetic Blast
+  cost:
+  - type: METAL
+    count: 1
+  - type: COLORLESS
+    count: 2
+  effects: []
+  base_damage: 100
+  damage_text: '100'
+abilities:
+- id: ace_nullifier
+  name: ACE Nullifier
+  effects:
+  - type: CONDITIONAL
+    text: If this Pokémon has a Pokémon Tool attached, your opponent can’t play any
+      {ACE SPEC} cards from their hand.
+    condition:
+      type: TEXT
+      text: this Pokémon has a Pokémon Tool attached
+    then:
+    - text: your opponent can’t play any {ACE SPEC} cards from their hand.
+      type: RESTRICTION
+    else: []

@@ -1,0 +1,22 @@
+id: 1200
+name: Kofu
+expansion: SCR
+collection_no: '138'
+stage: SUPPORTER
+category: Supporter
+hp: null
+type: null
+weakness: null
+resistance: null
+retreat: null
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+effects:
+- text: Put 2 cards from your hand on the bottom of your deck in any order. If you
+    put 2 cards on the bottom of your deck in this way, draw 4 cards. (If you can’t
+    put 2 cards from your hand on the bottom of your deck, you can’t use this card.)
+  type: DRAW
+  draw_count: 4

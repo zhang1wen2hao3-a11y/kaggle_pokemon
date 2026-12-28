@@ -1,0 +1,46 @@
+id: 1301
+name: Ampharos
+expansion: CRI
+collection_no: '29'
+stage: STAGE_2
+category: Stage 2 Pokémon
+hp: 160
+type: LIGHTNING
+weakness:
+- FIGHTING
+resistance: null
+retreat: 2
+previous_stage: Flaaffy
+species: Light
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: flashing_bolt
+  name: Flashing Bolt
+  cost:
+  - type: LIGHTNING
+    count: 1
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: During your next turn, this Pokémon can’t use Flashing Bolt.
+    type: RESTRICTION
+  base_damage: 140
+  damage_text: '140'
+abilities:
+- id: synchro_pulse
+  name: Synchro Pulse
+  effects:
+  - type: CONDITIONAL
+    text: If you have the same number of cards in your hand as your opponent, attacks
+      used by this Pokémon do 80 more damage to your opponent’s Active Pokémon (before
+      applying Weakness and Resistance).
+    condition:
+      type: TEXT
+      text: you have the same number of cards in your hand as your opponent
+    then:
+    - text: attacks used by this Pokémon do 80 more damage to your opponent’s Active
+        Pokémon (before applying Weakness and Resistance).
+      type: DAMAGE
+    else: []

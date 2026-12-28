@@ -1,0 +1,20 @@
+id: 1265
+name: Dizzying Valley
+expansion: PFL
+collection_no: '88'
+stage: STADIUM
+category: Stadium
+hp: null
+type: null
+weakness: null
+resistance: null
+retreat: null
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+effects:
+- text: Confused Pokémon (both yours and your opponent’s) don’t recover from that
+    Special Condition when they evolve or devolve.
+  type: EVOLVE

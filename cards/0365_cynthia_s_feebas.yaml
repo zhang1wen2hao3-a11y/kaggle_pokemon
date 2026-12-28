@@ -1,0 +1,29 @@
+id: 365
+name: Cynthia's Feebas
+expansion: DRI
+collection_no: '52'
+stage: BASIC
+category: Basic Pokémon
+hp: 30
+type: WATER
+weakness:
+- LIGHTNING
+resistance: null
+retreat: 1
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: Trainer's Pokémon(Cynthia)
+attacks:
+- id: undulate
+  name: Undulate
+  cost:
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: Flip a coin. If heads, during your opponent’s next turn, prevent all damage
+      from and effects of attacks done to this Pokémon.
+    type: COIN_FLIP
+  base_damage: 10
+  damage_text: '10'

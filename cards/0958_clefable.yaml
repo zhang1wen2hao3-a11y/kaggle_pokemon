@@ -1,0 +1,37 @@
+id: 958
+name: Clefable
+expansion: ASC
+collection_no: '75'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 120
+type: PSYCHIC
+weakness:
+- METAL
+resistance: null
+retreat: 2
+previous_stage: Clefairy
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: metronome
+  name: Metronome
+  cost:
+  - type: COLORLESS
+    count: 2
+  effects:
+  - text: Choose 1 of your opponent’s Active Pokémon’s attacks and use it as this
+      attack.
+    type: CHOICE
+- id: magical_shot
+  name: Magical Shot
+  cost:
+  - type: PSYCHIC
+    count: 1
+  - type: COLORLESS
+    count: 2
+  effects: []
+  base_damage: 100
+  damage_text: '100'

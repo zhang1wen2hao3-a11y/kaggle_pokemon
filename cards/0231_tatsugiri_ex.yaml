@@ -1,0 +1,48 @@
+id: 231
+name: Tatsugiri ex
+expansion: SSP
+collection_no: '142'
+stage: BASIC
+category: Basic Pokémon
+hp: 160
+type: DRAGON
+weakness: null
+resistance: null
+retreat: 1
+previous_stage: null
+species: null
+rule: Pokémon ex
+rule_box: Pokémon ex
+category_tag: Tera(Stellar)
+attacks:
+- id: surprise_pump
+  name: Surprise Pump
+  cost:
+  - type: FIRE
+    count: 1
+  - type: WATER
+    count: 1
+  effects:
+  - text: This attack’s damage isn’t affected by any effects on your opponent’s Active
+      Pokémon.
+    type: IMMUNITY
+  base_damage: 100
+  damage_text: '100'
+- id: cinnabar_lure
+  name: Cinnabar Lure
+  cost:
+  - type: FIRE
+    count: 1
+  - type: WATER
+    count: 1
+  - type: DARKNESS
+    count: 1
+  effects:
+  - text: Look at the top 10 cards of your deck. You may put any number of Pokémon
+      you find there onto your Bench. Shuffle the other cards back into your deck.
+    type: LOOK
+effects:
+- text: As long as this Pokémon is on your Bench, prevent all damage done to this
+    Pokémon by attacks (both yours and your opponent’s).
+  type: PREVENT
+  name: Tera

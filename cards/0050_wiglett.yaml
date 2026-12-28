@@ -1,0 +1,38 @@
+id: 50
+name: Wiglett
+expansion: TEF
+collection_no: '47'
+stage: BASIC
+category: Basic Pokémon
+hp: 60
+type: WATER
+weakness:
+- LIGHTNING
+resistance: null
+retreat: 1
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: lucky_find
+  name: Lucky Find
+  cost:
+  - type: WATER
+    count: 1
+  effects:
+  - text: Search your deck for an Item card, reveal it, and put it into your hand.
+      Then, shuffle your deck.
+    type: SEARCH
+- id: aqua_bomb
+  name: Aqua Bomb
+  cost:
+  - type: WATER
+    count: 2
+  effects:
+  - text: This Pokémon also does 20 damage to itself.
+    type: DAMAGE
+    damage_value: 20
+  base_damage: 40
+  damage_text: '40'

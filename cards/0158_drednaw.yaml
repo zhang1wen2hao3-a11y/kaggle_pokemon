@@ -1,0 +1,43 @@
+id: 158
+name: Drednaw
+expansion: SCR
+collection_no: '44'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 140
+type: WATER
+weakness:
+- LIGHTNING
+resistance: null
+retreat: 3
+previous_stage: Chewtle
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: hard_crunch
+  name: Hard Crunch
+  cost:
+  - type: COLORLESS
+    count: 3
+  effects:
+  - type: CONDITIONAL
+    text: If your opponent’s Active Pokémon already has any damage counters on it,
+      this attack does 80 more damage.
+    condition:
+      type: TEXT
+      text: your opponent’s Active Pokémon already has any damage counters on it
+    then:
+    - text: this attack does 80 more damage.
+      type: DAMAGE
+    else: []
+  base_damage: 80
+  damage_text: '80'
+abilities:
+- id: impervious_shell
+  name: Impervious Shell
+  effects:
+  - text: Prevent all damage done to this Pokémon by attacks from your opponent’s
+      Pokémon if that damage is 200 or more.
+    type: PREVENT

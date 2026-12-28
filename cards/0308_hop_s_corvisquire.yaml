@@ -1,0 +1,35 @@
+id: 308
+name: Hop’s Corvisquire
+expansion: JTG
+collection_no: '134'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 90
+type: COLORLESS
+weakness:
+- LIGHTNING
+resistance:
+- FIGHTING
+retreat: 1
+previous_stage: Hop’s Rookidee
+species: null
+rule: null
+rule_box: null
+category_tag: Trainer's Pokémon(Hop)
+attacks:
+- id: speed_dive
+  name: Speed Dive
+  cost:
+  - type: COLORLESS
+    count: 1
+  effects: []
+  base_damage: 30
+  damage_text: '30'
+- id: razor_wing
+  name: Razor Wing
+  cost:
+  - type: COLORLESS
+    count: 3
+  effects: []
+  base_damage: 80
+  damage_text: '80'

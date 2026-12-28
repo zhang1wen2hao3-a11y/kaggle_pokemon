@@ -1,0 +1,50 @@
+id: 879
+name: Hop's Trevenant
+expansion: ASC
+collection_no: '96'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 140
+type: PSYCHIC
+weakness:
+- DARKNESS
+resistance:
+- FIGHTING
+retreat: 2
+previous_stage: Hop's Phantump
+species: null
+rule: null
+rule_box: null
+category_tag: Trainer's Pokémon(Hop)
+attacks:
+- id: horrifying_revenge
+  name: Horrifying Revenge
+  cost:
+  - type: COLORLESS
+    count: 1
+  effects:
+  - type: CONDITIONAL
+    text: If any of your Hop’s Pokémon were Knocked Out by damage from an attack during
+      your opponent’s last turn, this attack does 100 more damage.
+    condition:
+      type: TEXT
+      text: any of your Hop’s Pokémon were Knocked Out by damage from an attack during
+        your opponent’s last turn
+    then:
+    - text: this attack does 100 more damage.
+      type: DAMAGE
+    else: []
+  base_damage: 30
+  damage_text: '30'
+- id: corner
+  name: Corner
+  cost:
+  - type: PSYCHIC
+    count: 1
+  - type: COLORLESS
+    count: 2
+  effects:
+  - text: During your opponent’s next turn, the Defending Pokémon can’t retreat.
+    type: RESTRICTION
+  base_damage: 90
+  damage_text: '90'

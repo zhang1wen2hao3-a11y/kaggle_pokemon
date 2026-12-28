@@ -1,0 +1,36 @@
+id: 787
+name: Lokix
+expansion: PFL
+collection_no: '10'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 120
+type: GRASS
+weakness:
+- FIRE
+resistance: null
+retreat: 1
+previous_stage: Nymble
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: low_kick
+  name: Low Kick
+  cost:
+  - type: GRASS
+    count: 1
+  effects: []
+  base_damage: 30
+  damage_text: '30'
+- id: jumping_shot
+  name: Jumping Shot
+  cost:
+  - type: COLORLESS
+    count: 3
+  effects:
+  - text: Shuffle this Pokémon and all attached cards into your deck.
+    type: ATTACH
+  base_damage: 150
+  damage_text: '150'

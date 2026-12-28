@@ -1,0 +1,31 @@
+id: 291
+name: N’s Purrloin
+expansion: JTG
+collection_no: '96'
+stage: BASIC
+category: Basic Pokémon
+hp: 70
+type: DARKNESS
+weakness:
+- GRASS
+resistance: null
+retreat: 1
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: Trainer's Pokémon(N)
+attacks:
+- id: thieving_swipe
+  name: Thieving Swipe
+  cost:
+  - type: DARKNESS
+    count: 1
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: Your opponent reveals their hand, and you choose a card you find there and
+      put it on the bottom of their deck.
+    type: REVEAL
+  base_damage: 30
+  damage_text: '30'

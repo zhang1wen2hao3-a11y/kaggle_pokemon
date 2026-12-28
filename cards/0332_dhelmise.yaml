@@ -1,0 +1,41 @@
+id: 332
+name: Dhelmise
+expansion: JTG
+collection_no: '70'
+stage: BASIC
+category: Basic Pokémon
+hp: 130
+type: PSYCHIC
+weakness:
+- DARKNESS
+resistance:
+- FIGHTING
+retreat: 3
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: bind_down
+  name: Bind Down
+  cost:
+  - type: PSYCHIC
+    count: 1
+  - type: COLORLESS
+    count: 2
+  effects:
+  - text: During your opponent’s next turn, the Defending Pokémon can’t retreat.
+    type: RESTRICTION
+  base_damage: 60
+  damage_text: '60'
+- id: anchor_smash
+  name: Anchor Smash
+  cost:
+  - type: PSYCHIC
+    count: 2
+  - type: COLORLESS
+    count: 2
+  effects: []
+  base_damage: 130
+  damage_text: '130'

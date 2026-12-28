@@ -1,0 +1,33 @@
+id: 214
+name: Togekiss
+expansion: SSP
+collection_no: '72'
+stage: STAGE_2
+category: Stage 2 Pokémon
+hp: 140
+type: PSYCHIC
+weakness:
+- METAL
+resistance: null
+retreat: 1
+previous_stage: Togetic
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: speed_wing
+  name: Speed Wing
+  cost:
+  - type: COLORLESS
+    count: 3
+  effects: []
+  base_damage: 140
+  damage_text: '140'
+abilities:
+- id: wonder_kiss
+  name: Wonder Kiss
+  effects:
+  - text: When your opponent’s Active Pokémon is Knocked Out, flip a coin. If heads,
+      take 1 more Prize card. The effect of Wonder Kiss doesn’t stack.
+    type: COIN_FLIP

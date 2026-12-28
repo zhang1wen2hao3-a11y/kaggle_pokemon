@@ -1,0 +1,20 @@
+id: 1246
+name: Jamming Tower
+expansion: TWM
+collection_no: '153'
+stage: STADIUM
+category: Stadium
+hp: null
+type: null
+weakness: null
+resistance: null
+retreat: null
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+effects:
+- text: Pokémon Tools attached to each Pokémon (both yours and your opponent’s) have
+    no effect.
+  type: ATTACH

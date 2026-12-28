@@ -1,0 +1,21 @@
+id: 1270
+name: Magnetic {M} Energy
+expansion: CRI
+collection_no: '85'
+stage: SPECIAL_ENERGY
+category: Special Energy
+hp: null
+type: METAL
+weakness: null
+resistance: null
+retreat: null
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+effects:
+- text: As long as this card is attached to a Pokémon, it provides {M} Energy.
+  type: ATTACH
+- text: The {M} Pokémon this card is attached to has no Retreat Cost.
+  type: ATTACH

@@ -1,0 +1,34 @@
+id: 392
+name: Arven's Greedent
+expansion: DRI
+collection_no: '159'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 120
+type: COLORLESS
+weakness:
+- FIGHTING
+resistance: null
+retreat: 2
+previous_stage: Arven's Skwovet
+species: null
+rule: null
+rule_box: null
+category_tag: Trainer's Pokémon(Arven)
+attacks:
+- id: rolling_tackle
+  name: Rolling Tackle
+  cost:
+  - type: COLORLESS
+    count: 2
+  effects: []
+  base_damage: 50
+  damage_text: '50'
+abilities:
+- id: greedy_order
+  name: Greedy Order
+  effects:
+  - text: When you play this Pokémon from your hand to evolve 1 of your Pokémon during
+      your turn, you may put up to 2 Arven’s Sandwich cards from your discard pile
+      into your hand.
+    type: DISCARD

@@ -1,0 +1,20 @@
+id: 1248
+name: Academy at Night
+expansion: SFA
+collection_no: '54'
+stage: STADIUM
+category: Stadium
+hp: null
+type: null
+weakness: null
+resistance: null
+retreat: null
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+effects:
+- text: Once during each player’s turn, that player may put a card from their hand
+    on top of their deck.
+  type: PASSIVE

@@ -228,9 +228,9 @@ loop:
 
 | 预测头 | 目标 | 输出形式 | 标签来源 | 缺失/未知处理 |
 |---|---|---|---|---|
-| `opp_hand_unknown` | 对手未知手牌构成 | 逐卡计数 / 概率（`softplus`，再归一化给 belief pool） | 双视角回放的 oracle 对手手牌，减去已公开的已知手牌 | 标签不可得处 mask |
-| `opp_deck_unknown` | 对手剩余牌库构成 | 逐卡计数 / 概率 | oracle 对手牌库 | 同上 |
-| `opp_prize` | 对手奖赏卡构成 | 逐卡计数 / 概率 | oracle 对手奖赏 | 同上 |
+| `opp_hand_counts` | 对手手牌逐卡计数（当前输入不暴露对手已知手牌，因此等同于未知部分） | 逐卡计数 / 概率（`softplus`，再归一化给 belief pool） | 双视角回放的 oracle 对手手牌，UNK 用 card id 0 | 标签不可得处 mask |
+| `opp_deck_counts` | 对手剩余牌库构成 | 逐卡计数 / 概率 | oracle 对手牌库，UNK 用 card id 0 | 同上 |
+| `opp_prize_counts` | 对手奖赏卡构成 | 逐卡计数 / 概率 | oracle 对手奖赏，UNK 用 card id 0 | 同上 |
 | `opp_next_action_type` | 对手下一次决策的首个 pick 类型 | 对 option type 类别的 categorical | 回放中下一次对手决策 | 对手不再行动/对局结束则 mask |
 | `threat` | 对手下一回合能否斩杀我方 active（或等价的下一回合威胁） | 二分类概率（可扩多标签） | 由回放/引擎下一状态推导 | 标签不可靠则 mask |
 
@@ -239,7 +239,7 @@ loop:
 - 手牌/牌库/奖赏的“逐卡计数”是模型对隐藏量的信念，不是 oracle 直通。已公开的已知手牌/牌可以显式地从标签里减去；如果要预测全量而不是未知量，也可以把标签定义为全量，由 loss 设计决定，接口不变。
 - 下一动作类型和威胁是“意图/风险”头，用来给策略提供短程预测信号；它们是否真的有用，要按 SOLUTION.md 的消融纪律验证。
 - 本轮不实现、也不在架构上强依赖“己方隐藏奖赏”之类的额外预测头；后续要加，只需注册新 head。
-- **第一版启用顺序**：接口上保留 5 个 head；实际首批按标签可得性启用 `opp_hand_unknown`、`opp_next_action_type`，再启用 `opp_deck_unknown` / `opp_prize`，最后 `threat`。任何 head 的标签覆盖不够就先 mask 或关闭，不阻塞 BC 基线。
+- **第一版启用顺序**：接口上保留 5 个 head；实际首批按标签可得性启用 `opp_hand_counts`、`opp_next_action_type`，再启用 `opp_deck_counts` / `opp_prize_counts`，最后 `threat`。任何 head 的标签覆盖不够就先 mask 或关闭，不阻塞 BC 基线。
 
 #### 6.2 belief 输入接口的数据流
 
@@ -368,7 +368,7 @@ model:
   prediction:
     enabled: true
     injection: off               # off | stopgrad | joint
-    heads: [opp_hand_unknown, opp_deck_unknown, opp_prize, opp_next_action_type, threat]
+    heads: [opp_hand_counts, opp_deck_counts, opp_prize_counts, opp_next_action_type, threat]
     belief_tokens: 5
     belief_gate_init: 0.0
     aux_detach: true             # true: L_head 只更新 head；false: 也反哺共享 encoder
@@ -392,7 +392,7 @@ model:
 3. **静态 cache**：第一版冻结作为输入查表，不在训练 step 里重跑 CardProgram Transformer；card encoder 的联合训练/缓存刷新留接口，不放进第一版原型。
 4. **预测头**：先做对手手牌/牌库/奖赏 + 下一动作类型 + 威胁；`injection` 默认 `off`，`aux_detach` 默认 `true`（先只训练 head、不反哺 encoder），先拿干净 BC 基线，再按 `off → stopgrad → joint` 和 `aux_detach false` 做消融。
 5. **value**：blind，不做 oracle critic；BC 阶段 value loss 是否加、权重多少，等 BC 基线跑通后再定。
-6. **实现顺序**：卡牌 AST 生成器 `cardgen` 与模型最小骨架 `catpv` 已落地（shape / 参数计数 / 梯度 / 解码测试通过）；下一步补 CardProgram cache、数据管线与训练循环，仍暂不物化帧、不训练。
+6. **实现顺序**：卡牌 AST 生成器 `cardgen`、文本→AST parser、CardProgram Transformer/cache、BC tokenizer 与隐标签抽取、小切片物化已落地；下一步是训练循环/损失函数，再做全量物化。仍不训练、不做全量帧物化。
 
 ---
 
@@ -415,7 +415,7 @@ python3 -m unittest discover -s tests -v
 - 边类型：`has_attack`、`has_ability`、`cost`、`has_effect`、`condition`、`binds`、`then`、`else`、`target`；
 - `condition.bind` / `target.ref` 的作用域：bind 在当前条件的 `then` 分支内可见，`ref` 找不到时直接报错，不会生成“猜的”目标；
 - effect 的通用结构键：`condition / target / then / else / effects`；
-- 目前已显式列入规则表的 effect type：`CONDITIONAL / DAMAGE / DISCARD`。其他 type 仍作为 EFFECT 节点做通用展开，但会产出 diagnostic；`--strict` 下直接报错。
+- 目前已显式列入规则表的 effect type 见 `cardgen/rules.py` 的 `KNOWN_EFFECT_TYPES`（含 `CONDITIONAL / DAMAGE / DISCARD / DRAW / SEARCH / HEAL / ...`）；其他 type 仍作为 EFFECT 节点做通用展开，但会产出 diagnostic；`--strict` 下直接报错。
 
 扩展方式：
 
@@ -425,7 +425,28 @@ python3 -m unittest discover -s tests -v
 
 依赖：PyYAML。
 
-注意：本工具不解析自由英文卡面文本；它吃的是已经结构化的 card AST（2.1.1 的格式）。文本 → AST 是上游解析问题，后续需要另写 parser/规则。
+注意：`cardgen/text_parser.py` 负责 engine card CSV 的自由文本 → AST 解析；`cardgen` 仍只吃已经结构化的 card AST。解析入口：
+
+```bash
+python3 -m cardgen parse-cards \
+  --csv /home/zhang/code/kaggle/the-pokemon-company/port_repo/data/EN_Card_Data.csv \
+  --out cards --report data/card_ast_report.json
+```
+
+当前 `cards/` 下是全部 1,431 张卡的 YAML；1,718 条 effect 文本都有 effect type（`TEXT` fallback = 0）。但这只是 v0 结构解析：条件/目标/数值仍有不少是 `text` 保底，不等于完整 DSL 语义已验收。
+
+---
+
+## CardProgram cache 与数据物化（v0）
+
+- `cardcache/`：节点特征（256 维）、CardProgram Transformer、静态 cache 构建。
+- `scripts/build_card_cache.py`：离线训练小型 CardProgram Transformer（首版用 masked node-feature reconstruction 做自监督预训练），输出 `data/card_cache/{model.pt,cache.npz,metadata.json}`。
+- cache 字段：`card_vecs / attack_vecs / skill_vecs / card_effect_vecs / card_skill_vecs`，每项 64 维；卡牌 1,431、engine attack 1,755、engine skill 478 全部映射成功。
+- `bcdataset/tokenizer.py`：obs → 256 维 token content（CardVec64 + SourceVec64 + EffectVec64 + dynamic64）、typed tokens、option mask、关系边。
+- `bcdataset/labels.py`：预测头隐标签抽取（对手手牌、奖赏/牌库、下一动作类型、下一回合实际 KO 代理）；`bcdataset/rounds.py` 处理 BO3 round 切分与 round 级结果。
+- 小切片产物：`data/bc_materialize/slice_v0/`；说明见 [docs/bc_materialization_slice_2026-12-28.md](docs/bc_materialization_slice_2026-12-28.md)。
+- **重要**：当前 replay 是 BO3，最多 3 个 round；不能按整份 replay 混用牌库/奖赏/胜负标签。物化按 round 切分，`value` 是 round 级 ±1，另存 match 级 ±1。
+- 当前小切片 14 个 episode、4,014 帧；预测头 mask 覆盖率：opp_hand_counts 20.7%、opp_prize_counts 1.7%、opp_deck_counts 1.0%、next_action 92.4%、threat 84.5%。低覆盖不是漏物化，而是公开回放无法唯一还原隐藏真值。
 
 ---
 
@@ -448,8 +469,9 @@ content     [B, L, input_dim]   # 上游把静态 card/source/effect cache 与�
 token_type  [B, L]              # ROOT / E / T / CTX / OPTION / STOP
 role        [B, L]
 mask        [B, L]              # 有效 token
-option_mask [B, L]              # 合法选项 + STOP
+option_mask [B, L]              # 合法选项 + STOP（静态候选集合）
 edge_src / edge_dst / edge_type / edge_mask  [B, E]
+min_count / max_count [B]       # 可选：host 选择数量约束
 ```
 
 模型本身不查卡表或 card cache；这些由上游 data pipeline 填进 `content`。因此 cardgen / CardProgram cache / 动作数据管线可以独立演进，模型输入接口不变。
@@ -460,9 +482,9 @@ edge_src / edge_dst / edge_type / edge_mask  [B, E]
 - `aux_detach` 只切 aux loss 到 encoder 的梯度；`injection` 控制 belief 路径；
 - `joint` 下 action/value 梯度可经 belief token 回到 prediction heads 和 encoder；
 - `stopgrad` 在 adapter 输入处断开 policy/value 到 heads 的梯度；
-- `greedy_decode` 支持 no-repeat 选择直到 STOP；
+- `greedy_decode` 支持 no-repeat 选择直到 STOP，并可在采样/解码时按 `min_count` / `max_count` 屏蔽 STOP 或超额 option；
 - `BeliefAdapter.gate` 的初值由 `ModelConfig.belief_gate_init` 控制（默认 0.0）。gate=0 时 joint 模式的 policy→head 梯度在第一个 step 为 0（gate 自身会先收到梯度）；如果要第一 step 就打开该路径，把 `belief_gate_init` 设为非零。
-- 参数计数：`probe_4m` 4,109,161；`prototype_16m` 15,101,277；`probe_32m` 32,140,637；`ref_large` 55,897,437。
+- 参数计数（`vocab_size=1432`，卡 ID 1..1431；`num_option_types=17`）：`probe_4m` 4,228,150；`prototype_16m` 15,220,266；`probe_32m` 32,259,626；`ref_large` 56,016,426。
 
 测试命令（使用带 torch 的环境）：
 
@@ -470,4 +492,4 @@ edge_src / edge_dst / edge_type / edge_mask  [B, E]
 /home/zhang/venvs/ptcg-torch214/bin/python3.10 -m unittest discover -s tests -v
 ```
 
-当前 18 个测试通过。尚未实现：CardProgram Transformer / cache、数据管线与帧物化、训练循环与损失函数。
+当前 32 个测试通过。尚未实现：训练循环与损失函数；全量帧物化尚未执行（只做了小切片）。

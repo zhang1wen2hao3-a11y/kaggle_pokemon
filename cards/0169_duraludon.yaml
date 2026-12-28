@@ -1,0 +1,39 @@
+id: 169
+name: Duraludon
+expansion: SCR
+collection_no: '106'
+stage: BASIC
+category: Basic Pokémon
+hp: 130
+type: METAL
+weakness:
+- FIRE
+resistance:
+- GRASS
+retreat: 2
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: hammer_in
+  name: Hammer In
+  cost:
+  - type: METAL
+    count: 1
+  effects: []
+  base_damage: 30
+  damage_text: '30'
+- id: raging_hammer
+  name: Raging Hammer
+  cost:
+  - type: METAL
+    count: 2
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: This attack does 10 more damage for each damage counter on this Pokémon.
+    type: DAMAGE
+  base_damage: 80
+  damage_text: '80'

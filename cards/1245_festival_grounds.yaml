@@ -1,0 +1,20 @@
+id: 1245
+name: Festival Grounds
+expansion: TWM
+collection_no: '149'
+stage: STADIUM
+category: Stadium
+hp: null
+type: null
+weakness: null
+resistance: null
+retreat: null
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+effects:
+- text: Each Pokémon that has any Energy attached (both yours and your opponent’s)
+    recovers from all Special Conditions and can’t be affected by any Special Conditions.
+  type: ATTACH

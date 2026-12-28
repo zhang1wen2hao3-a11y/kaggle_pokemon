@@ -1,0 +1,30 @@
+id: 808
+name: Boltund
+expansion: PFL
+collection_no: '31'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 130
+type: LIGHTNING
+weakness:
+- FIGHTING
+resistance: null
+retreat: 1
+previous_stage: Yamper
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: electric_run
+  name: Electric Run
+  cost:
+  - type: LIGHTNING
+    count: 1
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: Flip a coin. If heads, this attack does 70 more damage.
+    type: COIN_FLIP
+  base_damage: 70
+  damage_text: '70'

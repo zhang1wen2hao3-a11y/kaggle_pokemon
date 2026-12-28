@@ -1,0 +1,33 @@
+id: 155
+name: Carracosta
+expansion: SCR
+collection_no: '38'
+stage: STAGE_2
+category: Stage 2 Pokémon
+hp: 160
+type: WATER
+weakness:
+- LIGHTNING
+resistance: null
+retreat: 3
+previous_stage: Tirtouga
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: tidal_wave
+  name: Tidal Wave
+  cost:
+  - type: WATER
+    count: 2
+  effects: []
+  base_damage: 150
+  damage_text: '150'
+abilities:
+- id: primal_knowledge
+  name: Primal Knowledge
+  effects:
+  - text: Attacks used by your Pokémon do 30 more damage to your opponent’s Active
+      Evolution Pokémon (before applying Weakness and Resistance).
+    type: DAMAGE

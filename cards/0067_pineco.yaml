@@ -1,0 +1,26 @@
+id: 67
+name: Pineco
+expansion: TEF
+collection_no: '2'
+stage: BASIC
+category: Basic Pokémon
+hp: 70
+type: GRASS
+weakness:
+- FIRE
+resistance: null
+retreat: 2
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: ram
+  name: Ram
+  cost:
+  - type: COLORLESS
+    count: 3
+  effects: []
+  base_damage: 50
+  damage_text: '50'

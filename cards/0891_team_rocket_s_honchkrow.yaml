@@ -1,0 +1,43 @@
+id: 891
+name: Team Rocket's Honchkrow
+expansion: ASC
+collection_no: '127'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 130
+type: DARKNESS
+weakness:
+- LIGHTNING
+resistance:
+- FIGHTING
+retreat: 1
+previous_stage: Team Rocket's Murkrow
+species: null
+rule: null
+rule_box: null
+category_tag: Trainer's Pokémon(Team Rocket)
+attacks:
+- id: rocket_feathers
+  name: Rocket Feathers
+  cost:
+  - type: COLORLESS
+    count: 2
+  effects:
+  - text: You may discard any number of Supporter cards that have “Team Rocket” in
+      their name from your hand, and this attack does 60 damage for each card you
+      discarded in this way.
+    type: DAMAGE
+    damage_value: 60
+  base_damage: 60
+  damage_modifier: ×
+  damage_text: 60×
+- id: hammer_in
+  name: Hammer In
+  cost:
+  - type: DARKNESS
+    count: 1
+  - type: COLORLESS
+    count: 2
+  effects: []
+  base_damage: 100
+  damage_text: '100'

@@ -1,0 +1,28 @@
+id: 650
+name: Bulbasaur
+expansion: MEG
+collection_no: '1'
+stage: BASIC
+category: Basic Pokémon
+hp: 80
+type: GRASS
+weakness:
+- FIRE
+resistance: null
+retreat: 2
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: bind_down
+  name: Bind Down
+  cost:
+  - type: GRASS
+    count: 1
+  effects:
+  - text: During your opponent’s next turn, the Defending Pokémon can’t retreat.
+    type: RESTRICTION
+  base_damage: 10
+  damage_text: '10'

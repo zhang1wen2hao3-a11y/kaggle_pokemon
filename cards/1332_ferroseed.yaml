@@ -1,0 +1,27 @@
+id: 1332
+name: Ferroseed
+expansion: CRI
+collection_no: '62'
+stage: BASIC
+category: Basic Pokémon
+hp: 70
+type: METAL
+weakness:
+- FIRE
+resistance:
+- GRASS
+retreat: 2
+previous_stage: null
+species: Thorn Seed
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: rolling_tackle
+  name: Rolling Tackle
+  cost:
+  - type: METAL
+    count: 2
+  effects: []
+  base_damage: 40
+  damage_text: '40'

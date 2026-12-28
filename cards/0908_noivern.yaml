@@ -1,0 +1,47 @@
+id: 908
+name: Noivern
+expansion: ASC
+collection_no: '157'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 120
+type: DRAGON
+weakness: null
+resistance: null
+retreat: null
+previous_stage: Noibat
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: agility
+  name: Agility
+  cost:
+  - type: COLORLESS
+    count: 2
+  effects:
+  - text: Flip a coin. If heads, during your opponent’s next turn, prevent all damage
+      from and effects of attacks done to this Pokémon.
+    type: COIN_FLIP
+  base_damage: 40
+  damage_text: '40'
+- id: enhanced_blade
+  name: Enhanced Blade
+  cost:
+  - type: PSYCHIC
+    count: 1
+  - type: DARKNESS
+    count: 1
+  effects:
+  - type: CONDITIONAL
+    text: If this Pokémon has a Pokémon Tool attached, this attack does 70 more damage.
+    condition:
+      type: TEXT
+      text: this Pokémon has a Pokémon Tool attached
+    then:
+    - text: this attack does 70 more damage.
+      type: DAMAGE
+    else: []
+  base_damage: 70
+  damage_text: '70'

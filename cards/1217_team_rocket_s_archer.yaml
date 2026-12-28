@@ -1,0 +1,24 @@
+id: 1217
+name: Team Rocket's Archer
+expansion: DRI
+collection_no: '170'
+stage: SUPPORTER
+category: Supporter
+hp: null
+type: null
+weakness: null
+resistance: null
+retreat: null
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+effects:
+- text: You can use this card only if any of your Team Rocket’s Pokémon were Knocked
+    Out during your opponent’s last turn.
+  type: KNOCKOUT
+- text: Each player shuffles their hand into their deck. Then, you draw 5 cards, and
+    your opponent draws 3 cards.
+  type: DRAW
+  draw_count: 5

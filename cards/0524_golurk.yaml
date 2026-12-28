@@ -1,0 +1,40 @@
+id: 524
+name: Golurk
+expansion: BLK
+collection_no: '43'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 160
+type: PSYCHIC
+weakness:
+- DARKNESS
+resistance:
+- FIGHTING
+retreat: 4
+previous_stage: Golett
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: double_smash
+  name: Double Smash
+  cost:
+  - type: COLORLESS
+    count: 3
+  effects:
+  - text: Flip 2 coins. This attack does 80 damage for each heads.
+    type: COIN_FLIP
+  base_damage: 80
+  damage_modifier: ×
+  damage_text: 80×
+- id: golurk_hammer
+  name: Golurk Hammer
+  cost:
+  - type: PSYCHIC
+    count: 2
+  - type: COLORLESS
+    count: 3
+  effects: []
+  base_damage: 200
+  damage_text: '200'

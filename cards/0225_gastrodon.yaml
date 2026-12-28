@@ -1,0 +1,35 @@
+id: 225
+name: Gastrodon
+expansion: SSP
+collection_no: '107'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 130
+type: FIGHTING
+weakness:
+- GRASS
+resistance: null
+retreat: 3
+previous_stage: Shellos
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: mud_shot
+  name: Mud Shot
+  cost:
+  - type: FIGHTING
+    count: 1
+  - type: COLORLESS
+    count: 2
+  effects: []
+  base_damage: 80
+  damage_text: '80'
+abilities:
+- id: sticky_bind
+  name: Sticky Bind
+  effects:
+  - text: As long as this Pokémon is on your Bench, Benched Stage 2 Pokémon (both
+      yours and your opponent’s) have no Abilities.
+    type: RESTRICTION

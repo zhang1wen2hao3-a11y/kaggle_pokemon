@@ -1,0 +1,41 @@
+id: 1296
+name: Avalugg
+expansion: CRI
+collection_no: '24'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 160
+type: WATER
+weakness:
+- METAL
+resistance: null
+retreat: 4
+previous_stage: Bergmite
+species: Iceberg
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: iceberg_breaker
+  name: Iceberg Breaker
+  cost:
+  - type: WATER
+    count: 1
+  effects:
+  - text: Discard the top 6 cards of your deck, and this attack does 60 damage for
+      each Basic {W} Energy card you discarded in this way.
+    type: DAMAGE
+    damage_value: 60
+  base_damage: 60
+  damage_modifier: ×
+  damage_text: 60×
+- id: frost_stamp
+  name: Frost Stamp
+  cost:
+  - type: WATER
+    count: 2
+  - type: COLORLESS
+    count: 2
+  effects: []
+  base_damage: 160
+  damage_text: '160'

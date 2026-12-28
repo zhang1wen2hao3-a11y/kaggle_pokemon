@@ -1,0 +1,45 @@
+id: 255
+name: Maractus
+expansion: JTG
+collection_no: '8'
+stage: BASIC
+category: Basic Pokémon
+hp: 110
+type: GRASS
+weakness:
+- FIRE
+resistance: null
+retreat: 2
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: corner
+  name: Corner
+  cost:
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: During your opponent’s next turn, the Defending Pokémon can’t retreat.
+    type: RESTRICTION
+  base_damage: 20
+  damage_text: '20'
+abilities:
+- id: exploding_needles
+  name: Exploding Needles
+  effects:
+  - type: CONDITIONAL
+    text: If this Pokémon is in the Active Spot and is Knocked Out by damage from
+      an attack from your opponent’s Pokémon, put 6 damage counters on the Attacking
+      Pokémon.
+    condition:
+      type: TEXT
+      text: this Pokémon is in the Active Spot and is Knocked Out by damage from an
+        attack from your opponent’s Pokémon
+    then:
+    - text: put 6 damage counters on the Attacking Pokémon.
+      type: DAMAGE
+      damage_value: 6
+    else: []

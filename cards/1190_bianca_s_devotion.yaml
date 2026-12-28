@@ -1,0 +1,19 @@
+id: 1190
+name: Bianca’s Devotion
+expansion: TEF
+collection_no: '142'
+stage: SUPPORTER
+category: Supporter
+hp: null
+type: null
+weakness: null
+resistance: null
+retreat: null
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+effects:
+- text: Heal all damage from 1 of your Pokémon that has 30 HP or less remaining.
+  type: HEAL

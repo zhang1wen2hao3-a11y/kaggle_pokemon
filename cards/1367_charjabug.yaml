@@ -1,0 +1,34 @@
+id: 1367
+name: Charjabug
+expansion: PBL
+collection_no: '25'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 100
+type: LIGHTNING
+weakness:
+- FIGHTING
+resistance: null
+retreat: 2
+previous_stage: Grubbin
+species: Battery
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: vise_grip
+  name: Vise Grip
+  cost:
+  - type: LIGHTNING
+    count: 1
+  effects: []
+  base_damage: 30
+  damage_text: '30'
+- id: ram
+  name: Ram
+  cost:
+  - type: LIGHTNING
+    count: 2
+  effects: []
+  base_damage: 50
+  damage_text: '50'

@@ -1,0 +1,28 @@
+id: 941
+name: Spheal
+expansion: SSP
+collection_no: '43'
+stage: BASIC
+category: Basic Pokémon
+hp: 70
+type: WATER
+weakness:
+- METAL
+resistance: null
+retreat: 2
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: powder_snow
+  name: Powder Snow
+  cost:
+  - type: WATER
+    count: 1
+  effects:
+  - text: Your opponent’s Active Pokémon is now Asleep.
+    type: STATUS
+  base_damage: 10
+  damage_text: '10'

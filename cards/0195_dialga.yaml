@@ -1,0 +1,38 @@
+id: 195
+name: Dialga
+expansion: SSP
+collection_no: '135'
+stage: BASIC
+category: Basic Pokémon
+hp: 130
+type: DRAGON
+weakness: null
+resistance: null
+retreat: 2
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: time_manipulation
+  name: Time Manipulation
+  cost:
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: Search your deck for 2 cards, shuffle your deck, then put those cards on
+      top of it in any order.
+    type: SEARCH
+- id: buster_tail
+  name: Buster Tail
+  cost:
+  - type: PSYCHIC
+    count: 1
+  - type: METAL
+    count: 1
+  - type: COLORLESS
+    count: 1
+  effects: []
+  base_damage: 160
+  damage_text: '160'

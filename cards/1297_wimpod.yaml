@@ -1,0 +1,34 @@
+id: 1297
+name: Wimpod
+expansion: CRI
+collection_no: '25'
+stage: BASIC
+category: Basic Pokémon
+hp: 70
+type: WATER
+weakness:
+- LIGHTNING
+resistance: null
+retreat: 2
+previous_stage: null
+species: Turn Tail
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: gnaw
+  name: Gnaw
+  cost:
+  - type: WATER
+    count: 1
+  effects: []
+  base_damage: 10
+  damage_text: '10'
+- id: corkscrew_punch
+  name: Corkscrew Punch
+  cost:
+  - type: COLORLESS
+    count: 2
+  effects: []
+  base_damage: 20
+  damage_text: '20'

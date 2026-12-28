@@ -1,0 +1,30 @@
+id: 575
+name: Dewott
+expansion: WHT
+collection_no: '22'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 100
+type: WATER
+weakness:
+- LIGHTNING
+resistance: null
+retreat: 1
+previous_stage: Oshawott
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: energized_shell
+  name: Energized Shell
+  cost:
+  - type: WATER
+    count: 1
+  effects:
+  - text: This attack does 30 damage for each Energy attached to this Pokémon.
+    type: DAMAGE
+    damage_value: 30
+  base_damage: 30
+  damage_modifier: ×
+  damage_text: 30×

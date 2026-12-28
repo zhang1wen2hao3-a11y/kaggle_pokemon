@@ -1,0 +1,26 @@
+id: 1025
+name: Salandit
+expansion: POR
+collection_no: '15'
+stage: BASIC
+category: Basic Pokémon
+hp: 70
+type: FIRE
+weakness:
+- WATER
+resistance: null
+retreat: 1
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: fire_claws
+  name: Fire Claws
+  cost:
+  - type: FIRE
+    count: 1
+  effects: []
+  base_damage: 20
+  damage_text: '20'

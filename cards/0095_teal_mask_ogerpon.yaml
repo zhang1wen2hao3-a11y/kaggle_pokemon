@@ -1,0 +1,39 @@
+id: 95
+name: Teal Mask Ogerpon
+expansion: TWM
+collection_no: '24'
+stage: BASIC
+category: Basic Pokémon
+hp: 110
+type: GRASS
+weakness:
+- FIRE
+resistance: null
+retreat: 1
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: mountain_stroll
+  name: Mountain Stroll
+  cost:
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: Search your deck for up to 2 Basic Energy cards, reveal them, and put them
+      into your hand. Then, shuffle your deck.
+    type: SEARCH
+- id: ogre_comeback
+  name: Ogre Comeback
+  cost:
+  - type: GRASS
+    count: 1
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: This attack does 20 more damage for each of your opponent’s Benched Pokémon.
+    type: DAMAGE
+  base_damage: 20
+  damage_text: '20'

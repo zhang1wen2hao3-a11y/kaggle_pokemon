@@ -1,0 +1,16 @@
+id: 3
+name: Basic {W} Energy
+expansion: SVE
+collection_no: '3'
+stage: BASIC_ENERGY
+category: Basic Energy
+hp: null
+type: WATER
+weakness: null
+resistance: null
+retreat: null
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null

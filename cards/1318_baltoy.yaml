@@ -1,0 +1,29 @@
+id: 1318
+name: Baltoy
+expansion: CRI
+collection_no: '46'
+stage: BASIC
+category: Basic Pokémon
+hp: 70
+type: FIGHTING
+weakness:
+- GRASS
+resistance: null
+retreat: 2
+previous_stage: null
+species: Clay Doll
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: continuous_spin
+  name: Continuous Spin
+  cost:
+  - type: FIGHTING
+    count: 1
+  effects:
+  - text: Flip a coin until you get tails. This attack does 30 damage for each heads.
+    type: COIN_FLIP
+  base_damage: 30
+  damage_modifier: ×
+  damage_text: 30×

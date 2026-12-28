@@ -1,0 +1,48 @@
+id: 802
+name: Mamoswine
+expansion: PFL
+collection_no: '25'
+stage: STAGE_2
+category: Stage 2 Pokémon
+hp: 180
+type: WATER
+weakness:
+- METAL
+resistance: null
+retreat: 4
+previous_stage: Piloswine
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: wreck
+  name: Wreck
+  cost:
+  - type: COLORLESS
+    count: 3
+  effects:
+  - type: CONDITIONAL
+    text: If a Stadium is in play, this attack does 120 more damage. Then, discard
+      that Stadium.
+    condition:
+      type: TEXT
+      text: a Stadium is in play
+    then:
+    - text: this attack does 120 more damage. Then, discard that Stadium.
+      type: DAMAGE
+    else: []
+  base_damage: 120
+  damage_text: '120'
+- id: blizzard_edge
+  name: Blizzard Edge
+  cost:
+  - type: WATER
+    count: 1
+  - type: COLORLESS
+    count: 3
+  effects:
+  - text: Discard 2 Energy from this Pokémon.
+    type: DISCARD
+  base_damage: 200
+  damage_text: '200'

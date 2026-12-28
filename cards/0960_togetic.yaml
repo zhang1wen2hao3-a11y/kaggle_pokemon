@@ -1,0 +1,29 @@
+id: 960
+name: Togetic
+expansion: ASC
+collection_no: '81'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 90
+type: PSYCHIC
+weakness:
+- METAL
+resistance: null
+retreat: 1
+previous_stage: Togepi
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: draining_kiss
+  name: Draining Kiss
+  cost:
+  - type: COLORLESS
+    count: 2
+  effects:
+  - text: Heal 30 damage from this Pokémon.
+    type: HEAL
+    heal_count: 30
+  base_damage: 30
+  damage_text: '30'

@@ -1,0 +1,32 @@
+id: 622
+name: Klang
+expansion: BLK
+collection_no: '62'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 90
+type: METAL
+weakness:
+- FIRE
+resistance:
+- GRASS
+retreat: 2
+previous_stage: Klink
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: hard_gears
+  name: Hard Gears
+  cost:
+  - type: METAL
+    count: 1
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: During your opponent’s next turn, this Pokémon takes 20 less damage from
+      attacks (after applying Weakness and Resistance).
+    type: MODIFIER
+  base_damage: 50
+  damage_text: '50'

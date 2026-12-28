@@ -1,0 +1,38 @@
+id: 204
+name: Charcadet
+expansion: SSP
+collection_no: '33'
+stage: BASIC
+category: Basic Pokémon
+hp: 80
+type: FIRE
+weakness:
+- WATER
+resistance: null
+retreat: 2
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: light_punch
+  name: Light Punch
+  cost:
+  - type: FIRE
+    count: 1
+  effects: []
+  base_damage: 10
+  damage_text: '10'
+- id: flamethrower
+  name: Flamethrower
+  cost:
+  - type: FIRE
+    count: 2
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: Discard an Energy from this Pokémon.
+    type: DISCARD
+  base_damage: 70
+  damage_text: '70'

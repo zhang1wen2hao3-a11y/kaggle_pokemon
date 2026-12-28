@@ -1,0 +1,34 @@
+id: 825
+name: Sneasel
+expansion: PROMO
+collection_no: '20'
+stage: BASIC
+category: Basic Pokémon
+hp: 70
+type: DARKNESS
+weakness:
+- GRASS
+resistance: null
+retreat: 1
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: dig_claws
+  name: Dig Claws
+  cost:
+  - type: DARKNESS
+    count: 1
+  effects: []
+  base_damage: 10
+  damage_text: '10'
+- id: scratch
+  name: Scratch
+  cost:
+  - type: DARKNESS
+    count: 2
+  effects: []
+  base_damage: 30
+  damage_text: '30'

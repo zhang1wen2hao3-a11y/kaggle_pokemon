@@ -1,0 +1,37 @@
+id: 1396
+name: Morpeko ex
+expansion: PBL
+collection_no: '55'
+stage: BASIC
+category: Basic Pokémon
+hp: 180
+type: DARKNESS
+weakness:
+- GRASS
+resistance: null
+retreat: 1
+previous_stage: null
+species: Two-Sided
+rule: Pokémon ex
+rule_box: Pokémon ex
+category_tag: null
+attacks:
+- id: wheely_draw
+  name: Wheely Draw
+  cost:
+  - type: DARKNESS
+    count: 1
+  effects:
+  - text: Shuffle your hand into your deck. Then, draw 6 cards.
+    type: DRAW
+    draw_count: 6
+- id: hangry_blaster
+  name: Hangry Blaster
+  cost:
+  - type: DARKNESS
+    count: 2
+  effects:
+  - text: This attack does 40 more damage for each damage counter on this Pokémon.
+    type: DAMAGE
+  base_damage: 40
+  damage_text: '40'

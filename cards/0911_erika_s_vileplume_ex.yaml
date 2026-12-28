@@ -1,0 +1,38 @@
+id: 911
+name: Erika's Vileplume ex
+expansion: ASC
+collection_no: '3'
+stage: STAGE_2
+category: Stage 2 Pokémon
+hp: 310
+type: GRASS
+weakness:
+- FIRE
+resistance: null
+retreat: 2
+previous_stage: Erika's Gloom
+species: null
+rule: Pokémon ex
+rule_box: Pokémon ex
+category_tag: Trainer's Pokémon(Erika)
+attacks:
+- id: bloom_powder
+  name: Bloom Powder
+  cost:
+  - type: GRASS
+    count: 2
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: Your opponent’s Active Pokémon is now Asleep and Poisoned.
+    type: STATUS
+  base_damage: 160
+  damage_text: '160'
+abilities:
+- id: lovely_fragrance
+  name: Lovely Fragrance
+  effects:
+  - text: Once during your turn, you may use this Ability. Heal 30 damage from each
+      of your Pokémon.
+    type: HEAL
+    heal_count: 30

@@ -1,0 +1,35 @@
+id: 1290
+name: Delibird
+expansion: CRI
+collection_no: '18'
+stage: BASIC
+category: Basic Pokémon
+hp: 90
+type: WATER
+weakness:
+- METAL
+resistance: null
+retreat: 1
+previous_stage: null
+species: Delivery
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: pleasing_present
+  name: Pleasing Present
+  cost:
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: Each player may attach up to 3 Basic Energy cards from their hand to their
+      Pokémon in any way they like. Your opponent does this first.
+    type: ATTACH
+- id: flap
+  name: Flap
+  cost:
+  - type: COLORLESS
+    count: 2
+  effects: []
+  base_damage: 40
+  damage_text: '40'

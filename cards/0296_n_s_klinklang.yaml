@@ -1,0 +1,40 @@
+id: 296
+name: N’s Klinklang
+expansion: JTG
+collection_no: '105'
+stage: STAGE_2
+category: Stage 2 Pokémon
+hp: 160
+type: METAL
+weakness:
+- FIRE
+resistance:
+- GRASS
+retreat: 3
+previous_stage: N’s Klang
+species: null
+rule: null
+rule_box: null
+category_tag: Trainer's Pokémon(N)
+attacks:
+- id: magnetic_blast
+  name: Magnetic Blast
+  cost:
+  - type: COLORLESS
+    count: 1
+  effects: []
+  base_damage: 50
+  damage_text: '50'
+- id: triple_smash
+  name: Triple Smash
+  cost:
+  - type: METAL
+    count: 2
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: Flip 3 coins. This attack does 120 damage for each heads.
+    type: COIN_FLIP
+  base_damage: 120
+  damage_modifier: ×
+  damage_text: 120×

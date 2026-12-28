@@ -1,0 +1,27 @@
+id: 511
+name: Tynamo
+expansion: BLK
+collection_no: '30'
+stage: BASIC
+category: Basic Pokémon
+hp: 40
+type: LIGHTNING
+weakness:
+- FIGHTING
+resistance: null
+retreat: null
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: hold_still
+  name: Hold Still
+  cost:
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: Heal 10 damage from this Pokémon.
+    type: HEAL
+    heal_count: 10

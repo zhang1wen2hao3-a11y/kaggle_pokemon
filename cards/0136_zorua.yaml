@@ -1,0 +1,39 @@
+id: 136
+name: Zorua
+expansion: SFA
+collection_no: '31'
+stage: BASIC
+category: Basic Pokémon
+hp: 70
+type: DARKNESS
+weakness:
+- GRASS
+resistance: null
+retreat: 1
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: stampede
+  name: Stampede
+  cost:
+  - type: COLORLESS
+    count: 1
+  effects: []
+  base_damage: 10
+  damage_text: '10'
+- id: double_scratch
+  name: Double Scratch
+  cost:
+  - type: DARKNESS
+    count: 1
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: Flip 2 coins. This attack does 20 damage for each heads.
+    type: COIN_FLIP
+  base_damage: 20
+  damage_modifier: ×
+  damage_text: 20×

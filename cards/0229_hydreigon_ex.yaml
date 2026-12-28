@@ -1,0 +1,53 @@
+id: 229
+name: Hydreigon ex
+expansion: SSP
+collection_no: '119'
+stage: STAGE_2
+category: Stage 2 Pokémon
+hp: 330
+type: DARKNESS
+weakness:
+- GRASS
+resistance: null
+retreat: 3
+previous_stage: Zweilous
+species: null
+rule: Pokémon ex
+rule_box: Pokémon ex
+category_tag: Tera(Stellar)
+attacks:
+- id: crashing_headbutt
+  name: Crashing Headbutt
+  cost:
+  - type: DARKNESS
+    count: 1
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: Discard the top 3 cards of your opponent’s deck.
+    type: DISCARD
+  base_damage: 200
+  damage_text: '200'
+- id: obsidian
+  name: Obsidian
+  cost:
+  - type: PSYCHIC
+    count: 1
+  - type: DARKNESS
+    count: 1
+  - type: METAL
+    count: 1
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: This attack also does 130 damage to 2 of your opponent’s Benched Pokémon.
+      (Don’t apply Weakness and Resistance for Benched Pokémon.)
+    type: DAMAGE
+    damage_value: 130
+  base_damage: 130
+  damage_text: '130'
+effects:
+- text: As long as this Pokémon is on your Bench, prevent all damage done to this
+    Pokémon by attacks (both yours and your opponent’s).
+  type: PREVENT
+  name: Tera

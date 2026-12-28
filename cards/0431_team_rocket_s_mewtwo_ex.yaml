@@ -1,0 +1,39 @@
+id: 431
+name: Team Rocket's Mewtwo ex
+expansion: DRI
+collection_no: '81'
+stage: BASIC
+category: Basic Pokémon
+hp: 280
+type: PSYCHIC
+weakness:
+- DARKNESS
+resistance:
+- FIGHTING
+retreat: 3
+previous_stage: null
+species: null
+rule: Pokémon ex
+rule_box: Pokémon ex
+category_tag: Trainer's Pokémon(Team Rocket)
+attacks:
+- id: erasure_ball
+  name: Erasure Ball
+  cost:
+  - type: PSYCHIC
+    count: 2
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: You may discard up to 2 Energy from your Benched Pokémon. This attack does
+      60 more damage for each card you discarded in this way.
+    type: DAMAGE
+  base_damage: 160
+  damage_text: '160'
+abilities:
+- id: power_saver
+  name: Power Saver
+  effects:
+  - text: This Pokémon can’t attack unless you have 4 or more Team Rocket’s Pokémon
+      in play.
+    type: RESTRICTION

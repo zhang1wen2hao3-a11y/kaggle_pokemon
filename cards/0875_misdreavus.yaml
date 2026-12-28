@@ -1,0 +1,28 @@
+id: 875
+name: Misdreavus
+expansion: ASC
+collection_no: '85'
+stage: BASIC
+category: Basic Pokémon
+hp: 60
+type: PSYCHIC
+weakness:
+- DARKNESS
+resistance:
+- FIGHTING
+retreat: 1
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: ascension
+  name: Ascension
+  cost:
+  - type: PSYCHIC
+    count: 1
+  effects:
+  - text: Search your deck for a card that evolves from this Pokémon and put it onto
+      this Pokémon to evolve it. Then, shuffle your deck.
+    type: SEARCH

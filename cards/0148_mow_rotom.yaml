@@ -1,0 +1,29 @@
+id: 148
+name: Mow Rotom
+expansion: SCR
+collection_no: '8'
+stage: BASIC
+category: Basic Pokémon
+hp: 90
+type: GRASS
+weakness:
+- FIRE
+resistance: null
+retreat: 1
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: reaping_dash
+  name: Reaping Dash
+  cost:
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: Before doing damage, discard all Pokémon Tools and Special Energy from your
+      opponent’s Active Pokémon.
+    type: DISCARD
+  base_damage: 30
+  damage_text: '30'

@@ -1,0 +1,44 @@
+id: 276
+name: Metagross
+expansion: JTG
+collection_no: '63'
+stage: STAGE_2
+category: Stage 2 Pokémon
+hp: 170
+type: PSYCHIC
+weakness:
+- DARKNESS
+resistance:
+- FIGHTING
+retreat: 3
+previous_stage: Metang
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: wrack_down
+  name: Wrack Down
+  cost:
+  - type: PSYCHIC
+    count: 1
+  effects: []
+  base_damage: 60
+  damage_text: '60'
+- id: conjoined_beams
+  name: Conjoined Beams
+  cost:
+  - type: PSYCHIC
+    count: 2
+  effects:
+  - type: CONDITIONAL
+    text: If Beldum and Metang are on your Bench, this attack does 150 more damage.
+    condition:
+      type: TEXT
+      text: Beldum and Metang are on your Bench
+    then:
+    - text: this attack does 150 more damage.
+      type: DAMAGE
+    else: []
+  base_damage: 130
+  damage_text: '130'

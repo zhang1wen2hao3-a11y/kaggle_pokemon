@@ -1,0 +1,43 @@
+id: 302
+name: Salamence ex
+expansion: JTG
+collection_no: '114'
+stage: STAGE_2
+category: Stage 2 Pokémon
+hp: 320
+type: DRAGON
+weakness: null
+resistance: null
+retreat: 2
+previous_stage: Shelgon
+species: null
+rule: Pokémon ex
+rule_box: Pokémon ex
+category_tag: null
+attacks:
+- id: wide_blast
+  name: Wide Blast
+  cost:
+  - type: FIRE
+    count: 1
+  - type: COLORLESS
+    count: 2
+  effects:
+  - text: This attack does 50 damage to each of your opponent’s Benched Pokémon. (Don’t
+      apply Weakness and Resistance for Benched Pokémon.)
+    type: DAMAGE
+    damage_value: 50
+- id: dragon_impact
+  name: Dragon Impact
+  cost:
+  - type: FIRE
+    count: 1
+  - type: WATER
+    count: 1
+  - type: COLORLESS
+    count: 2
+  effects:
+  - text: Discard 2 Energy from this Pokémon.
+    type: DISCARD
+  base_damage: 300
+  damage_text: '300'

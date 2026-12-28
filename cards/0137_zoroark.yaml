@@ -1,0 +1,41 @@
+id: 137
+name: Zoroark
+expansion: SFA
+collection_no: '32'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 120
+type: DARKNESS
+weakness:
+- GRASS
+resistance: null
+retreat: 1
+previous_stage: Zorua
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: illusory_hijacking
+  name: Illusory Hijacking
+  cost:
+  - type: COLORLESS
+    count: 2
+  effects:
+  - text: This attack does 60 damage for each of your opponent’s Pokémon {ex} and
+      Pokémon {V} in play.
+    type: DAMAGE
+    damage_value: 60
+  base_damage: 60
+  damage_modifier: ×
+  damage_text: 60×
+- id: claw_slash
+  name: Claw Slash
+  cost:
+  - type: DARKNESS
+    count: 1
+  - type: COLORLESS
+    count: 2
+  effects: []
+  base_damage: 110
+  damage_text: '110'

@@ -1,0 +1,45 @@
+id: 894
+name: Galarian Obstagoon
+expansion: ASC
+collection_no: '132'
+stage: STAGE_2
+category: Stage 2 Pokémon
+hp: 170
+type: DARKNESS
+weakness:
+- GRASS
+resistance: null
+retreat: 2
+previous_stage: Galarian Linoone
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: scarring_shout
+  name: Scarring Shout
+  cost:
+  - type: DARKNESS
+    count: 1
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: This attack does 70 damage for each damage counter on your opponent’s Active
+      Pokémon.
+    type: DAMAGE
+    damage_value: 70
+  base_damage: 70
+  damage_modifier: ×
+  damage_text: 70×
+- id: punk_smash
+  name: Punk Smash
+  cost:
+  - type: DARKNESS
+    count: 1
+  - type: COLORLESS
+    count: 2
+  effects:
+  - text: Discard an Energy from this Pokémon.
+    type: DISCARD
+  base_damage: 160
+  damage_text: '160'

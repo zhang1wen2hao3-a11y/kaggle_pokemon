@@ -1,0 +1,27 @@
+id: 1312
+name: Pumpkaboo
+expansion: CRI
+collection_no: '40'
+stage: BASIC
+category: Basic Pokémon
+hp: 60
+type: PSYCHIC
+weakness:
+- DARKNESS
+resistance:
+- FIGHTING
+retreat: 2
+previous_stage: null
+species: Pumpkin
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: stampede
+  name: Stampede
+  cost:
+  - type: PSYCHIC
+    count: 1
+  effects: []
+  base_damage: 20
+  damage_text: '20'

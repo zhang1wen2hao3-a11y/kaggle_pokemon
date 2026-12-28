@@ -1,0 +1,36 @@
+id: 1295
+name: Bergmite
+expansion: CRI
+collection_no: '23'
+stage: BASIC
+category: Basic Pokémon
+hp: 80
+type: WATER
+weakness:
+- METAL
+resistance: null
+retreat: 2
+previous_stage: null
+species: Ice Chunk
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: chilly
+  name: Chilly
+  cost:
+  - type: WATER
+    count: 1
+  effects: []
+  base_damage: 10
+  damage_text: '10'
+- id: frost_breath
+  name: Frost Breath
+  cost:
+  - type: WATER
+    count: 1
+  - type: COLORLESS
+    count: 2
+  effects: []
+  base_damage: 50
+  damage_text: '50'

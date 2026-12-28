@@ -1,0 +1,39 @@
+id: 888
+name: Carkol
+expansion: ASC
+collection_no: '119'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 110
+type: FIGHTING
+weakness:
+- GRASS
+resistance: null
+retreat: 3
+previous_stage: Rolycoly
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: guard_press
+  name: Guard Press
+  cost:
+  - type: FIGHTING
+    count: 1
+  effects:
+  - text: During your opponent’s next turn, this Pokémon takes 20 less damage from
+      attacks (after applying Weakness and Resistance).
+    type: MODIFIER
+  base_damage: 20
+  damage_text: '20'
+- id: power_gem
+  name: Power Gem
+  cost:
+  - type: FIGHTING
+    count: 1
+  - type: COLORLESS
+    count: 2
+  effects: []
+  base_damage: 60
+  damage_text: '60'

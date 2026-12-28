@@ -1,0 +1,45 @@
+id: 688
+name: Spiritomb
+expansion: MEG
+collection_no: '87'
+stage: BASIC
+category: Basic Pokémon
+hp: 80
+type: DARKNESS
+weakness:
+- GRASS
+resistance: null
+retreat: 1
+previous_stage: null
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: mountain_breaker
+  name: Mountain Breaker
+  cost:
+  - type: DARKNESS
+    count: 1
+  effects:
+  - text: Discard the top card of your opponent’s deck.
+    type: DISCARD
+  base_damage: 10
+  damage_text: '10'
+abilities:
+- id: spiteful_swirl
+  name: Spiteful Swirl
+  effects:
+  - type: CONDITIONAL
+    text: If your Active {D} Pokémon is damaged by an attack from your opponent’s
+      Pokémon (even if your Active {D} Pokémon is Knocked Out), place 1 damage counter
+      on the Attacking Pokémon.
+    condition:
+      type: TEXT
+      text: your Active {D} Pokémon is damaged by an attack from your opponent’s Pokémon
+        (even if your Active {D} Pokémon is Knocked Out)
+    then:
+    - text: place 1 damage counter on the Attacking Pokémon.
+      type: DAMAGE
+      damage_value: 1
+    else: []

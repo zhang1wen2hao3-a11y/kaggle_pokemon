@@ -1,0 +1,40 @@
+id: 436
+name: Team Rocket's Orbeetle
+expansion: DRI
+collection_no: '89'
+stage: STAGE_2
+category: Stage 2 Pokémon
+hp: 130
+type: PSYCHIC
+weakness:
+- DARKNESS
+resistance:
+- FIGHTING
+retreat: 2
+previous_stage: Team Rocket's Dottler
+species: null
+rule: null
+rule_box: null
+category_tag: Trainer's Pokémon(Team Rocket)
+attacks:
+- id: psychic
+  name: Psychic
+  cost:
+  - type: PSYCHIC
+    count: 1
+  - type: COLORLESS
+    count: 2
+  effects:
+  - text: This attack does 40 more damage for each Energy attached to your opponent’s
+      Active Pokémon.
+    type: DAMAGE
+  base_damage: 40
+  damage_text: '40'
+abilities:
+- id: rocket_brain
+  name: Rocket Brain
+  effects:
+  - text: As often as you like during your turn, you may move 1 damage counter from
+      1 of your Team Rocket’s Pokémon to another of your Pokémon.
+    type: DAMAGE
+    damage_value: 1

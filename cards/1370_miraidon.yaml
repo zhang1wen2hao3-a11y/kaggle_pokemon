@@ -1,0 +1,46 @@
+id: 1370
+name: Miraidon
+expansion: PBL
+collection_no: '28'
+stage: BASIC
+category: Basic Pokémon
+hp: 120
+type: LIGHTNING
+weakness:
+- FIGHTING
+resistance: null
+retreat: 1
+previous_stage: null
+species: Paradox
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: thunder
+  name: Thunder
+  cost:
+  - type: LIGHTNING
+    count: 2
+  effects:
+  - text: This Pokémon also does 30 damage to itself.
+    type: DAMAGE
+    damage_value: 30
+  base_damage: 90
+  damage_text: '90'
+abilities:
+- id: photon_cord
+  name: Photon Cord
+  effects:
+  - type: CONDITIONAL
+    text: If this Pokémon is in the Active Spot and is Knocked Out by damage from
+      an attack from your opponent’s Pokémon, move up to 2 Basic {L} Energy cards
+      from this Pokémon to 1 of your Benched Pokémon.
+    condition:
+      type: TEXT
+      text: this Pokémon is in the Active Spot and is Knocked Out by damage from an
+        attack from your opponent’s Pokémon
+    then:
+    - text: move up to 2 Basic {L} Energy cards from this Pokémon to 1 of your Benched
+        Pokémon.
+      type: MOVE
+    else: []

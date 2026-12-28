@@ -1,0 +1,50 @@
+id: 244
+name: Jolteon ex
+expansion: PRE
+collection_no: '30'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 260
+type: LIGHTNING
+weakness:
+- FIGHTING
+resistance: null
+retreat: null
+previous_stage: Eevee
+species: null
+rule: Pokémon ex
+rule_box: Pokémon ex
+category_tag: Tera(Stellar)
+attacks:
+- id: flashing_spear
+  name: Flashing Spear
+  cost:
+  - type: LIGHTNING
+    count: 1
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: You may discard up to 2 Basic Energy from your Benched Pokémon. This attack
+      does 90 more damage for each card you discarded in this way.
+    type: DAMAGE
+  base_damage: 60
+  damage_text: '60'
+- id: dravite
+  name: Dravite
+  cost:
+  - type: FIRE
+    count: 1
+  - type: WATER
+    count: 1
+  - type: LIGHTNING
+    count: 1
+  effects:
+  - text: During your next turn, this Pokémon can’t use attacks.
+    type: RESTRICTION
+  base_damage: 280
+  damage_text: '280'
+effects:
+- text: As long as this Pokémon is on your Bench, prevent all damage done to this
+    Pokémon by attacks (both yours and your opponent’s).
+  type: PREVENT
+  name: Tera

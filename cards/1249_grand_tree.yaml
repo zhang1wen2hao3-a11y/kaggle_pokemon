@@ -1,0 +1,25 @@
+id: 1249
+name: Grand Tree
+expansion: SCR
+collection_no: '136'
+stage: STADIUM
+category: Stadium
+hp: null
+type: null
+weakness: null
+resistance: null
+retreat: null
+previous_stage: null
+species: null
+rule: ACE SPEC
+rule_box: ACE SPEC
+category_tag: null
+effects:
+- text: Once during each player’s turn, that player may search their deck for a Stage
+    1 Pokémon that evolves from 1 of their Basic Pokémon and put it onto that Pokémon
+    to evolve it. If that Pokémon was evolved in this way, that player may search
+    their deck for a Stage 2 Pokémon that evolves from that Pokémon and put it onto
+    that Pokémon to evolve it. Then, that player shuffles their deck. (Players can’t
+    evolve a Basic Pokémon during their first turn or a Basic Pokémon that was put
+    into play this turn.)
+  type: SEARCH

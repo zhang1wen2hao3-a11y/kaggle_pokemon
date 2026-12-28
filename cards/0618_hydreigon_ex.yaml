@@ -1,0 +1,45 @@
+id: 618
+name: Hydreigon ex
+expansion: WHT
+collection_no: '67'
+stage: STAGE_2
+category: Stage 2 Pokémon
+hp: 330
+type: DARKNESS
+weakness:
+- GRASS
+resistance: null
+retreat: 3
+previous_stage: Zweilous
+species: null
+rule: Pokémon ex
+rule_box: Pokémon ex
+category_tag: null
+attacks:
+- id: dark_bite
+  name: Dark Bite
+  cost:
+  - type: DARKNESS
+    count: 3
+  - type: COLORLESS
+    count: 2
+  effects:
+  - text: During your opponent’s next turn, the Defending Pokémon can’t retreat.
+    type: RESTRICTION
+  base_damage: 200
+  damage_text: '200'
+abilities:
+- id: greedy_eater
+  name: Greedy Eater
+  effects:
+  - type: CONDITIONAL
+    text: If your opponent’s Basic Pokémon is Knocked Out by damage from an attack
+      used by this Pokémon, take 1 more Prize card.
+    condition:
+      type: TEXT
+      text: your opponent’s Basic Pokémon is Knocked Out by damage from an attack
+        used by this Pokémon
+    then:
+    - text: take 1 more Prize card.
+      type: TEXT
+    else: []

@@ -1,0 +1,37 @@
+id: 428
+name: Team Rocket's Ampharos
+expansion: DRI
+collection_no: '74'
+stage: STAGE_2
+category: Stage 2 Pokémon
+hp: 140
+type: LIGHTNING
+weakness:
+- FIGHTING
+resistance: null
+retreat: 2
+previous_stage: Team Rocket's Flaaffy
+species: null
+rule: null
+rule_box: null
+category_tag: Trainer's Pokémon(Team Rocket)
+attacks:
+- id: head_bolt
+  name: Head Bolt
+  cost:
+  - type: LIGHTNING
+    count: 1
+  - type: COLORLESS
+    count: 2
+  effects: []
+  base_damage: 140
+  damage_text: '140'
+abilities:
+- id: darkest_impulse
+  name: Darkest Impulse
+  effects:
+  - text: Whenever your opponent plays a Pokémon from their hand to evolve 1 of their
+      Pokémon, put 4 damage counters on that Pokémon. The effect of Darkest Impulse
+      doesn’t stack.
+    type: DAMAGE
+    damage_value: 4

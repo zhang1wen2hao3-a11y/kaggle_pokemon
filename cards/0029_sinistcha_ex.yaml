@@ -1,0 +1,42 @@
+id: 29
+name: Sinistcha ex
+expansion: TWM
+collection_no: '23'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 240
+type: GRASS
+weakness:
+- FIRE
+resistance: null
+retreat: 1
+previous_stage: Poltchageist
+species: null
+rule: Pokémon ex
+rule_box: Pokémon ex
+category_tag: null
+attacks:
+- id: re_brew
+  name: Re-Brew
+  cost:
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: Put 2 damage counters on 1 of your opponent’s Pokémon for each Basic {G}
+      Energy card in your discard pile. Then, shuffle those Energy cards into your
+      deck.
+    type: DAMAGE
+    damage_value: 2
+- id: matcha_splash
+  name: Matcha Splash
+  cost:
+  - type: GRASS
+    count: 1
+  - type: COLORLESS
+    count: 1
+  effects:
+  - text: Heal 30 damage from each of your Pokémon.
+    type: HEAL
+    heal_count: 30
+  base_damage: 120
+  damage_text: '120'

@@ -1,0 +1,54 @@
+id: 550
+name: Haxorus
+expansion: BLK
+collection_no: '70'
+stage: STAGE_2
+category: Stage 2 Pokémon
+hp: 170
+type: DRAGON
+weakness: null
+resistance: null
+retreat: 3
+previous_stage: Fraxure
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: cross_cut
+  name: Cross-Cut
+  cost:
+  - type: COLORLESS
+    count: 2
+  effects:
+  - type: CONDITIONAL
+    text: If your opponent’s Active Pokémon is an Evolution Pokémon, this attack does
+      80 more damage.
+    condition:
+      type: TEXT
+      text: your opponent’s Active Pokémon is an Evolution Pokémon
+    then:
+    - text: this attack does 80 more damage.
+      type: DAMAGE
+    else: []
+  base_damage: 80
+  damage_text: '80'
+- id: axe_blast
+  name: Axe Blast
+  cost:
+  - type: FIGHTING
+    count: 1
+  - type: METAL
+    count: 1
+  - type: COLORLESS
+    count: 1
+  effects:
+  - type: CONDITIONAL
+    text: If your opponent’s Active Pokémon is a Basic Pokémon, it is Knocked Out.
+    condition:
+      type: TEXT
+      text: your opponent’s Active Pokémon is a Basic Pokémon
+    then:
+    - text: it is Knocked Out.
+      type: KNOCKOUT
+    else: []

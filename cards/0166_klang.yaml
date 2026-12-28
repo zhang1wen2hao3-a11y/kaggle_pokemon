@@ -1,0 +1,30 @@
+id: 166
+name: Klang
+expansion: SCR
+collection_no: '100'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 90
+type: METAL
+weakness:
+- FIRE
+resistance:
+- GRASS
+retreat: 3
+previous_stage: Klink
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: iron_tackle
+  name: Iron Tackle
+  cost:
+  - type: COLORLESS
+    count: 2
+  effects:
+  - text: This Pokémon also does 20 damage to itself.
+    type: DAMAGE
+    damage_value: 20
+  base_damage: 60
+  damage_text: '60'

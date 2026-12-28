@@ -1,0 +1,43 @@
+id: 407
+name: Team Rocket's Moltres ex
+expansion: DRI
+collection_no: '31'
+stage: BASIC
+category: Basic Pokémon
+hp: 220
+type: FIRE
+weakness:
+- LIGHTNING
+resistance:
+- FIGHTING
+retreat: 2
+previous_stage: null
+species: null
+rule: Pokémon ex
+rule_box: Pokémon ex
+category_tag: Trainer's Pokémon(Team Rocket)
+attacks:
+- id: flame_screen
+  name: Flame Screen
+  cost:
+  - type: FIRE
+    count: 1
+  - type: COLORLESS
+    count: 2
+  effects:
+  - text: During your opponent’s next turn, this Pokémon takes 50 less damage from
+      attacks (after applying Weakness and Resistance).
+    type: MODIFIER
+  base_damage: 110
+  damage_text: '110'
+- id: evil_incineration
+  name: Evil Incineration
+  cost:
+  - type: FIRE
+    count: 1
+  - type: COLORLESS
+    count: 3
+  effects:
+  - text: Discard a Team Rocket’s Energy from this Pokémon. If you do, discard your
+      opponent’s Active Pokémon and all attached cards.
+    type: DISCARD

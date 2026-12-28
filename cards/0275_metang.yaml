@@ -1,0 +1,35 @@
+id: 275
+name: Metang
+expansion: JTG
+collection_no: '62'
+stage: STAGE_1
+category: Stage 1 Pokémon
+hp: 100
+type: PSYCHIC
+weakness:
+- DARKNESS
+resistance:
+- FIGHTING
+retreat: 2
+previous_stage: Beldum
+species: null
+rule: null
+rule_box: null
+category_tag: null
+attacks:
+- id: psypunch
+  name: Psypunch
+  cost:
+  - type: PSYCHIC
+    count: 1
+  effects: []
+  base_damage: 30
+  damage_text: '30'
+- id: zen_headbutt
+  name: Zen Headbutt
+  cost:
+  - type: PSYCHIC
+    count: 2
+  effects: []
+  base_damage: 50
+  damage_text: '50'
