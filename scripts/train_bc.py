@@ -394,6 +394,7 @@ def main() -> None:
         model.train()
         order = rng.permutation(train_idx)
         running = 0.0
+        running_parts: dict[str, float] = {}
         n_batches = 0
         for start in range(0, len(order), args.batch_size):
             if args.max_steps and step >= args.max_steps:
@@ -418,6 +419,8 @@ def main() -> None:
             optimizer.step()
             step += 1
             running += float(total.item())
+            for key, value in parts.items():
+                running_parts[key] = running_parts.get(key, 0.0) + float(value.item())
             n_batches += 1
             if step % 10 == 0:
                 print(
@@ -429,6 +432,9 @@ def main() -> None:
             if args.max_steps and step >= args.max_steps:
                 break
         train_loss = running / max(1, n_batches)
+        train_parts = {
+            key: value / max(1, n_batches) for key, value in running_parts.items()
+        }
         val = (
             evaluate(
                 model, store, val_idx, device, args.batch_size,
@@ -437,10 +443,20 @@ def main() -> None:
             if len(val_idx)
             else {}
         )
-        row = {"epoch": epoch, "step": step, "train_total": train_loss, "val": val}
+        row = {
+            "epoch": epoch,
+            "step": step,
+            "train_total": train_loss,
+            "train_parts": train_parts,
+            "val": val,
+        }
         with open(log_path, "a", encoding="utf-8") as fh:
             fh.write(json.dumps(row, ensure_ascii=False) + "\n")
-        print(f"epoch {epoch} train_total={train_loss:.4f} val={val}", flush=True)
+        print(
+            f"epoch {epoch} train_total={train_loss:.4f} "
+            f"train_parts={train_parts} val={val}",
+            flush=True,
+        )
         if args.max_steps and step >= args.max_steps:
             break
 
