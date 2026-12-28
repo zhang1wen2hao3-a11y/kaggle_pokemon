@@ -50,7 +50,12 @@ def _first_round_win_flags(steps: list) -> dict[int, tuple[int, int]]:
 def match_winner(rewards: list) -> int | None:
     if len(rewards) < 2:
         return None
-    a, b = float(rewards[0]), float(rewards[1])
+    if rewards[0] is None or rewards[1] is None:
+        return None
+    try:
+        a, b = float(rewards[0]), float(rewards[1])
+    except (TypeError, ValueError):
+        return None
     if a > b:
         return 0
     if b > a:

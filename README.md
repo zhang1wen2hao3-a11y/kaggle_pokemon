@@ -493,3 +493,26 @@ min_count / max_count [B]       # 可选：host 选择数量约束
 ```
 
 当前 32 个测试通过。尚未实现：训练循环与损失函数；全量帧物化尚未执行（只做了小切片）。
+
+## BC smoke test（小切片）
+
+`scripts/train_bc.py` 是给 `slice_v0` 之类小物化切片用的最小 BC 训练脚本：
+
+- 从 `episode_*.npz` 读取 token batch、teacher-forcing 的 `pick + STOP`、value 和预测头标签；
+- 支持零 pick 帧、`min_count` / `max_count` 约束；
+- 默认按 episode 级划分 train/val/test，避免同局泄漏；
+- loss：policy CE + value MSE + 可选预测头（count Poisson、next-action CE、threat BCE，全部带 mask）；
+- 输出 `train_log.jsonl`、`test_metrics.json` 和 `checkpoint.pt`。
+
+```bash
+/home/zhang/venvs/ptcg-torch214/bin/python3.10 scripts/train_bc.py \
+  --data-dir data/bc_materialize/slice_v0 \
+  --output-dir runs/bc_slice_probe4m \
+  --preset probe_4m \
+  --device cuda \
+  --epochs 3 \
+  --batch-size 8
+```
+
+本地 CPU smoke 已验证：完整 `slice_v0` 可加载（14 episodes / 4,014 frames），单 epoch 训练、`joint` injection、checkpoint 重载和测试评估均可跑通。全量 by_deck 物化尚未完成，届时需要改成分片/lazy loader。
+

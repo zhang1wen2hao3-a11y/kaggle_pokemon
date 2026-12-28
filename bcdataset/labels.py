@@ -452,7 +452,13 @@ class EpisodeLabels:
             return None, False
         if seat < 0 or seat >= len(self.rewards):
             return None, False
-        reward = float(self.rewards[seat])
+        raw = self.rewards[seat]
+        if raw is None:
+            return None, False
+        try:
+            reward = float(raw)
+        except (TypeError, ValueError):
+            return None, False
         return (1.0 if reward > 0 else -1.0), True
 
     def labels_for(self, decision_index: int) -> dict[str, Any]:

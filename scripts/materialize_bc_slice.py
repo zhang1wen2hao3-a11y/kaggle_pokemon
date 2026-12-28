@@ -214,8 +214,15 @@ def _materialize_episode(
 
             value_masks.append(bool(labels["value_mask"]))
             value_values.append(float(labels["value"] if labels["value"] is not None else 0.0))
-            if seat < len(rewards):
-                reward = float(rewards[seat])
+            raw_reward = rewards[seat] if seat < len(rewards) else None
+            if raw_reward is not None:
+                try:
+                    reward = float(raw_reward)
+                except (TypeError, ValueError):
+                    reward = None
+            else:
+                reward = None
+            if reward is not None:
                 match_values.append(1.0 if reward > 0 else (-1.0 if reward < 0 else 0.0))
                 match_value_masks.append(True)
             else:
@@ -368,50 +375,74 @@ def main() -> None:
         rows = sorted(rows, key=lambda r: int(r["episode_id"]))
         chosen[category] = rows[: args.episodes_per_category]
 
-    all_meta: list[dict] = []
-    all_frames: list[dict] = []
     manifest_out = {
         "output_dir": str(out_dir),
         "cache": args.cache,
         "episodes_per_category": args.episodes_per_category,
         "categories": sorted(chosen),
         "episodes": [],
+        "failures": [],
     }
     total_frames = 0
-    for category, rows in chosen.items():
-        for row in rows:
-            episode_id = int(row["episode_id"])
-            path = Path(row["new_path"])
-            meta = selected[episode_id]
-            selected_seats = [
-                seat
-                for seat in (0, 1)
-                if meta.get(f"score{seat}") is not None and float(meta[f"score{seat}"]) >= 1050
-            ]
-            replay = json.loads(path.read_text(encoding="utf-8"))
-            arrays, info, meta_rows = _materialize_episode(
-                replay, episode_id, category, selected_seats, cache
-            )
-            out_path = out_dir / f"episode_{episode_id}.npz"
-            np.savez_compressed(out_path, **arrays)
-            info["path"] = str(path)
-            info["npz"] = str(out_path)
-            manifest_out["episodes"].append(info)
-            all_meta.extend(meta_rows)
-            total_frames += len(meta_rows)
-            print(
-                f"{category} episode={episode_id} seats={selected_seats} "
-                f"frames={len(meta_rows)} rounds={info['rounds']}",
-                flush=True,
-            )
+    failures: list[dict] = []
+    frames_path = out_dir / "frames.jsonl"
+    failures_path = out_dir / "failures.jsonl"
+    failures_path.write_text("", encoding="utf-8")
+    with open(frames_path, "w", encoding="utf-8") as frames_fh:
+        for category, rows in chosen.items():
+            for row in rows:
+                episode_id = int(row["episode_id"])
+                path = Path(row["new_path"])
+                try:
+                    meta = selected[episode_id]
+                    selected_seats = [
+                        seat
+                        for seat in (0, 1)
+                        if meta.get(f"score{seat}") is not None
+                        and float(meta[f"score{seat}"]) >= 1050
+                    ]
+                    replay = json.loads(path.read_text(encoding="utf-8"))
+                    arrays, info, meta_rows = _materialize_episode(
+                        replay, episode_id, category, selected_seats, cache
+                    )
+                    out_path = out_dir / f"episode_{episode_id}.npz"
+                    np.savez_compressed(out_path, **arrays)
+                except Exception as exc:  # keep the bulk run going
+                    failure = {
+                        "episode_id": episode_id,
+                        "category": category,
+                        "path": str(path),
+                        "error": repr(exc),
+                    }
+                    failures.append(failure)
+                    with open(failures_path, "a", encoding="utf-8") as fail_fh:
+                        fail_fh.write(json.dumps(failure, ensure_ascii=False) + "\n")
+                    print(
+                        f"FAILED {category} episode={episode_id}: {exc!r}",
+                        flush=True,
+                    )
+                    continue
+                info["path"] = str(path)
+                info["npz"] = str(out_path)
+                manifest_out["episodes"].append(info)
+                for meta_row in meta_rows:
+                    frames_fh.write(json.dumps(meta_row, ensure_ascii=False) + "\n")
+                frames_fh.flush()
+                total_frames += len(meta_rows)
+                print(
+                    f"{category} episode={episode_id} seats={selected_seats} "
+                    f"frames={len(meta_rows)} rounds={info['rounds']}",
+                    flush=True,
+                )
 
+    manifest_out["failures"] = failures
     (out_dir / "manifest.json").write_text(
         json.dumps(manifest_out, ensure_ascii=False, indent=2), encoding="utf-8"
     )
-    with open(out_dir / "frames.jsonl", "w", encoding="utf-8") as fh:
-        for row in all_meta:
-            fh.write(json.dumps(row, ensure_ascii=False) + "\n")
-    print(f"total frames {total_frames} -> {out_dir}", flush=True)
+    print(
+        f"total frames {total_frames} -> {out_dir} failures={len(failures)}",
+        flush=True,
+    )
 
 
 if __name__ == "__main__":
