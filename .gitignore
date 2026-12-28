@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+out/
+
+# local reference snapshot (not part of implementation)
+docs/# 14th Place Solution _ Kaggle.html
+docs/# 14th Place Solution _ Kaggle_files/

@@ -1,0 +1,330 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#157f9e"/>
+    </marker>
+    <marker id="arrowSoft" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#5d9fb2"/>
+    </marker>
+    <marker id="arrowRed" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#d9534f"/>
+    </marker>
+  </defs>
+
+  <style>
+    text { font-family: "Microsoft YaHei UI", "Microsoft YaHei", "Noto Sans CJK SC", "PingFang SC", sans-serif; fill: #12394f; }
+    .title { font-size: 31px; font-weight: 700; fill: #0b3d5c; }
+    .subtitle { font-size: 15.5px; fill: #44788d; }
+    .hypo-b { font-size: 16.5px; font-weight: 700; fill: #0d6785; }
+    .hypo { font-size: 13.5px; fill: #28566b; }
+    .panel-title { font-size: 21px; font-weight: 700; fill: #ffffff; }
+    .box-title { font-size: 15px; font-weight: 700; fill: #0e6f8c; }
+    .box-title-warm { font-size: 15px; font-weight: 700; fill: #a55d22; }
+    .box-title-purple { font-size: 15px; font-weight: 700; fill: #62489e; }
+    .box-title-red { font-size: 15px; font-weight: 700; fill: #b2403e; }
+    .text { font-size: 12.8px; fill: #234e60; }
+    .small { font-size: 11.6px; fill: #3d6577; }
+    .tiny { font-size: 10.8px; fill: #537484; }
+    .strong { font-weight: 700; fill: #12394f; }
+    .chip { font-size: 11.5px; font-weight: 700; fill: #ffffff; }
+    .arrow-label { font-size: 11px; fill: #34788e; }
+    .red { fill: #c34b48; font-weight: 700; }
+    .purple { fill: #62489e; font-weight: 700; }
+    .mono { font-family: "Cascadia Mono", "Consolas", "DejaVu Sans Mono", monospace; }
+  </style>
+
+  <rect x="0" y="0" width="1600" height="1000" fill="#f5fbfc"/>
+
+  <!-- header -->
+  <text x="25" y="36" class="title">Card-aware Transformer Policy &amp; Value Network</text>
+  <text x="25" y="61" class="subtitle">CAT-PV v0 · 16M 原型，尺寸可配置 · 新增预测头与 belief 输入接口（设计稿，待评审；本版不训练、不物化帧）</text>
+
+  <rect x="25" y="74" width="1550" height="44" rx="9" fill="#e8f6fb" stroke="#b8dfeb"/>
+  <text x="42" y="102" class="hypo-b">设计假设：Encode structure. Learn strategy.</text>
+  <text x="475" y="94" class="hypo">从引擎 DSL 构造卡牌节点图，经 CardProgram Transformer 得到语义缓存；对局时把「状态 / 附着 / 合法选项」统一编码为</text>
+  <text x="475" y="112" class="hypo">token，由 Joint Encoder 联合建模。隐藏信息只作为预测头的训练标签，再以可选 belief token 回喂输入。</text>
+
+  <!-- ================= LEFT PANEL ================= -->
+  <rect x="25" y="130" width="420" height="848" rx="12" fill="#fbfeff" stroke="#8fcbd9" stroke-width="1.5"/>
+  <path d="M37,130 H433 Q445,130 445,142 V174 H25 V142 Q25,130 37,130 Z" fill="#0f7f9d"/>
+  <text x="43" y="159" class="panel-title">1　输入与 Token</text>
+
+  <!-- A static -->
+  <rect x="40" y="188" width="390" height="180" rx="8" fill="#eef9fc" stroke="#b7dfe9"/>
+  <text x="53" y="212" class="box-title">A. 卡牌知识（静态 DSL）</text>
+
+  <rect x="53" y="224" width="94" height="58" rx="5" fill="#d9eef5" stroke="#9fcfdd"/>
+  <text x="61" y="247" class="small strong">卡牌定义</text>
+  <text x="61" y="265" class="tiny">来自引擎 DSL / 卡表</text>
+
+  <path d="M147,253 H160" stroke="#5d9fb2" stroke-width="1.5" marker-end="url(#arrowSoft)"/>
+
+  <rect x="166" y="224" width="250" height="58" rx="5" fill="#ffffff" stroke="#b7dfe9"/>
+  <text x="176" y="243" class="small strong">CARD → ATTACK / ABILITY → EFFECT</text>
+  <text x="176" y="260" class="tiny">→ TARGET / CONDITION；边：cost, deals, targets,</text>
+  <text x="176" y="275" class="tiny">modifies, triggers, evolves_from …</text>
+
+  <path d="M145,283 V294" stroke="#5d9fb2" stroke-width="1.5" marker-end="url(#arrowSoft)"/>
+  <rect x="53" y="298" width="216" height="34" rx="6" fill="#0e7f9e"/>
+  <text x="65" y="320" class="chip">CardProgram Transformer（离线）</text>
+  <path d="M269,315 H286" stroke="#5d9fb2" stroke-width="1.5" marker-end="url(#arrowSoft)"/>
+  <rect x="292" y="298" width="124" height="34" rx="6" fill="#e4f1f6" stroke="#9fcfdd"/>
+  <text x="302" y="320" class="strong small">语义缓存 cache</text>
+
+  <rect x="53" y="343" width="72" height="21" rx="4" fill="#d8edf4"/>
+  <text x="62" y="358" class="tiny strong">CardVec</text>
+  <rect x="133" y="343" width="82" height="21" rx="4" fill="#d8edf4"/>
+  <text x="141" y="358" class="tiny strong">SourceVec</text>
+  <rect x="223" y="343" width="82" height="21" rx="4" fill="#d8edf4"/>
+  <text x="232" y="358" class="tiny strong">EffectVec</text>
+  <text x="316" y="358" class="tiny">查表使用</text>
+
+  <!-- B dynamic -->
+  <rect x="40" y="380" width="390" height="430" rx="8" fill="#eef9fc" stroke="#b7dfe9"/>
+  <text x="53" y="404" class="box-title">B. 当前决策图（动态）</text>
+
+  <!-- token rows -->
+  <rect x="53" y="418" width="50" height="24" rx="4" fill="#0e7f9e"/>
+  <text x="62" y="435" class="chip">ROOT</text>
+  <text x="115" y="427" class="small strong">全局根：回合 / 阶段 / 各类计数 / 奖赏与牌库数 / 选择统计</text>
+  <text x="115" y="443" class="tiny">特征投影后成为一个 ROOT token</text>
+
+  <rect x="53" y="457" width="50" height="24" rx="4" fill="#2b8ca8"/>
+  <text x="79" y="474" class="chip">E</text>
+  <text x="115" y="466" class="small strong">实体：场上宝可梦、手牌、弃牌、被查看的牌</text>
+  <text x="115" y="482" class="tiny">HP / 伤害 / 区域 / 归属 / 状态 / 招式条件</text>
+
+  <rect x="53" y="496" width="50" height="24" rx="4" fill="#3a9db5"/>
+  <text x="79" y="513" class="chip">T</text>
+  <text x="115" y="505" class="small strong">附着：能量 / 工具 / 进化前身（pre-evolution）</text>
+  <text x="115" y="521" class="tiny">带 host（宿主）关系边；也可作为牌库搜索目标</text>
+
+  <rect x="53" y="535" width="50" height="24" rx="4" fill="#5c7fb0"/>
+  <text x="61" y="552" class="chip">CTX</text>
+  <text x="115" y="544" class="small strong">上下文：选择根 / 效果帧 / 牌库条目 / 修饰器</text>
+  <text x="115" y="560" class="tiny">回合事实、己方及对方已知手牌；带 role 嵌入</text>
+
+  <rect x="53" y="579" width="34" height="24" rx="4" fill="#dd7b4f"/>
+  <text x="62" y="596" class="chip">A</text>
+  <rect x="91" y="579" width="34" height="24" rx="4" fill="#dd7b4f"/>
+  <text x="100" y="596" class="chip">B</text>
+  <rect x="129" y="579" width="34" height="24" rx="4" fill="#dd7b4f"/>
+  <text x="138" y="596" class="chip">C</text>
+  <text x="176" y="588" class="small strong">合法选项：每项 1 个 token（不是固定 64 槽）</text>
+  <text x="176" y="604" class="tiny">类型 + card/source/effect 指针 + 目标 + 数量</text>
+
+  <rect x="53" y="618" width="66" height="24" rx="4" fill="#71849a"/>
+  <text x="61" y="635" class="chip">STOP</text>
+  <text x="129" y="631" class="small">终止符：与选项一起打分；不计入选项 token 数</text>
+
+  <line x1="53" y1="654" x2="417" y2="654" stroke="#cfe4eb"/>
+  <text x="53" y="675" class="small strong">序列容量（可配）</text>
+  <text x="53" y="695" class="small">状态/上下文 ≤ 160 + 合法选项 ≤ 64 + STOP 1 → 总上限 225</text>
+  <text x="53" y="715" class="tiny">重复牌按「卡牌 ID + 计数」折叠；通常实际为 80–140 个 token。</text>
+  <text x="53" y="735" class="tiny">每个 token 内容 = 静态 cache 查表 + 动态字段 + 类型/角色嵌入。</text>
+  <text x="53" y="755" class="tiny">选项 token 是「指向状态实体 / 卡牌 / 效果」的指针式 token。</text>
+
+  <!-- bottom strip -->
+  <rect x="40" y="825" width="390" height="137" rx="8" fill="#e9f5f9" stroke="#b7dfe9"/>
+  <text x="53" y="849" class="box-title">联合输入序列（集合，无绝对位置）</text>
+  <rect x="53" y="860" width="42" height="22" rx="4" fill="#0e7f9e"/>
+  <text x="62" y="876" class="chip">ROOT</text>
+  <rect x="103" y="860" width="34" height="22" rx="4" fill="#2b8ca8"/>
+  <text x="113" y="876" class="chip">E</text>
+  <rect x="145" y="860" width="34" height="22" rx="4" fill="#3a9db5"/>
+  <text x="155" y="876" class="chip">T</text>
+  <rect x="187" y="860" width="42" height="22" rx="4" fill="#5c7fb0"/>
+  <text x="196" y="876" class="chip">CTX</text>
+  <rect x="237" y="860" width="82" height="22" rx="4" fill="#dd7b4f"/>
+  <text x="246" y="876" class="chip">A B C …</text>
+  <rect x="327" y="860" width="50" height="22" rx="4" fill="#71849a"/>
+  <text x="336" y="876" class="chip">STOP</text>
+  <text x="53" y="908" class="tiny">结构由 token 类型、role、指针与关系边表达，不塞手工策略特征。</text>
+  <text x="53" y="930" class="tiny">ROOT 供 value 读出；状态与选项 token 共同构成 memory。</text>
+  <text x="53" y="950" class="tiny">所有 token 经统一投影进入 encoder；padding 统一掩码。</text>
+
+  <!-- ================= MIDDLE PANEL ================= -->
+  <rect x="465" y="130" width="515" height="848" rx="12" fill="#fbfeff" stroke="#8fcbd9" stroke-width="1.5"/>
+  <path d="M477,130 H968 Q980,130 980,142 V174 H465 V142 Q465,130 477,130 Z" fill="#0f7f9d"/>
+  <text x="483" y="159" class="panel-title">2　Joint Encoder</text>
+
+  <!-- input -->
+  <rect x="480" y="188" width="485" height="54" rx="7" fill="#e8f5f9" stroke="#a9d6e2"/>
+  <text x="493" y="211" class="box-title">状态 + 合法选项 token（同一序列）</text>
+  <text x="493" y="230" class="small">token 投影 + 类型/角色嵌入；padding mask 统一交给每一层</text>
+
+  <path d="M722,242 V258" stroke="#157f9e" stroke-width="1.6" marker-end="url(#arrow)"/>
+
+  <!-- pre 6 -->
+  <rect x="480" y="263" width="485" height="145" rx="8" fill="#e6f6fa" stroke="#2c8ba8" stroke-width="1.4"/>
+  <text x="493" y="287" class="box-title">Joint Encoder · 前 6 层（layers 0–5）</text>
+  <rect x="493" y="297" width="60" height="27" rx="4" fill="#ffffff" stroke="#a9d6e2"/>
+  <text x="507" y="315" class="small strong">Norm</text>
+  <path d="M553,310 H566" stroke="#5d9fb2" stroke-width="1.3" marker-end="url(#arrowSoft)"/>
+  <rect x="571" y="297" width="158" height="27" rx="4" fill="#ffffff" stroke="#a9d6e2"/>
+  <text x="580" y="315" class="small strong">Global self-attention</text>
+  <path d="M729,310 H742" stroke="#5d9fb2" stroke-width="1.3" marker-end="url(#arrowSoft)"/>
+  <rect x="747" y="297" width="132" height="27" rx="4" fill="#fff3e7" stroke="#e3b58a"/>
+  <text x="756" y="315" class="small strong">Relation Mixer</text>
+  <rect x="493" y="337" width="60" height="27" rx="4" fill="#ffffff" stroke="#a9d6e2"/>
+  <text x="507" y="355" class="small strong">Norm</text>
+  <path d="M553,350 H566" stroke="#5d9fb2" stroke-width="1.3" marker-end="url(#arrowSoft)"/>
+  <rect x="571" y="337" width="158" height="27" rx="4" fill="#ffffff" stroke="#a9d6e2"/>
+  <text x="580" y="355" class="small strong">Feed-forward (MLP)</text>
+  <text x="747" y="354" class="tiny">残差连接；×6 层</text>
+  <text x="493" y="386" class="tiny">全局自注意力覆盖所有 token；Relation Mixer 只在类型化边上传消息，二者都残差相加。</text>
+  <text x="493" y="400" class="tiny">典型边：host/attachment、pre-evolution、option → card/source/effect/target。</text>
+
+  <path d="M722,408 V424" stroke="#157f9e" stroke-width="1.6" marker-end="url(#arrow)"/>
+
+  <!-- pred heads -->
+  <rect x="480" y="428" width="485" height="115" rx="8" fill="#fff3e6" stroke="#e3a26b" stroke-width="1.4"/>
+  <text x="493" y="452" class="box-title-warm">预测头（读取前 6 层；只依赖可见 token）</text>
+  <rect x="493" y="461" width="78" height="27" rx="5" fill="#e59a5a"/>
+  <text x="503" y="479" class="chip">对手手牌</text>
+  <rect x="579" y="461" width="78" height="27" rx="5" fill="#e59a5a"/>
+  <text x="589" y="479" class="chip">对手牌库</text>
+  <rect x="665" y="461" width="78" height="27" rx="5" fill="#e59a5a"/>
+  <text x="675" y="479" class="chip">对手奖赏</text>
+  <rect x="751" y="461" width="86" height="27" rx="5" fill="#e59a5a"/>
+  <text x="760" y="479" class="chip">下一动作类型</text>
+  <rect x="845" y="461" width="86" height="27" rx="5" fill="#e59a5a"/>
+  <text x="854" y="479" class="chip">威胁 / 斩杀</text>
+  <text x="493" y="508" class="small">每个 head：predict → summarize（期望卡向量 / 熵 / 概率）</text>
+  <text x="493" y="524" class="small">→ 1 个 belief token 输入；标签缺失 mask。</text>
+  <text x="493" y="541" class="tiny">oracle 真值只进 loss；value head 保持 blind。</text>
+
+  <path d="M722,543 V558" stroke="#157f9e" stroke-width="1.6" marker-end="url(#arrow)"/>
+
+  <!-- belief interface -->
+  <rect x="480" y="562" width="485" height="72" rx="8" fill="#f2edff" stroke="#9b7fd1" stroke-width="1.4"/>
+  <text x="493" y="585" class="box-title-purple">Belief 输入接口（新增）</text>
+  <text x="493" y="604" class="text">summarize → MLP → K 个 belief token；以额外 token 注入到 layer 6 之前。</text>
+  <text x="493" y="623" class="tiny">injection = off / stopgrad / joint；可学习 gate 初值为 0；不改变状态/选项 token 的 id 语义。</text>
+
+  <path d="M722,634 V652" stroke="#157f9e" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <text x="731" y="649" class="tiny" style="fill:#62489e;">K belief tokens</text>
+
+  <!-- post 4 -->
+  <rect x="480" y="657" width="485" height="120" rx="8" fill="#e6f6fa" stroke="#2c8ba8" stroke-width="1.4"/>
+  <text x="493" y="681" class="box-title">Joint Encoder · 后 4 层（输入含 K 个 belief token）</text>
+  <rect x="493" y="691" width="60" height="27" rx="4" fill="#ffffff" stroke="#a9d6e2"/>
+  <text x="507" y="709" class="small strong">Norm</text>
+  <path d="M553,704 H566" stroke="#5d9fb2" stroke-width="1.3" marker-end="url(#arrowSoft)"/>
+  <rect x="571" y="691" width="158" height="27" rx="4" fill="#ffffff" stroke="#a9d6e2"/>
+  <text x="580" y="709" class="small strong">Global self-attention</text>
+  <path d="M729,704 H742" stroke="#5d9fb2" stroke-width="1.3" marker-end="url(#arrowSoft)"/>
+  <rect x="747" y="691" width="132" height="27" rx="4" fill="#fff3e7" stroke="#e3b58a"/>
+  <text x="756" y="709" class="small strong">Relation Mixer</text>
+  <text x="493" y="743" class="tiny">belief token 与所有 state / context / option token 一起做全局注意力；关系边继续生效。</text>
+  <text x="493" y="761" class="tiny">输出：上下文化 ROOT / 状态 / 选项 / belief 表示。</text>
+
+  <path d="M722,777 V794" stroke="#157f9e" stroke-width="1.6" marker-end="url(#arrow)"/>
+
+  <!-- memory -->
+  <rect x="480" y="799" width="485" height="84" rx="8" fill="#e7f3f7" stroke="#2c8ba8" stroke-width="1.4"/>
+  <text x="493" y="822" class="box-title">Encoded memory</text>
+  <text x="493" y="842" class="text">H_state（状态/上下文）　H_option（规范化选项）</text>
+  <text x="493" y="859" class="text">H_belief（belief token）</text>
+  <text x="493" y="876" class="tiny">H_option 供 decoder cross-attention；ROOT 供 value 读出。</text>
+
+  <!-- relation note -->
+  <rect x="480" y="888" width="485" height="77" rx="8" fill="#fafdfe" stroke="#b7dfe9" stroke-dasharray="4 3"/>
+  <text x="493" y="909" class="box-title">Relation types（进入每层 Relation Mixer）</text>
+  <text x="493" y="929" class="tiny">host ↔ attachment　pre-evolution　option → card/source/effect/target</text>
+  <text x="493" y="945" class="tiny">effect-frame → target　entity → attacks/abilities　modifier → entity</text>
+  <text x="493" y="960" class="tiny">Relation Mixer: typed message → mean aggregate → gated residual。</text>
+
+  <!-- ================= RIGHT PANEL ================= -->
+  <rect x="1000" y="130" width="575" height="848" rx="12" fill="#fffdfb" stroke="#e6c29e" stroke-width="1.5"/>
+  <path d="M1012,130 H1563 Q1575,130 1575,142 V174 H1000 V142 Q1000,130 1012,130 Z" fill="#0f7f9d"/>
+  <text x="1015" y="159" class="panel-title">3　Action &amp; Value</text>
+
+  <!-- action decoder box -->
+  <rect x="1015" y="188" width="545" height="470" rx="8" fill="#fff8ef" stroke="#e4b78b"/>
+  <text x="1028" y="212" class="box-title-warm">Autoregressive policy</text>
+
+  <rect x="1028" y="224" width="250" height="62" rx="6" fill="#e7f3f7" stroke="#a9d6e2"/>
+  <text x="1040" y="246" class="small strong">Encoded memory</text>
+  <text x="1040" y="264" class="tiny">H_state / H_option / H_belief</text>
+  <text x="1040" y="279" class="tiny">+ STOP token</text>
+
+  <rect x="1292" y="224" width="250" height="62" rx="6" fill="#fdeee4" stroke="#e4b78b"/>
+  <text x="1304" y="246" class="small strong">Selected prefix</text>
+  <text x="1304" y="264" class="tiny">已选 A, C, …（初始为空）</text>
+  <text x="1304" y="279" class="tiny">带上 pick 位置 / 因果掩码</text>
+
+  <path d="M1153,286 V306" stroke="#157f9e" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <path d="M1417,286 V306" stroke="#157f9e" stroke-width="1.5" marker-end="url(#arrow)"/>
+
+  <rect x="1028" y="310" width="514" height="88" rx="6" fill="#e9f6fa" stroke="#2c8ba8"/>
+  <text x="1040" y="333" class="box-title">Action Decoder ×3</text>
+  <text x="1040" y="354" class="small">Causal self-attention over selected prefix（决定选序）</text>
+  <text x="1040" y="374" class="small">Cross-attention to legal option tokens + STOP（对每个选项打分）</text>
+
+  <path d="M1285,398 V412" stroke="#157f9e" stroke-width="1.5" marker-end="url(#arrow)"/>
+
+  <rect x="1028" y="416" width="514" height="48" rx="6" fill="#fff1e1" stroke="#e4b78b"/>
+  <text x="1040" y="437" class="small strong">Score legal options + STOP</text>
+  <text x="1040" y="454" class="tiny">selection mask：不重复、min/max 数量、合法性；无效项 −∞</text>
+
+  <path d="M1285,464 V478" stroke="#157f9e" stroke-width="1.5" marker-end="url(#arrow)"/>
+
+  <rect x="1028" y="482" width="514" height="52" rx="6" fill="#ffffff" stroke="#e4b78b"/>
+  <text x="1040" y="502" class="small strong">Next selection</text>
+  <rect x="1150" y="491" width="30" height="22" rx="4" fill="#dd7b4f"/>
+  <text x="1160" y="507" class="chip">A</text>
+  <rect x="1186" y="491" width="30" height="22" rx="4" fill="#dd7b4f"/>
+  <text x="1196" y="507" class="chip">B</text>
+  <rect x="1222" y="491" width="30" height="22" rx="4" fill="#dd7b4f"/>
+  <text x="1232" y="507" class="chip">C</text>
+  <rect x="1260" y="491" width="50" height="22" rx="4" fill="#71849a"/>
+  <text x="1269" y="507" class="chip">STOP</text>
+  <text x="1324" y="507" class="tiny">达到 STOP / 上限时提交</text>
+
+  <!-- append loop -->
+  <path d="M1542,508 H1558 V255 H1542" fill="none" stroke="#d9534f" stroke-width="1.6" marker-end="url(#arrowRed)"/>
+  <text x="1551" y="390" class="tiny red" transform="rotate(90 1551 390)">append selected option</text>
+
+  <text x="1028" y="560" class="small">多选逐 pick 自回归生成：每次选一个合法选项或 STOP，然后追加到 prefix。</text>
+  <text x="1028" y="582" class="small">例：A → C → STOP；STOP 之后提交这一组选择。</text>
+  <text x="1028" y="612" class="tiny">解码器复用 H_option 作为 memory；prefix 的 KV 可缓存以降低多选开销。</text>
+  <text x="1028" y="634" class="tiny">训练：BC 用真值 pick 序列 + STOP 做 teacher forcing；PPO 用采样序列的 log-prob。</text>
+  <text x="1028" y="648" class="tiny">单选项也是长度为 1 + STOP 的序列，接口统一。</text>
+
+  <!-- value -->
+  <rect x="1015" y="675" width="545" height="88" rx="8" fill="#eff9f2" stroke="#6db58c"/>
+  <text x="1028" y="699" class="box-title" style="fill:#24704a;">Value estimate（blind）</text>
+  <rect x="1028" y="710" width="62" height="28" rx="4" fill="#0e7f9e"/>
+  <text x="1040" y="729" class="chip">ROOT</text>
+  <path d="M1090,724 H1112" stroke="#157f9e" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <rect x="1117" y="710" width="120" height="28" rx="4" fill="#ffffff" stroke="#a9d6e2"/>
+  <text x="1127" y="729" class="small strong">Value head MLP</text>
+  <path d="M1237,724 H1259" stroke="#157f9e" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <rect x="1264" y="710" width="150" height="28" rx="4" fill="#ffffff" stroke="#a9d6e2"/>
+  <text x="1274" y="729" class="small strong">V(s) · expected return</text>
+  <text x="1028" y="755" class="tiny">只从 ROOT 读出；不接 oracle、隐藏真值或预测标签，保证 value 是 blind critic。</text>
+
+  <!-- training losses -->
+  <rect x="1015" y="778" width="545" height="160" rx="8" fill="#fff5f4" stroke="#dc9894" stroke-dasharray="5 3"/>
+  <text x="1028" y="802" class="box-title-red">训练监督（只进 loss，不进 forward）</text>
+  <text x="1028" y="825" class="text">隐藏标签：oracle 对手手牌 / 牌库 / 奖赏；下一对手动作类型；</text>
+  <text x="1028" y="842" class="text">下回合斩杀 / 威胁标签（标签缺失处 mask）。</text>
+  <text x="1028" y="866" class="text mono">L = L_action + λ_v · L_value + Σ_h λ_h · L_head</text>
+  <text x="1028" y="888" class="tiny">L_head 更新 heads；aux_detach 决定是否回流 trunk；注入 off / stopgrad / joint。</text>
+  <text x="1028" y="907" class="tiny">推理时没有 oracle：预测头只读可见 token，再以 belief token 回喂 encoder。</text>
+  <text x="1028" y="926" class="tiny">若 aux / belief 对 heldout 没有收益，λ 置 0 即可完全关闭，主干不变。</text>
+
+  <!-- legend -->
+  <line x1="1028" y1="956" x2="1056" y2="956" stroke="#157f9e" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <text x="1065" y="960" class="tiny">实线 = 前向 / 推理</text>
+  <line x1="1210" y1="956" x2="1238" y2="956" stroke="#d9534f" stroke-width="1.6" stroke-dasharray="5 3" marker-end="url(#arrowRed)"/>
+  <text x="1247" y="960" class="tiny">红色虚线 = 仅训练目标</text>
+  <text x="1385" y="960" class="tiny">K belief tokens 默认 5</text>
+
+  <!-- memory -> right panel rails -->
+  <path d="M965,835 H990 V330 H1015" fill="none" stroke="#157f9e" stroke-width="1.7" marker-end="url(#arrow)"/>
+  <path d="M990,724 H1015" fill="none" stroke="#157f9e" stroke-width="1.7" marker-end="url(#arrow)"/>
+  <text x="997" y="512" class="tiny" style="fill:#0f7f9d;" transform="rotate(90 997 512)">encoded memory</text>
+
+</svg>

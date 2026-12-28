@@ -1,0 +1,42 @@
+card:
+  name: Ting-Lu
+  hp: 140
+  stage: BASIC
+  type: FIGHTING
+
+attacks:
+  - id: ground_crasher
+    name: Ground Crasher
+    cost:
+      - type: FIGHTING
+        count: 1
+    base_damage: 30
+    effects:
+      - type: CONDITIONAL
+        condition:
+          type: EXISTS
+          entity: STADIUM
+          zone: PLAY
+          bind: stadium
+        then:
+          - type: DAMAGE
+            target:
+              player: OPPONENT
+              zone: BENCH
+              selector: EACH
+            value: 30
+            apply_weakness_resistance: false
+          - type: DISCARD
+            target:
+              ref: stadium
+        else: []
+
+  - id: hammer_in
+    name: Hammer In
+    cost:
+      - type: FIGHTING
+        count: 2
+      - type: COLORLESS
+        count: 1
+    base_damage: 110
+    effects: []
