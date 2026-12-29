@@ -493,7 +493,7 @@ min_count / max_count [B]       # 可选：host 选择数量约束
 /home/zhang/venvs/ptcg-torch214/bin/python3.10 -m unittest discover -s tests -v
 ```
 
-当前 39 个测试通过。尚未实现：训练循环与损失函数；全量帧物化尚未执行（只做了小切片）。
+当前 41 个测试通过。尚未实现：训练循环与损失函数；全量帧物化尚未执行（只做了小切片）。
 
 ## BC smoke test（小切片）
 

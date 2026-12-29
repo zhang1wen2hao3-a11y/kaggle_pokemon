@@ -452,41 +452,52 @@ class PublicHistoryTracker:
                 )
 
         available = max(0, h - len(self.known_hand))
-        changed = True
-        while changed:
-            changed = False
-            for group in list(self.uncertain_hand):
-                others_min = sum(
-                    other.min_remaining
-                    for other in self.uncertain_hand
-                    if other is not group
+        groups = list(self.uncertain_hand)
+        if groups:
+            mins = [group.min_remaining for group in groups]
+            maxs = [group.max_remaining for group in groups]
+            total_min = sum(mins)
+            if total_min > available:
+                # The lower bounds from different groups are inconsistent with
+                # the public hand count.  Do not pick a victim by iteration
+                # order.  Relax every lower bound to a deterministic,
+                # capacity-safe value based on the other groups' upper bounds.
+                self._emit(
+                    "hand_count_conflict",
+                    owner="opp",
+                    cleared=0,
+                    hand_count=h,
+                    remaining=total_min - available,
+                    min_remaining=total_min,
+                    max_remaining=available,
                 )
-                cap = max(0, available - others_min)
-                old_max = group.max_remaining
-                old_min = group.min_remaining
+                total_max = sum(maxs)
+                mins = [
+                    min(old_min, max(0, available - (total_max - old_max)))
+                    for old_min, old_max in zip(mins, maxs)
+                ]
+            total_min = sum(mins)
+            drop = []
+            for index, group in enumerate(groups):
+                cap = max(0, available - (total_min - mins[index]))
+                base_max = maxs[index]
                 previous_cap = self._group_caps.get(group.group_id)
                 if previous_cap is not None and cap > previous_cap:
                     # New hidden draws / freed slots can bring uncertain cards
                     # back into hand.  The old max is not a permanent upper
                     # bound once the hand has more room again.
-                    group.max_remaining = min(
+                    base_max = min(
                         len(group.candidates),
-                        group.max_remaining + (cap - previous_cap),
+                        base_max + (cap - previous_cap),
                     )
-                group.max_remaining = min(
-                    group.max_remaining, len(group.candidates), cap
-                )
+                new_max = min(base_max, len(group.candidates), cap)
+                group.min_remaining = min(mins[index], new_max)
+                group.max_remaining = new_max
                 self._group_caps[group.group_id] = cap
-                if group.min_remaining > group.max_remaining:
-                    group.min_remaining = group.max_remaining
-                if (
-                    group.max_remaining != old_max
-                    or group.min_remaining != old_min
-                ):
-                    changed = True
                 if group.max_remaining <= 0 or not group.candidates:
-                    self._drop_group(group, h)
-                    changed = True
+                    drop.append(group)
+            for group in drop:
+                self._drop_group(group, h)
 
     def update(self, obs: Mapping[str, Any]) -> bool:
         """Consume one observation; return False for stale/rejected frames."""
@@ -544,21 +555,26 @@ class PublicHistoryTracker:
             return False
 
         logs_fp = tuple(_freeze(log) for log in logs)
-        skip_prefix = 0
-        if logs and self._last_logs_fp is not None and logs_fp == self._last_logs_fp:
-            self._enforce_hand_count(cur)
-            return True
-        if (
-            logs
-            and self._last_logs_fp
-            and len(logs_fp) > len(self._last_logs_fp)
-            and logs_fp[: len(self._last_logs_fp)] == self._last_logs_fp
-        ):
-            skip_prefix = len(self._last_logs_fp)
+        logs_to_process = logs
+        if logs and self._last_logs_fp is not None:
+            previous = self._last_logs_fp
+            if logs_fp == previous:
+                self._enforce_hand_count(cur)
+                return True
+            # Handle incremental batches and rolling windows: a suffix of the
+            # previous non-empty batch may overlap a prefix of the new batch.
+            overlap = 0
+            for k in range(min(len(previous), len(logs_fp)), 0, -1):
+                if previous[-k:] == logs_fp[:k]:
+                    overlap = k
+                    break
+            logs_to_process = logs[overlap:]
+            if not logs_to_process:
+                self._last_logs_fp = logs_fp
+                self._enforce_hand_count(cur)
+                return True
         if logs:
             self._last_logs_fp = logs_fp
-
-        logs_to_process = logs[skip_prefix:]
         players = cur.get("players") or []
         if self.opp < len(players):
             h = _as_int(players[self.opp].get("handCount"))

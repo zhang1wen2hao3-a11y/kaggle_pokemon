@@ -135,6 +135,69 @@ class HistoryTrackerTests(unittest.TestCase):
         self.assertEqual(len(tracker.summary()["known_hand"]), 2)
         self.assertEqual(len(tracker.events), events + 1)
 
+    def test_overlapping_log_window_does_not_reprocess_old_events(self):
+        tracker = PublicHistoryTracker(seat=0)
+        old_ignored = {"type": 0, "playerIndex": 0}
+        move_a = {
+            "type": MOVE_CARD,
+            "playerIndex": 1,
+            "cardId": 5,
+            "serial": 10,
+            "fromArea": HAND,
+            "toArea": DECK,
+        }
+        move_b = {
+            "type": MOVE_CARD,
+            "playerIndex": 1,
+            "cardId": 6,
+            "serial": 11,
+            "fromArea": HAND,
+            "toArea": DECK,
+        }
+        tracker.update(make_obs([old_ignored, move_a], hand_count=1))
+        tracker.update(make_obs([move_a, move_b], hand_count=1))
+        returns = [
+            e for e in tracker.events
+            if e.kind == "returned_to_deck" and e.owner == "opp"
+        ]
+        self.assertEqual([e.card_id for e in returns], [5, 6])
+
+    def test_multiple_group_min_conflict_is_order_independent(self):
+        def build(order):
+            tracker = PublicHistoryTracker(seat=0)
+            tracker.opp = 1
+            tracker.hand_count = 1
+            cards = [
+                {1: 10, 2: 20},
+                {3: 30, 4: 40},
+            ]
+            for index in order:
+                tracker._create_uncertain_group(cards[index], 1, 1, 1)
+            tracker._enforce_hand_count(
+                {"players": [{"handCount": 0}, {"handCount": 1}]}
+            )
+            return tracker
+
+        forward = build([0, 1])
+        reverse = build([1, 0])
+
+        def bounds(tracker):
+            return {
+                tuple(sorted(group.candidates)): (
+                    group.min_remaining,
+                    group.max_remaining,
+                )
+                for group in tracker.uncertain_hand
+            }
+
+        self.assertEqual(bounds(forward), bounds(reverse))
+        self.assertEqual(len(bounds(forward)), 2)
+        for value in bounds(forward).values():
+            self.assertEqual(value, (0, 1))
+        self.assertTrue(
+            any(event.kind == "hand_count_conflict" for event in forward.events)
+        )
+
     def test_round_reset_and_other_seat_rejection(self):
         tracker = PublicHistoryTracker(seat=0)
         tracker.update(make_obs([move_to_hand(1)], hand_count=1))
