@@ -444,6 +444,7 @@ python3 -m cardgen parse-cards \
 - cache 字段：`card_vecs / attack_vecs / skill_vecs / card_effect_vecs / card_skill_vecs`，每项 64 维；卡牌 1,431、engine attack 1,755、engine skill 478 全部映射成功。
 - `bcdataset/tokenizer.py`：obs → 256 维 token content（CardVec64 + SourceVec64 + EffectVec64 + dynamic64）、typed tokens、option mask、关系边。
 - `bcdataset/labels.py`：预测头隐标签抽取（对手手牌、奖赏/牌库、下一动作类型、下一回合实际 KO 代理）；`bcdataset/rounds.py` 处理 BO3 round 切分与 round 级结果。
+- `bcdataset/history.py`：`PublicHistoryTracker`，把公开日志压缩成对手已知手牌、不确定候选组、牌库返回和可选动作历史，供 BC 输入特征使用。
 - 小切片产物：`data/bc_materialize/slice_v0/`；说明见 [docs/bc_materialization_slice_2026-12-28.md](docs/bc_materialization_slice_2026-12-28.md)。
 - **重要**：当前 replay 是 BO3，最多 3 个 round；不能按整份 replay 混用牌库/奖赏/胜负标签。物化按 round 切分，`value` 是 round 级 ±1，另存 match 级 ±1。
 - 当前小切片 14 个 episode、4,014 帧；预测头 mask 覆盖率：opp_hand_counts 20.7%、opp_prize_counts 1.7%、opp_deck_counts 1.0%、next_action 92.4%、threat 84.5%。低覆盖不是漏物化，而是公开回放无法唯一还原隐藏真值。
@@ -492,7 +493,7 @@ min_count / max_count [B]       # 可选：host 选择数量约束
 /home/zhang/venvs/ptcg-torch214/bin/python3.10 -m unittest discover -s tests -v
 ```
 
-当前 32 个测试通过。尚未实现：训练循环与损失函数；全量帧物化尚未执行（只做了小切片）。
+当前 39 个测试通过。尚未实现：训练循环与损失函数；全量帧物化尚未执行（只做了小切片）。
 
 ## BC smoke test（小切片）
 
