@@ -204,6 +204,15 @@ def _materialize_episode(
     n_options_orig: list[int] = []
     n_options_inc: list[int] = []
     skipped: list[dict] = []
+    history_stats_agg = {
+        "frames_with_history": 0,
+        "untrusted_frames": 0,
+        "truncated_frames": 0,
+        "tokens_before": Counter(),
+        "tokens_after": Counter(),
+        "tokens_dropped": Counter(),
+        "history_member_edges": 0,
+    }
 
     for round_id in rounds:
         oracle = EpisodeLabels(
@@ -227,12 +236,14 @@ def _materialize_episode(
         for decision_index, (obs_step, seat, obs, action) in enumerate(oracle.decisions):
             if seat not in selected_seats:
                 continue
+            history_snapshot = history_by_key.get((obs_step, seat))
             tokenized = tokenize_decision(
                 obs,
                 cache,
                 seat,
-                history=history_by_key.get((obs_step, seat)),
+                history=history_snapshot,
             )
+            hstats = tokenized.get("history_stats") or {}
             option_positions = tokenized["option_positions"]
             if len(action) > MAX_PICKS:
                 skipped.append(
@@ -339,7 +350,39 @@ def _materialize_episode(
                     "next_action_mask": labels["next_action_mask"],
                     "threat": labels["threat"],
                     "threat_mask": labels["threat_mask"],
+                    "history_trusted": (
+                        bool(history_snapshot.get("history_trusted", True))
+                        if history_snapshot is not None
+                        else None
+                    ),
+                    "history_content_overlaps": (
+                        int(history_snapshot.get("content_overlap_count", 0))
+                        if history_snapshot is not None
+                        else None
+                    ),
+                    "history_ambiguous_overlaps": (
+                        int(history_snapshot.get("ambiguous_overlap_count", 0))
+                        if history_snapshot is not None
+                        else None
+                    ),
+                    "history_tokens_before": int(hstats.get("history_tokens_before", 0)),
+                    "history_tokens_after": int(hstats.get("history_tokens_after", 0)),
+                    "history_tokens_dropped": int(hstats.get("history_tokens_dropped", 0)),
+                    "history_truncated": bool(hstats.get("state_truncated", False)),
+                    "history_member_edges": int(hstats.get("history_member_edges", 0)),
                 }
+            )
+            if history_snapshot is not None:
+                history_stats_agg["frames_with_history"] += 1
+                if not history_snapshot.get("history_trusted", True):
+                    history_stats_agg["untrusted_frames"] += 1
+            if hstats.get("state_truncated"):
+                history_stats_agg["truncated_frames"] += 1
+            for key in ("tokens_before", "tokens_after", "tokens_dropped"):
+                for name, value in (hstats.get(key) or {}).items():
+                    history_stats_agg[key][name] += int(value)
+            history_stats_agg["history_member_edges"] += int(
+                hstats.get("history_member_edges", 0)
             )
 
     token_arrays = _pad_token_frames(token_frames)
@@ -379,6 +422,35 @@ def _materialize_episode(
             "threat_mask": np.asarray(threat_mask, dtype=bool),
         }
     )
+    max_content = defaultdict(int)
+    max_ambiguous = defaultdict(int)
+    for row in meta_rows:
+        key = (row["round"], row["seat"])
+        max_content[key] = max(
+            max_content[key],
+            int(row.get("history_content_overlaps") or 0),
+        )
+        max_ambiguous[key] = max(
+            max_ambiguous[key],
+            int(row.get("history_ambiguous_overlaps") or 0),
+        )
+    untrusted_seat_rounds = {
+        (row["round"], row["seat"])
+        for row in meta_rows
+        if row.get("history_trusted") is False
+    }
+    history_stats_out = {
+        "frames_with_history": history_stats_agg["frames_with_history"],
+        "untrusted_frames": history_stats_agg["untrusted_frames"],
+        "untrusted_seat_rounds": len(untrusted_seat_rounds),
+        "truncated_frames": history_stats_agg["truncated_frames"],
+        "content_overlap_batches": sum(max_content.values()),
+        "ambiguous_overlap_batches": sum(max_ambiguous.values()),
+        "tokens_before": dict(history_stats_agg["tokens_before"]),
+        "tokens_after": dict(history_stats_agg["tokens_after"]),
+        "tokens_dropped": dict(history_stats_agg["tokens_dropped"]),
+        "history_member_edges": history_stats_agg["history_member_edges"],
+    }
     info = {
         "episode_id": episode_id,
         "category": category,
@@ -399,6 +471,7 @@ def _materialize_episode(
             "threat": int(sum(threat_mask)),
             "value": int(sum(value_masks)),
         },
+        "history_stats": history_stats_out,
     }
     return arrays, info, meta_rows
 
@@ -493,6 +566,50 @@ def main() -> None:
                     flush=True,
                 )
 
+    history_totals = {
+        "frames_with_history": 0,
+        "untrusted_frames": 0,
+        "untrusted_seat_rounds": 0,
+        "truncated_frames": 0,
+        "content_overlap_batches": 0,
+        "ambiguous_overlap_batches": 0,
+        "tokens_before": Counter(),
+        "tokens_after": Counter(),
+        "tokens_dropped": Counter(),
+        "history_member_edges": 0,
+    }
+    for episode_info in manifest_out["episodes"]:
+        hs = episode_info.get("history_stats") or {}
+        for key in (
+            "frames_with_history",
+            "untrusted_frames",
+            "untrusted_seat_rounds",
+            "truncated_frames",
+            "content_overlap_batches",
+            "ambiguous_overlap_batches",
+            "history_member_edges",
+        ):
+            history_totals[key] += int(hs.get(key, 0))
+        for key in ("tokens_before", "tokens_after", "tokens_dropped"):
+            for name, value in (hs.get(key) or {}).items():
+                history_totals[key][name] += int(value)
+    manifest_out["history_stats"] = {
+        **{
+            key: history_totals[key]
+            for key in (
+                "frames_with_history",
+                "untrusted_frames",
+                "untrusted_seat_rounds",
+                "truncated_frames",
+                "content_overlap_batches",
+                "ambiguous_overlap_batches",
+                "history_member_edges",
+            )
+        },
+        "tokens_before": dict(history_totals["tokens_before"]),
+        "tokens_after": dict(history_totals["tokens_after"]),
+        "tokens_dropped": dict(history_totals["tokens_dropped"]),
+    }
     manifest_out["failures"] = failures
     (out_dir / "manifest.json").write_text(
         json.dumps(manifest_out, ensure_ascii=False, indent=2), encoding="utf-8"

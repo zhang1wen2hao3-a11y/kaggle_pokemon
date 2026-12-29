@@ -83,7 +83,14 @@ suffix-prefix overlap        4
 any overlap, no prefix   1,472
 ```
 
-Engine 的日志并非从一局开始持续累计，并且存在非前缀重叠。**非前缀重叠无法仅凭日志内容区分“重复投递”与“合法的再次发生”**；日志没有 event id/cursor。当前实现只保证 exact / prefix / suffix-prefix 安全去重，非前缀重叠仍是已知风险；若要彻底解决，需要引擎提供日志游标或事件 id。
+Engine 的日志并非从一局开始持续累计，并且存在非前缀重叠。**非前缀重叠无法仅凭日志内容区分“重复投递”与“合法的再次发生”**；日志没有 event id/cursor。
+
+当前实现把这类重叠分成两层统计：
+
+- `content_overlap_count`：新 batch 与上一批有任何相同事件内容，但不属于 exact / prefix / suffix-prefix 边界对齐；
+- `ambiguous_overlap_count`：上述共享事件中至少有一个属于 tracker 实际消费的类型（`MoveCard`、`MoveCardReverse`、`Play`、`Attach`、`Evolve` 等）。只有这一层会把 `history_trusted` 置为 `False`，并清空 known/uncertain/event 身份状态；本轮后续只保留公开 `handCount`，到 round reset 再恢复。
+
+仅由 `TurnStart`、`DrawReverse`、`Shuffle` 等 tracker 不消费的类型造成的重叠只计入 `content_overlap_count`，不会 taint 身份 history。这是没有引擎 cursor 时的保守兜底，不等于根治；彻底解决仍需要引擎提供日志游标或事件 id。
 
 ## 5. `max_public_hand`
 
@@ -102,6 +109,36 @@ Engine 的日志并非从一局开始持续累计，并且存在非前缀重叠�
 - `HISTORY_GROUP`（9）
 - `HISTORY_EVENT`（10）
 
-uncertain group 的候选牌通过 `history_member` 边指向 group。history token 使用空闲 dynamic slots 47–49、52–62，并受 `MAX_STATE_TOKENS=192` 的总状态预算约束。模型主干不需要改：history token 参与 JointEncoder self-attention，并进入 prediction heads 使用的 pooled state。
+uncertain group 的候选牌通过 `history_member` 边指向 group。history token 使用空闲 dynamic slots 47–49、52–63（63 为 `history_trusted`），并受 `MAX_STATE_TOKENS=192` 的总状态预算约束。模型主干不需要改：history token 参与 JointEncoder self-attention，并进入 prediction heads 使用的 pooled state。
 
 适配后的结构图见 `docs/assets/model_history_architecture.png`（源文件 `.svg`）。
+
+
+## 7. `history_trusted` 与 history token 统计
+
+`PublicHistoryTracker.summary()` 现在包含：
+
+- `history_trusted`：本轮是否仍信任身份 history；
+- `history_untrusted_reason`：首次不可信的原因（当前为 `non_prefix_log_overlap`）；
+- `content_overlap_count` / `ambiguous_overlap_count`：两类日志重叠的累计计数。
+
+`history_trusted=False` 时，tokenizer 只输出一个 `HISTORY_SUMMARY` token，保留 `opp_hand_count`，并设置 `D_HISTORY_TRUSTED=0`；不输出 known card / group / candidate / event identity token。
+
+`tokenize_decision()` 的返回值新增 `history_stats`，记录：
+
+- state token 截断前后数量、是否发生截断；
+- summary / card / group / event 各类 history token 的生成数、保留数和丢弃数；
+- 保留的 `history_member` 边数；
+- history 是否可信。
+
+Materializer 把这些字段写入 `frames.jsonl`，并在每个 episode 的 manifest `history_stats` 和顶层 `history_stats` 中汇总（含 `untrusted_frames`、`untrusted_seat_rounds`、`content_overlap_batches`、`ambiguous_overlap_batches`、`truncated_frames` 等）。
+
+## 8. v0 事件范围
+
+v0 明确不把 `Draw` / `DrawReverse` 和 self action 作为 `HISTORY_EVENT` token：
+
+- 对手抽牌没有公开 cardId，手牌数量变化由 `opp_hand_count` / `unknown_count` 体现；
+- 当前事件窗口最多 8 条，draw / self action 会挤占更有价值的身份/动作事件；
+- `record_actions` 只记录 opponent action；self deck-return 事件仍会记录，但 self action 不额外生成 event token。
+
+如果后续消融证明 draw / self action 的时序本身有增益，再单独增加 event kind，并评估是否需要扩事件预算。

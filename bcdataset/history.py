@@ -27,9 +27,14 @@ Implementation notes that extend the original pseudocode:
   earlier in the same batch by ``_invalidate_card_kind`` or another reverse are
   covered too.
 * Log-batch dedup handles exact batches, prefix extensions, and suffix/prefix
-  overlaps of rolling windows.  Non-prefix overlap cannot be distinguished from
-  legitimate repeated events without engine event ids/cursors and remains a
-  known limitation.
+  overlaps of rolling windows.  A content overlap that cannot be explained by
+  that boundary alignment is counted in ``content_overlap_count``; if any
+  shared event is one of the tracker's identity/action log types it is also an
+  ``ambiguous_overlap_count`` and sets ``history_trusted=False`` for the rest
+  of the round.  Identity state is then cleared and only the public hand count
+  is kept.  Ignored event types (TurnStart, DrawReverse, Shuffle, ...) never
+  taint the tracker.  This is a conservative fallback; engine event ids/cursors
+  would be more precise.
 * ``max_public_hand <= 0`` means unlimited retention for ``public_to_hand``.
   Current ``known_hand`` / ``uncertain_hand`` state is never truncated.
 """
@@ -70,6 +75,22 @@ LOOKING = 12
 DECK_BOTTOM = 14
 
 DECK_AREAS = {DECK, DECK_BOTTOM}
+
+# Log types that can affect the tracker's hand/action state.  Overlaps involving
+# only ignored public-log types (TurnStart, DrawReverse, Shuffle, ...) cannot
+# corrupt the history tokens, so they are counted but do not taint the tracker.
+_HISTORY_SENSITIVE_LOG_TYPES = {
+    MOVE_CARD,
+    MOVE_CARD_REVERSE,
+    SWITCH,
+    CHANGE,
+    PLAY,
+    ATTACH,
+    EVOLVE,
+    DEVOLVE,
+    MOVE_ATTACHED,
+    ATTACK,
+}
 
 _ACTION_KINDS = {
     PLAY: "play",
@@ -167,10 +188,25 @@ class PublicHistoryTracker:
         self._hand_seq = 0
         self._last_sig: Any = None
         self._last_logs_fp: tuple | None = None
+        self.history_trusted = True
+        self.content_overlap_count = 0
+        self.ambiguous_overlap_count = 0
+        self.history_untrusted_reason: str | None = None
 
     def reset(self) -> None:
         """Clear all per-round state; retain the frozen ``seat``."""
         self._new_state()
+
+    def _clear_identity_state(self) -> None:
+        """Drop identity-bearing history after an ambiguous log overlap."""
+        self.known_hand.clear()
+        self._hand_order.clear()
+        self.uncertain_hand.clear()
+        self._group_caps.clear()
+        self.ever_public_hand.clear()
+        self.public_to_hand.clear()
+        self.played_counts.clear()
+        self.events.clear()
 
     # ------------------------------------------------------------------
     # small state helpers
@@ -591,6 +627,28 @@ class PublicHistoryTracker:
                     overlap = k
                     break
             logs_to_process = logs[overlap:]
+            # A suffix/prefix overlap or a prefix extension is assumed to be a
+            # rolling-window / incremental batch.  Any shared event in the
+            # remaining suffix that cannot be explained by that boundary
+            # alignment is ambiguous: we cannot tell whether it is an old
+            # duplicate or a new same-content event.
+            previous_set = set(previous)
+            shared_logs = [
+                log
+                for log, fp in zip(logs_to_process, logs_fp[overlap:])
+                if fp in previous_set
+            ]
+            if shared_logs:
+                self.content_overlap_count += 1
+                shared_types = {
+                    _as_int(log.get("type")) for log in shared_logs
+                }
+                if shared_types & _HISTORY_SENSITIVE_LOG_TYPES:
+                    self.ambiguous_overlap_count += 1
+                    if self.history_trusted:
+                        self.history_trusted = False
+                        self.history_untrusted_reason = "non_prefix_log_overlap"
+                        self._clear_identity_state()
             if not logs_to_process:
                 self._last_logs_fp = logs_fp
                 self._enforce_hand_count(cur)
@@ -602,6 +660,11 @@ class PublicHistoryTracker:
             h = _as_int(players[self.opp].get("handCount"))
             if h is not None:
                 self.hand_count = h
+
+        # Once the log stream is ambiguous, keep only the public hand count for
+        # the rest of the round; do not consume further identity-bearing logs.
+        if not self.history_trusted:
+            logs_to_process = []
 
         for log in logs_to_process:
             log_type = _as_int(log.get("type"))
@@ -738,6 +801,10 @@ class PublicHistoryTracker:
             "round": self.round,
             "turn": self.turn,
             "record_actions": self.record_actions,
+            "history_trusted": self.history_trusted,
+            "history_untrusted_reason": self.history_untrusted_reason,
+            "content_overlap_count": self.content_overlap_count,
+            "ambiguous_overlap_count": self.ambiguous_overlap_count,
             "opp_hand_count": self.hand_count,
             "known_hand": [
                 {"card_id": card_id, "serial": serial}

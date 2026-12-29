@@ -137,11 +137,19 @@ D_HISTORY_EVENT_TO = 59
 D_HISTORY_EVENT_OWNER = 60
 D_HISTORY_EVENT_KIND = 61
 D_HISTORY_FLAG = 62
+D_HISTORY_TRUSTED = 63
 
 MAX_HISTORY_KNOWN_CARDS = 16
 MAX_HISTORY_GROUPS = 8
 MAX_HISTORY_GROUP_CANDIDATES = 4
 MAX_HISTORY_EVENTS = 8
+
+_HISTORY_TOKEN_NAMES = {
+    int(TokenType.HISTORY_SUMMARY): "summary",
+    int(TokenType.HISTORY_CARD): "card",
+    int(TokenType.HISTORY_GROUP): "group",
+    int(TokenType.HISTORY_EVENT): "event",
+}
 
 
 @dataclass
@@ -638,11 +646,18 @@ def _add_history_tokens(
     if not isinstance(history, Mapping):
         return
 
+    trusted = bool(history.get("history_trusted", True))
     known = history.get("known_hand") or []
     groups = history.get("uncertain_hand") or []
     events = history.get("events") or []
     hand_count_raw = history.get("opp_hand_count")
     hand_count = _history_int(hand_count_raw, 0) if hand_count_raw is not None else 0
+    if not trusted:
+        # Do not encode identity-bearing history from an untrusted tracker.
+        # The current public hand count is still safe to expose.
+        known = []
+        groups = []
+        events = []
     known_count = len(known)
     unknown_count = max(0, hand_count - known_count) if hand_count_raw is not None else 0
     min_sum = sum(_history_int(group.get("min_remaining")) for group in groups)
@@ -653,7 +668,7 @@ def _add_history_tokens(
         if isinstance(event, Mapping)
         and event.get("kind") in ("returned_to_deck", "returned_to_deck_blind")
     )
-    played_counts = history.get("played_counts") or {}
+    played_counts = (history.get("played_counts") or {}) if trusted else {}
     action_count = (
         sum(_history_int(value) for value in played_counts.values())
         if isinstance(played_counts, Mapping)
@@ -670,6 +685,7 @@ def _add_history_tokens(
     summary_dynamic[D_HISTORY_COUNT] = len(groups) / 8.0
     summary_dynamic[D_HISTORY_DECK_RETURNS] = deck_returns / 16.0
     summary_dynamic[D_HISTORY_ACTION_COUNT] = action_count / 32.0
+    summary_dynamic[D_HISTORY_TRUSTED] = 1.0 if trusted else 0.0
     _add_state_token(
         tokens,
         token_type=TokenType.HISTORY_SUMMARY,
@@ -959,10 +975,20 @@ def tokenize_decision(
 
     _add_history_tokens(tokens, history, cache)
 
+    history_tokens_before = Counter(
+        t["type"] for t in tokens if t["type"] in _HISTORY_TOKEN_NAMES
+    )
+    state_tokens_before = len(tokens)
+
     # Keep the highest-priority state tokens under the token cap.
     tokens.sort(key=lambda t: t["priority"])
     if len(tokens) > MAX_STATE_TOKENS:
         tokens = tokens[:MAX_STATE_TOKENS]
+
+    history_tokens_after = Counter(
+        t["type"] for t in tokens if t["type"] in _HISTORY_TOKEN_NAMES
+    )
+    state_tokens_after = len(tokens)
 
     handle_to_index: dict[tuple[int, ...], int] = {}
     for index, token in enumerate(tokens):
@@ -1044,6 +1070,42 @@ def tokenize_decision(
                 )
             )
 
+    history_member_relation = relation_index.get("history_member")
+    history_member_edges = (
+        sum(1 for _src, _dst, rel in edges if rel == history_member_relation)
+        if history_member_relation is not None
+        else 0
+    )
+    before_by = {
+        name: int(history_tokens_before.get(token_type, 0))
+        for token_type, name in _HISTORY_TOKEN_NAMES.items()
+    }
+    after_by = {
+        name: int(history_tokens_after.get(token_type, 0))
+        for token_type, name in _HISTORY_TOKEN_NAMES.items()
+    }
+    dropped_by = {
+        name: before_by[name] - after_by[name] for name in before_by
+    }
+    history_stats = {
+        "history_present": isinstance(history, Mapping),
+        "history_trusted": (
+            bool(history.get("history_trusted", True))
+            if isinstance(history, Mapping)
+            else None
+        ),
+        "state_tokens_before": state_tokens_before,
+        "state_tokens_after": state_tokens_after,
+        "state_truncated": state_tokens_before > state_tokens_after,
+        "tokens_before": before_by,
+        "tokens_after": after_by,
+        "tokens_dropped": dropped_by,
+        "history_tokens_before": sum(before_by.values()),
+        "history_tokens_after": sum(after_by.values()),
+        "history_tokens_dropped": sum(dropped_by.values()),
+        "history_member_edges": history_member_edges,
+    }
+
     return {
         "content": np.stack([t["content"] for t in tokens], axis=0),
         "token_type": np.asarray([t["type"] for t in tokens], dtype=np.int64),
@@ -1057,6 +1119,7 @@ def tokenize_decision(
         "option_positions": np.asarray(option_indices, dtype=np.int64),
         "stop_index": int(stop_index),
         "num_options_original": len(sel.get("option") or []),
+        "history_stats": history_stats,
     }
 
 

@@ -145,7 +145,7 @@ CARD Ting-Lu {hp: 140, stage: BASIC, type: FIGHTING}
 | `CTX` | 上下文项（选择根、效果帧、牌库条目、修饰器、回合事实） | 类型相关字段 + `CardVec` / `EffectVec` 指针 | `effect-frame → target/condition`、`modifier → entity` 等 |
 | `OPTION` | **一个合法选项**（A / B / C …） | `option_type` + `CardVec`/`SourceVec`/`EffectVec` 指针 + 目标指针 + 数量字段 | 指向选项所涉及的卡牌、来源、效果和目标 |
 | `STOP` | 终止符（1 个，独立于合法选项） | 可学习的 type embedding | 由 action decoder 与合法选项一起打分 |
-| `HISTORY_SUMMARY` | PublicHistoryTracker 的全局摘要（1 个） | hand/known/unknown、group min/max、deck return、action count | 无；是 history block 的读出锚点 |
+| `HISTORY_SUMMARY` | PublicHistoryTracker 的全局摘要（1 个） | hand/known/unknown、group min/max、deck return、action count、history_trusted | 无；是 history block 的读出锚点 |
 | `HISTORY_CARD` | 已知对手手牌或 uncertain group 的候选牌 | `CardVec` + known/candidate 标记 | candidate 经 `history_member` 指向所属 group |
 | `HISTORY_GROUP` | 一个 uncertain hand group | min_remaining / max_remaining / candidate count | 被其候选牌以 `history_member` 指向 |
 | `HISTORY_EVENT` | 最近的公开事件（牌库返回、动作历史等） | card/attack 指针 + from/to/owner/kind | 无 |
@@ -505,7 +505,7 @@ min_count / max_count [B]       # 可选：host 选择数量约束
 /home/zhang/venvs/ptcg-torch214/bin/python3.10 -m unittest discover -s tests -v
 ```
 
-当前 49 个测试通过。全量帧物化尚未执行（只做了小切片）。
+当前 57 个测试通过。全量帧物化尚未执行（只做了小切片）。
 
 ## BC smoke test（小切片）
 
