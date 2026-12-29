@@ -212,6 +212,8 @@ def _materialize_episode(
         "tokens_after": Counter(),
         "tokens_dropped": Counter(),
         "history_member_edges": 0,
+        "generator_truncated_frames": 0,
+        "generator_caps": Counter(),
     }
 
     for round_id in rounds:
@@ -370,6 +372,10 @@ def _materialize_episode(
                     "history_tokens_dropped": int(hstats.get("history_tokens_dropped", 0)),
                     "history_truncated": bool(hstats.get("state_truncated", False)),
                     "history_member_edges": int(hstats.get("history_member_edges", 0)),
+                    "history_generator_caps": hstats.get("generator_caps") or {},
+                    "history_generator_truncated": bool(
+                        hstats.get("generator_truncated", False)
+                    ),
                 }
             )
             if history_snapshot is not None:
@@ -378,9 +384,13 @@ def _materialize_episode(
                     history_stats_agg["untrusted_frames"] += 1
             if hstats.get("state_truncated"):
                 history_stats_agg["truncated_frames"] += 1
+            if hstats.get("generator_truncated"):
+                history_stats_agg["generator_truncated_frames"] += 1
             for key in ("tokens_before", "tokens_after", "tokens_dropped"):
                 for name, value in (hstats.get(key) or {}).items():
                     history_stats_agg[key][name] += int(value)
+            for name, value in (hstats.get("generator_caps") or {}).items():
+                history_stats_agg["generator_caps"][name] += int(value)
             history_stats_agg["history_member_edges"] += int(
                 hstats.get("history_member_edges", 0)
             )
@@ -450,6 +460,8 @@ def _materialize_episode(
         "tokens_after": dict(history_stats_agg["tokens_after"]),
         "tokens_dropped": dict(history_stats_agg["tokens_dropped"]),
         "history_member_edges": history_stats_agg["history_member_edges"],
+        "generator_truncated_frames": history_stats_agg["generator_truncated_frames"],
+        "generator_caps": dict(history_stats_agg["generator_caps"]),
     }
     info = {
         "episode_id": episode_id,
@@ -577,6 +589,8 @@ def main() -> None:
         "tokens_after": Counter(),
         "tokens_dropped": Counter(),
         "history_member_edges": 0,
+        "generator_truncated_frames": 0,
+        "generator_caps": Counter(),
     }
     for episode_info in manifest_out["episodes"]:
         hs = episode_info.get("history_stats") or {}
@@ -588,11 +602,14 @@ def main() -> None:
             "content_overlap_batches",
             "ambiguous_overlap_batches",
             "history_member_edges",
+            "generator_truncated_frames",
         ):
             history_totals[key] += int(hs.get(key, 0))
         for key in ("tokens_before", "tokens_after", "tokens_dropped"):
             for name, value in (hs.get(key) or {}).items():
                 history_totals[key][name] += int(value)
+        for name, value in (hs.get("generator_caps") or {}).items():
+            history_totals["generator_caps"][name] += int(value)
     manifest_out["history_stats"] = {
         **{
             key: history_totals[key]
@@ -604,11 +621,13 @@ def main() -> None:
                 "content_overlap_batches",
                 "ambiguous_overlap_batches",
                 "history_member_edges",
+                "generator_truncated_frames",
             )
         },
         "tokens_before": dict(history_totals["tokens_before"]),
         "tokens_after": dict(history_totals["tokens_after"]),
         "tokens_dropped": dict(history_totals["tokens_dropped"]),
+        "generator_caps": dict(history_totals["generator_caps"]),
     }
     manifest_out["failures"] = failures
     (out_dir / "manifest.json").write_text(

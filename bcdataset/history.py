@@ -76,22 +76,6 @@ DECK_BOTTOM = 14
 
 DECK_AREAS = {DECK, DECK_BOTTOM}
 
-# Log types that can affect the tracker's hand/action state.  Overlaps involving
-# only ignored public-log types (TurnStart, DrawReverse, Shuffle, ...) cannot
-# corrupt the history tokens, so they are counted but do not taint the tracker.
-_HISTORY_SENSITIVE_LOG_TYPES = {
-    MOVE_CARD,
-    MOVE_CARD_REVERSE,
-    SWITCH,
-    CHANGE,
-    PLAY,
-    ATTACH,
-    EVOLVE,
-    DEVOLVE,
-    MOVE_ATTACHED,
-    ATTACK,
-}
-
 _ACTION_KINDS = {
     PLAY: "play",
     ATTACH: "attach",
@@ -120,6 +104,54 @@ def _as_int(value: Any) -> int | None:
         return int(value)
     except (TypeError, ValueError):
         return None
+
+
+def _log_affects_history(
+    log: Mapping[str, Any],
+    you: int,
+    opp: int,
+    record_actions: bool,
+) -> bool:
+    """Whether this log would actually change the tracker's state/events.
+
+    Mirrors :meth:`PublicHistoryTracker.update`; self actions and reverse/deck
+    moves that the tracker ignores do not taint identity history.
+    """
+    log_type = _as_int(log.get("type"))
+    if log_type is None:
+        return False
+    pidx = _as_int(log.get("playerIndex"))
+    from_area = _as_int(log.get("fromArea"))
+    to_area = _as_int(log.get("toArea"))
+    card_id = _as_int(log.get("cardId"))
+    serial = _as_int(log.get("serial"))
+
+    if log_type in (MOVE_CARD, MOVE_CARD_REVERSE):
+        # _record_deck_return runs for both seats before the opponent filter.
+        if (
+            pidx in (you, opp)
+            and to_area in DECK_AREAS
+            and from_area not in DECK_AREAS
+            and from_area != LOOKING
+        ):
+            return True
+        if pidx != opp:
+            return False
+        if log_type == MOVE_CARD:
+            if to_area == HAND and card_id is not None and serial is not None:
+                return True
+            if from_area == HAND:
+                return serial is not None or card_id is not None
+            return False
+        return from_area == HAND
+
+    if log_type in (PLAY, ATTACH, EVOLVE):
+        return pidx == opp
+
+    if log_type in _ACTION_KINDS:
+        return pidx == opp and record_actions
+
+    return False
 
 
 @dataclass
@@ -640,10 +672,12 @@ class PublicHistoryTracker:
             ]
             if shared_logs:
                 self.content_overlap_count += 1
-                shared_types = {
-                    _as_int(log.get("type")) for log in shared_logs
-                }
-                if shared_types & _HISTORY_SENSITIVE_LOG_TYPES:
+                if any(
+                    _log_affects_history(
+                        log, self.you, self.opp, self.record_actions
+                    )
+                    for log in shared_logs
+                ):
                     self.ambiguous_overlap_count += 1
                     if self.history_trusted:
                         self.history_trusted = False

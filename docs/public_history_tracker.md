@@ -88,9 +88,9 @@ Engine 的日志并非从一局开始持续累计，并且存在非前缀重叠�
 当前实现把这类重叠分成两层统计：
 
 - `content_overlap_count`：新 batch 与上一批有任何相同事件内容，但不属于 exact / prefix / suffix-prefix 边界对齐；
-- `ambiguous_overlap_count`：上述共享事件中至少有一个属于 tracker 实际消费的类型（`MoveCard`、`MoveCardReverse`、`Play`、`Attach`、`Evolve` 等）。只有这一层会把 `history_trusted` 置为 `False`，并清空 known/uncertain/event 身份状态；本轮后续只保留公开 `handCount`，到 round reset 再恢复。
+- `ambiguous_overlap_count`：上述共享事件中至少有一个**确实会进入 tracker 实际分支**。判断会检查 `playerIndex`、`fromArea`、`toArea`、`cardId`/`serial` 和 `record_actions`，而不是只看 log type。只有这一层会把 `history_trusted` 置为 `False`，并清空 known/uncertain/event 身份状态；本轮后续只保留公开 `handCount`，到 round reset 再恢复。
 
-仅由 `TurnStart`、`DrawReverse`、`Shuffle` 等 tracker 不消费的类型造成的重叠只计入 `content_overlap_count`，不会 taint 身份 history。这是没有引擎 cursor 时的保守兜底，不等于根治；彻底解决仍需要引擎提供日志游标或事件 id。
+具体来说，self action、`MOVE_CARD_REVERSE` 且不是 HAND 出口（例如 DECK→HAND）、以及 tracker 不消费的 log type，都不会 taint 身份 history。没有引擎 cursor 时这仍是保守兜底，不等于根治；彻底解决仍需要引擎提供日志游标或事件 id。
 
 ## 5. `max_public_hand`
 
@@ -129,9 +129,12 @@ uncertain group 的候选牌通过 `history_member` 边指向 group。history to
 - state token 截断前后数量、是否发生截断；
 - summary / card / group / event 各类 history token 的生成数、保留数和丢弃数；
 - 保留的 `history_member` 边数；
-- history 是否可信。
+- history 是否可信；
+- generator cap 统计：known / groups / candidates / events 各自的 before / kept / dropped，以及 candidate group 是否超过 4。
 
-Materializer 把这些字段写入 `frames.jsonl`，并在每个 episode 的 manifest `history_stats` 和顶层 `history_stats` 中汇总（含 `untrusted_frames`、`untrusted_seat_rounds`、`content_overlap_batches`、`ambiguous_overlap_batches`、`truncated_frames` 等）。
+其中 `tokens_before` / `tokens_after` 是 generator cap 之后、192 state cap 之前的计数；`generator_caps` 单独记录 `MAX_HISTORY_*` 这一层的丢弃。两层的丢弃不能混为一谈。
+
+Materializer 把这些字段写入 `frames.jsonl`，并在每个 episode 的 manifest `history_stats` 和顶层 `history_stats` 中汇总（含 `untrusted_frames`、`untrusted_seat_rounds`、`content_overlap_batches`、`ambiguous_overlap_batches`、`truncated_frames`、`generator_truncated_frames`、`generator_caps` 等）。
 
 ## 8. v0 事件范围
 

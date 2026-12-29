@@ -636,7 +636,7 @@ def _add_history_tokens(
     tokens: list[dict[str, Any]],
     history: Mapping[str, Any] | None,
     cache: CardCache,
-) -> None:
+) -> dict[str, int]:
     """Encode a PublicHistoryTracker snapshot as additional state tokens.
 
     The snapshot is produced outside the tokenizer from public observations.
@@ -644,7 +644,22 @@ def _add_history_tokens(
     JointEncoder and the pooled state used by the prediction heads.
     """
     if not isinstance(history, Mapping):
-        return
+        return {
+            "known_before": 0,
+            "known_kept": 0,
+            "known_dropped": 0,
+            "groups_before": 0,
+            "groups_kept": 0,
+            "groups_dropped": 0,
+            "candidates_before": 0,
+            "candidates_kept": 0,
+            "candidates_dropped": 0,
+            "candidate_groups_capped": 0,
+            "candidate_over_per_group_cap": 0,
+            "events_before": 0,
+            "events_kept": 0,
+            "events_dropped": 0,
+        }
 
     trusted = bool(history.get("history_trusted", True))
     known = history.get("known_hand") or []
@@ -675,6 +690,50 @@ def _add_history_tokens(
         else 0
     )
 
+    kept_known = known[:MAX_HISTORY_KNOWN_CARDS]
+    kept_groups = groups[:MAX_HISTORY_GROUPS]
+    filtered_events = [
+        event
+        for event in events
+        if isinstance(event, Mapping)
+        and event.get("kind") in _HISTORY_EVENT_KIND
+    ]
+    kept_events = filtered_events[-MAX_HISTORY_EVENTS:]
+    candidates_before = sum(
+        len(group.get("candidates") or [])
+        for group in groups
+        if isinstance(group, Mapping)
+    )
+    candidate_groups_capped = 0
+    candidate_over_per_group_cap = 0
+    candidates_kept = 0
+    for group in kept_groups:
+        if not isinstance(group, Mapping):
+            continue
+        candidates = group.get("candidates") or []
+        if len(candidates) > MAX_HISTORY_GROUP_CANDIDATES:
+            candidate_groups_capped += 1
+            candidate_over_per_group_cap += (
+                len(candidates) - MAX_HISTORY_GROUP_CANDIDATES
+            )
+        candidates_kept += len(candidates[:MAX_HISTORY_GROUP_CANDIDATES])
+    generator_stats = {
+        "known_before": len(known),
+        "known_kept": len(kept_known),
+        "known_dropped": len(known) - len(kept_known),
+        "groups_before": len(groups),
+        "groups_kept": len(kept_groups),
+        "groups_dropped": len(groups) - len(kept_groups),
+        "candidates_before": candidates_before,
+        "candidates_kept": candidates_kept,
+        "candidates_dropped": candidates_before - candidates_kept,
+        "candidate_groups_capped": candidate_groups_capped,
+        "candidate_over_per_group_cap": candidate_over_per_group_cap,
+        "events_before": len(filtered_events),
+        "events_kept": len(kept_events),
+        "events_dropped": len(filtered_events) - len(kept_events),
+    }
+
     summary_dynamic = _dynamic()
     summary_dynamic[D_HISTORY_KIND] = 0.0
     summary_dynamic[D_HISTORY_HAND_COUNT] = hand_count / 20.0
@@ -694,7 +753,7 @@ def _add_history_tokens(
         priority=1,
     )
 
-    for item in known[:MAX_HISTORY_KNOWN_CARDS]:
+    for item in kept_known:
         if not isinstance(item, Mapping):
             continue
         card_id = _history_int(item.get("card_id"))
@@ -709,7 +768,7 @@ def _add_history_tokens(
             priority=3,
         )
 
-    for group_index, group in enumerate(groups[:MAX_HISTORY_GROUPS]):
+    for group_index, group in enumerate(kept_groups):
         if not isinstance(group, Mapping):
             continue
         candidates = group.get("candidates") or []
@@ -743,13 +802,7 @@ def _add_history_tokens(
                 relation="history_member",
             )
 
-    filtered_events = [
-        event
-        for event in events
-        if isinstance(event, Mapping)
-        and event.get("kind") in _HISTORY_EVENT_KIND
-    ]
-    for event in filtered_events[-MAX_HISTORY_EVENTS:]:
+    for event in kept_events:
         owner = event.get("owner")
         role = ROLE_MINE if owner == "self" else ROLE_OPP
         card_id = _history_int(event.get("card_id"))
@@ -778,6 +831,7 @@ def _add_history_tokens(
             ),
             priority=6,
         )
+    return generator_stats
 
 
 def tokenize_decision(
@@ -973,7 +1027,7 @@ def tokenize_decision(
             priority=7,
         )
 
-    _add_history_tokens(tokens, history, cache)
+    generator_stats = _add_history_tokens(tokens, history, cache)
 
     history_tokens_before = Counter(
         t["type"] for t in tokens if t["type"] in _HISTORY_TOKEN_NAMES
@@ -1104,6 +1158,16 @@ def tokenize_decision(
         "history_tokens_after": sum(after_by.values()),
         "history_tokens_dropped": sum(dropped_by.values()),
         "history_member_edges": history_member_edges,
+        "generator_caps": generator_stats,
+        "generator_truncated": any(
+            generator_stats.get(key, 0)
+            for key in (
+                "known_dropped",
+                "groups_dropped",
+                "candidates_dropped",
+                "events_dropped",
+            )
+        ),
     }
 
     return {

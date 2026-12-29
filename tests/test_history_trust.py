@@ -4,8 +4,11 @@ import numpy as np
 
 from bcdataset.history import (
     DECK,
+    DISCARD,
     HAND,
     MOVE_CARD,
+    MOVE_CARD_REVERSE,
+    PLAY,
     PublicHistoryTracker,
 )
 from bcdataset.tokenizer import (
@@ -132,6 +135,39 @@ class HistoryTrustTests(unittest.TestCase):
         self.assertEqual(summary["content_overlap_count"], 1)
         self.assertEqual(summary["ambiguous_overlap_count"], 0)
 
+    def test_self_action_and_reverse_deck_to_hand_do_not_taint(self):
+        self_play = lambda serial: {
+            "type": PLAY,
+            "playerIndex": 0,
+            "cardId": 5,
+            "serial": serial,
+            "fromArea": HAND,
+            "toArea": DISCARD,
+        }
+        a, b, c, d = (self_play(i) for i in (1, 2, 3, 4))
+        tracker = PublicHistoryTracker(seat=0)
+        tracker.update(obs([a, b, c], hand_count=0))
+        tracker.update(obs([a, c, d], hand_count=0, turn=2))
+        summary = tracker.summary()
+        self.assertTrue(summary["history_trusted"])
+        self.assertEqual(summary["content_overlap_count"], 1)
+        self.assertEqual(summary["ambiguous_overlap_count"], 0)
+
+        reverse = lambda serial: {
+            "type": MOVE_CARD_REVERSE,
+            "playerIndex": 1,
+            "serial": serial,
+            "fromArea": DECK,
+            "toArea": HAND,
+        }
+        a, b, c, d = (reverse(i) for i in (1, 2, 3, 4))
+        tracker = PublicHistoryTracker(seat=0)
+        tracker.update(obs([a, b, c], hand_count=0))
+        tracker.update(obs([a, c, d], hand_count=0, turn=2))
+        summary = tracker.summary()
+        self.assertTrue(summary["history_trusted"])
+        self.assertEqual(summary["ambiguous_overlap_count"], 0)
+
     def test_round_reset_restores_trust(self):
         tracker = PublicHistoryTracker(seat=0)
         a, b, c, d = (
@@ -243,6 +279,48 @@ class HistoryTrustTokenTests(unittest.TestCase):
         self.assertEqual(stats["tokens_before"]["event"], 1)
         self.assertEqual(stats["tokens_before"], stats["tokens_after"])
         self.assertEqual(stats["history_member_edges"], 2)
+
+    def test_history_generator_caps_are_reported(self):
+        history = {
+            "history_trusted": True,
+            "opp_hand_count": 20,
+            "known_hand": [
+                {"card_id": 5, "serial": 100 + i} for i in range(20)
+            ],
+            "uncertain_hand": [
+                {
+                    "group_id": g,
+                    "candidates": [
+                        {"card_id": 2, "serial": 200 + g * 10 + i}
+                        for i in range(5)
+                    ],
+                    "min_remaining": 0,
+                    "max_remaining": 5,
+                }
+                for g in range(10)
+            ],
+            "events": [
+                {"kind": "attack", "owner": "opp", "card_id": 5}
+                for _ in range(10)
+            ],
+            "played_counts": {},
+        }
+        out = tokenize_decision(self._obs(), make_cache(), 0, history=history)
+        caps = out["history_stats"]["generator_caps"]
+        self.assertEqual(caps["known_before"], 20)
+        self.assertEqual(caps["known_kept"], 16)
+        self.assertEqual(caps["known_dropped"], 4)
+        self.assertEqual(caps["groups_before"], 10)
+        self.assertEqual(caps["groups_kept"], 8)
+        self.assertEqual(caps["groups_dropped"], 2)
+        self.assertEqual(caps["candidates_before"], 50)
+        self.assertEqual(caps["candidates_kept"], 32)
+        self.assertEqual(caps["candidate_groups_capped"], 8)
+        self.assertEqual(caps["candidate_over_per_group_cap"], 8)
+        self.assertEqual(caps["events_before"], 10)
+        self.assertEqual(caps["events_kept"], 8)
+        self.assertEqual(caps["events_dropped"], 2)
+        self.assertTrue(out["history_stats"]["generator_truncated"])
 
     def test_history_stats_report_truncation(self):
         cache = make_cache()
