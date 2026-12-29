@@ -14,13 +14,13 @@
 
 > 上图为 baseline v0（未含 PublicHistoryTracker）；当前代码以下面的适配后结构图为准。
 
-PublicHistoryTracker 已接入训练输入后的结构（橙色为新增 history 路径；visualize 仍只作训练标签，不进入 forward）：
+当前 P0 输入与模型结构（含引擎原生 / CAT-PV / 旧 Dipam 对照；绿色为原生 obs，蓝色为静态卡表，橙色为公开衍生的 tracker/特征，红色为隐藏真值/标签）：
 
-![CAT-PV + PublicHistoryTracker 适配后的模型结构](docs/assets/model_history_architecture.png)
+![当前 CAT-PV 输入与模型结构](docs/assets/model_current_input_architecture.png)
 
-可编辑源文件：[docs/assets/model_history_architecture.svg](docs/assets/model_history_architecture.svg)
+可编辑源文件：[docs/assets/model_current_input_architecture.svg](docs/assets/model_current_input_architecture.svg)
 
-> 结构图仍表达模型主干与 history token 路径；P0 特征补齐后当前输入为 `input_dim=320`、`num_token_types=14`，新增的 tracker pools / 动作历史等见正文。
+> 当前输入为 `input_dim=320`、`num_token_types=14`；P1 effect state 尚未接入。旧版 history token 路径图保留为 [docs/assets/model_history_architecture.png](docs/assets/model_history_architecture.png)。
 
 **一句话**：把卡牌 DSL 节点图经 CardProgram Transformer 压成语义缓存；对局时把状态、附着、上下文和“每个合法选项一个 token”拼成一个序列，用全局自注意力 + 类型化关系消息传递的 Joint Encoder 联合编码；策略头是“指向选项 token 的自回归多选解码器 + STOP”，价值头从 ROOT 读出；另加一组隐藏信息/意图预测头，其输出可压成 belief token 回喂 encoder。
 
