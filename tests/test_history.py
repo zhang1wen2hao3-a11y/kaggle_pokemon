@@ -3,6 +3,7 @@ import unittest
 from bcdataset.history import (
     ATTACK,
     DECK,
+    DEVOLVE,
     DISCARD,
     HAND,
     MOVE_CARD,
@@ -61,6 +62,59 @@ class HistoryTrackerTests(unittest.TestCase):
         summary = tracker.summary()
         self.assertEqual(summary["known_hand"], [])
         self.assertTrue(any(e["kind"] == "hand_left" for e in summary["events"]))
+
+    def test_devolve_returns_card_to_known_hand(self):
+        tracker = PublicHistoryTracker(seat=0, record_actions=True)
+        devolve = {
+            "type": DEVOLVE,
+            "playerIndex": 1,
+            "cardId": 5,
+            "serial": 10,
+            "cardIdTarget": 6,
+            "serialTarget": 11,
+        }
+        tracker.update(make_obs([devolve], hand_count=1))
+        summary = tracker.summary()
+        self.assertEqual(
+            summary["known_hand"],
+            [{"card_id": 5, "serial": 10}],
+        )
+
+    def test_stale_devolve_for_public_card_is_not_readded(self):
+        tracker = PublicHistoryTracker(seat=0, record_actions=True)
+        devolve = {
+            "type": DEVOLVE,
+            "playerIndex": 1,
+            "cardId": 5,
+            "serial": 10,
+            "cardIdTarget": 6,
+            "serialTarget": 11,
+        }
+        observation = make_obs([devolve], hand_count=0)
+        observation["current"]["players"][1]["bench"] = [{"id": 5, "serial": 10}]
+        tracker.update(observation)
+        self.assertEqual(tracker.summary()["known_hand"], [])
+
+    def test_devoved_card_moved_from_board_is_removed(self):
+        tracker = PublicHistoryTracker(seat=0, record_actions=True)
+        devolve = {
+            "type": DEVOLVE,
+            "playerIndex": 1,
+            "cardId": 5,
+            "serial": 10,
+            "cardIdTarget": 6,
+            "serialTarget": 11,
+        }
+        move = {
+            "type": MOVE_CARD,
+            "playerIndex": 1,
+            "cardId": 5,
+            "serial": 10,
+            "fromArea": 4,
+            "toArea": 1,
+        }
+        tracker.update(make_obs([devolve, move], hand_count=0))
+        self.assertEqual(tracker.summary()["known_hand"], [])
 
     def test_blind_exit_creates_uncertain_group(self):
         tracker = PublicHistoryTracker(seat=0)

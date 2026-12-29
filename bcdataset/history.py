@@ -148,10 +148,35 @@ def _log_affects_history(
     if log_type in (PLAY, ATTACH, EVOLVE):
         return pidx == opp
 
+    if log_type == DEVOLVE:
+        return pidx == opp
+
     if log_type in _ACTION_KINDS:
         return pidx == opp and record_actions
 
     return False
+
+
+def _serial_visible_in_public_state(cur: Mapping[str, Any] | None, serial: int | None) -> bool:
+    """True if ``serial`` is visible somewhere in the current public state.
+
+    Used to reject stale rolling-window DEVOLVE events whose card has since
+    moved to a public zone.  Hidden hands/deck/prize identities and visualize
+    are never consulted.
+    """
+    if serial is None or not isinstance(cur, Mapping):
+        return False
+
+    def walk(value: Any) -> bool:
+        if isinstance(value, Mapping):
+            if _as_int(value.get("serial")) == serial:
+                return True
+            return any(walk(v) for v in value.values())
+        if isinstance(value, (list, tuple)):
+            return any(walk(v) for v in value)
+        return False
+
+    return walk(cur)
 
 
 @dataclass
@@ -720,6 +745,18 @@ class PublicHistoryTracker:
             if pidx != self.opp:
                 continue
 
+            # If a log says a card that we still consider known-in-hand was
+            # moved from a public board/discard area, the known entry is stale
+            # (e.g. a repeated rolling-window DEVOLVE followed by earlier
+            # board history).  Reconcile from the log sequence.
+            if (
+                log_type in (MOVE_CARD, MOVE_CARD_REVERSE)
+                and serial is not None
+                and from_area not in (None, HAND)
+                and to_area != HAND
+            ):
+                self._pop_known_hand(serial)
+
             if log_type == MOVE_CARD:
                 if to_area == HAND and card_id is not None and serial is not None:
                     self._add_public_to_hand(
@@ -810,6 +847,17 @@ class PublicHistoryTracker:
                     if action == "play" and card_id is not None:
                         self.played_counts[card_id] += 1
                     self._emit_action(log, action)
+            elif log_type == DEVOLVE:
+                if (
+                    serial is not None
+                    and card_id is not None
+                    and not _serial_visible_in_public_state(cur, serial)
+                ):
+                    self._add_public_to_hand(
+                        card_id, serial, from_area, HAND
+                    )
+                if self.record_actions:
+                    self._emit_action(log, _ACTION_KINDS[log_type])
             elif log_type in _ACTION_KINDS:
                 if self.record_actions:
                     self._emit_action(log, _ACTION_KINDS[log_type])

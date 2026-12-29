@@ -145,3 +145,13 @@ v0 明确不把 `Draw` / `DrawReverse` 和 self action 作为 `HISTORY_EVENT` to
 - `record_actions` 只记录 opponent action；self deck-return 事件仍会记录，但 self action 不额外生成 event token。
 
 如果后续消融证明 draw / self action 的时序本身有增益，再单独增加 event kind，并评估是否需要扩事件预算。
+
+## 9. DEVOLVE 的手牌处理
+
+`DEVOLVE` 会把进化牌公开收回手牌，因此 tracker 在 `playerIndex == opp` 时：
+
+- 若当前 `obs.current` 的公开区域（active/bench/discard/prize-visible 等）已经出现该 serial，则不再把它加入 `known_hand`；
+- 若同一日志窗口中后续出现该 serial 从非 HAND 区域移到非 HAND 区域的 `MOVE_CARD/MOVE_CARD_REVERSE`，则从 `known_hand` 移除它，避免 rolling-window 重放的旧 DEVOLVE 造成虚假已知手牌；
+- 处理 `DEVOLVE` 本身也会更新 `known_hand` / `public_to_hand`，并保留 action event（若 `record_actions=True`）。
+
+在 200 个 replay 上用 visualize 仅做**离线校验**，该逻辑下 known_hand mismatch 为 0；训练/推理输入仍然不使用 visualize。
