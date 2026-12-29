@@ -4,7 +4,11 @@ import numpy as np
 
 from bcdataset.tokenizer import (
     CardCache,
+    D_ENERGY_ATTACHED,
     D_HISTORY_HAND_COUNT,
+    D_RETREATED,
+    D_STADIUM_PLAYED,
+    D_SUPPORTER_PLAYED,
     tokenize_decision,
 )
 from catpv.batch import TokenType
@@ -63,6 +67,65 @@ def obs(select, players=None):
 
 
 class HistoryTokenTests(unittest.TestCase):
+    def test_current_turn_action_flags_are_encoded_in_root(self):
+        observation = obs(
+            {
+                "type": 0,
+                "minCount": 0,
+                "maxCount": 0,
+                "option": [],
+            }
+        )
+        observation["current"].update(
+            {
+                "supporterPlayed": True,
+                "stadiumPlayed": True,
+                "energyAttached": True,
+                "retreated": True,
+            }
+        )
+        out = tokenize_decision(observation, make_cache(), 0)
+        root_index = int(out["token_type"].tolist().index(int(TokenType.ROOT)))
+        dynamic = out["content"][root_index, 3 * 64 :]
+        self.assertAlmostEqual(float(dynamic[D_SUPPORTER_PLAYED]), 1.0)
+        self.assertAlmostEqual(float(dynamic[D_STADIUM_PLAYED]), 1.0)
+        self.assertAlmostEqual(float(dynamic[D_ENERGY_ATTACHED]), 1.0)
+        self.assertAlmostEqual(float(dynamic[D_RETREATED]), 1.0)
+
+    def test_internal_group_events_are_not_tokenized(self):
+        history = {
+            "opp_hand_count": 1,
+            "known_hand": [],
+            "uncertain_hand": [],
+            "events": [
+                {"kind": "hand_uncertain_created", "owner": "opp", "card_id": 5},
+                {"kind": "hand_uncertain_resolved", "owner": "opp", "card_id": 5},
+                {"kind": "hand_uncertain_dropped", "owner": "opp", "card_id": 5},
+                {"kind": "hand_count_conflict", "owner": "opp", "card_id": 5},
+                {"kind": "attack", "owner": "opp", "card_id": 5, "attack_id": 1},
+            ],
+            "played_counts": {},
+        }
+        out = tokenize_decision(
+            obs(
+                {
+                    "type": 0,
+                    "minCount": 0,
+                    "maxCount": 0,
+                    "option": [],
+                }
+            ),
+            make_cache(),
+            0,
+            history=history,
+        )
+        self.assertEqual(
+            out["token_type"].tolist().count(int(TokenType.HISTORY_EVENT)), 1
+        )
+        self.assertEqual(
+            out["history_stats"]["generator_caps"]["events_before"], 1
+        )
+
     def test_history_summary_cards_groups_and_events_are_tokenized(self):
         history = {
             "opp_hand_count": 3,

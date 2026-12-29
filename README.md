@@ -139,7 +139,7 @@ CARD Ting-Lu {hp: 140, stage: BASIC, type: FIGHTING}
 
 | token | 一个 token 代表什么 | 内容 | 关键关系 |
 |---|---|---|---|
-| `ROOT` | 整个局面的全局根（1 个） | 回合/阶段/计数/奖赏与牌库数/选择统计等 | 被所有 token 关注；是 value 的读出 |
+| `ROOT` | 整个局面的全局根（1 个） | 回合/阶段/计数/奖赏与牌库数/选择统计/本回合动作标记等 | 被所有 token 关注；是 value 的读出 |
 | `E` | 一个实体（场上宝可梦、手牌、弃牌、被查看的牌） | `CardVec` + HP/伤害/区域/归属/状态/招式条件等动态字段 | 宿主/附着、进化链、指向目标 |
 | `T` | 一个附着物（能量、工具、进化前身） | `CardVec` + 附着类型/数量等 | 到 host 的 `attachment` 边；可作为搜索目标 |
 | `CTX` | 上下文项（选择根、效果帧、牌库条目、修饰器、回合事实） | 类型相关字段 + `CardVec` / `EffectVec` 指针 | `effect-frame → target/condition`、`modifier → entity` 等 |
@@ -505,7 +505,7 @@ min_count / max_count [B]       # 可选：host 选择数量约束
 /home/zhang/venvs/ptcg-torch214/bin/python3.10 -m unittest discover -s tests -v
 ```
 
-当前 59 个测试通过。全量帧物化尚未执行（只做了小切片）。
+当前 61 个测试通过。全量帧物化尚未执行（只做了小切片）。
 
 ## BC smoke test（小切片）
 

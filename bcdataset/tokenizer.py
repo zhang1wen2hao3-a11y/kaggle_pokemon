@@ -122,6 +122,13 @@ D_TOOL_INDEX = 31
 D_ATTACK_ID = 32
 D_CARD_ID_PRESENT = 33
 
+# Root/global action flags.  These slots are reused by option/entity tokens for
+# other token-type-specific fields; root tokens previously left them at zero.
+D_SUPPORTER_PLAYED = 23
+D_STADIUM_PLAYED = 24
+D_ENERGY_ATTACHED = 25
+D_RETREATED = 26
+
 # History-tracker features (free dynamic slots 47..49 and 52..63).
 D_HISTORY_KIND = 47
 D_HISTORY_HAND_COUNT = 48
@@ -258,6 +265,10 @@ def _add_root_features(dynamic: np.ndarray, cur: Mapping[str, Any], sel: Mapping
     dynamic[D_OPP_BENCH] = len(opp.get("bench") or []) / 5.0
     dynamic[D_BENCH_MAX] = float(mine.get("benchMax") or 0) / 8.0
     dynamic[D_STADIUM] = len(cur.get("stadium") or []) / 2.0
+    dynamic[D_SUPPORTER_PLAYED] = float(bool(cur.get("supporterPlayed")))
+    dynamic[D_STADIUM_PLAYED] = float(bool(cur.get("stadiumPlayed")))
+    dynamic[D_ENERGY_ATTACHED] = float(bool(cur.get("energyAttached")))
+    dynamic[D_RETREATED] = float(bool(cur.get("retreated")))
     dynamic[D_SELECT_TYPE] = float(sel.get("type") or 0) / 10.0
     dynamic[D_SELECT_CONTEXT] = float(sel.get("context") or 0) / 50.0
     dynamic[D_MIN_COUNT] = float(sel.get("minCount") or 0) / 10.0
@@ -611,16 +622,16 @@ def _history_int(value: Any, default: int = 0) -> int:
         return default
 
 
+# Events that carry incremental temporal information.  Internal group
+# lifecycle events (hand_uncertain_created/resolved/dropped) and hand-count
+# conflicts are tracker audit records already represented by
+# HISTORY_GROUP/CARD/SUMMARY and are not tokens.
 _HISTORY_EVENT_KIND = {
     "returned_to_deck": 1,
     "returned_to_deck_blind": 2,
     "hand_invalidated": 3,
-    "hand_count_conflict": 4,
     "public_to_hand": 5,
     "hand_left": 6,
-    "hand_uncertain_created": 7,
-    "hand_uncertain_resolved": 8,
-    "hand_uncertain_dropped": 9,
     "play": 10,
     "attach": 11,
     "evolve": 12,

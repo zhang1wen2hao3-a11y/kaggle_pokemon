@@ -30,7 +30,7 @@
 - `CardVec`：卡牌节点缓存；
 - `SourceVec`：attack / ability 节点；
 - `EffectVec`：卡牌级效果聚合；attack 选项自身不单独引用首次 effect 节点；
-- dynamic：回合/计数/区域/HP/状态/选项字段等 64 维。
+- dynamic：回合/计数/区域/HP/状态/选项字段等 64 维；ROOT 还编码当前回合的 `supporterPlayed`、`stadiumPlayed`、`energyAttached`、`retreated`、`turnActionCount`。
 - 状态/上下文 token 上限 192（含 ROOT 与 HISTORY tokens）；合法选项 token 上限 64；最后 1 个 STOP。
 - `PublicHistoryTracker` 的 `summary()` 被编码为 `HISTORY_SUMMARY` / `HISTORY_CARD` / `HISTORY_GROUP` / `HISTORY_EVENT` 四类非 option state token；history caps 为 known cards 16、groups 8、candidates/group 4、events 8。
 - `option_mask` 只覆盖合法选项和 STOP。
