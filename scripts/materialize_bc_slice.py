@@ -31,10 +31,11 @@ ROOT = Path(__file__).resolve().parents[1]
 if str(ROOT) not in sys.path:
     sys.path.insert(0, str(ROOT))
 
+from bcdataset.deck_info import DeckInfoTracker  # noqa: E402
 from bcdataset.history import PublicHistoryTracker  # noqa: E402
 from bcdataset.labels import EpisodeLabels  # noqa: E402
 from bcdataset.rounds import match_winner, round_winners, rounds_in_steps  # noqa: E402
-from bcdataset.tokenizer import CardCache, tokenize_decision  # noqa: E402
+from bcdataset.tokenizer import CONTENT_DIM, CardCache, tokenize_decision  # noqa: E402
 
 VOCAB_SIZE = 1432
 MAX_PICKS = 64
@@ -43,6 +44,23 @@ MAX_PICKS = 64
 def _load_manifest(path: Path):
     with open(path, encoding="utf-8") as fh:
         return list(csv.DictReader(fh, delimiter="\t"))
+
+
+def _load_decklists(path: Path) -> dict[int, dict[int, list[int]]]:
+    decks: dict[int, dict[int, list[int]]] = {}
+    if not path.exists():
+        return decks
+    with open(path, encoding="utf-8") as fh:
+        for line in fh:
+            rec = json.loads(line)
+            episode_id = int(rec["episode_id"])
+            raw_decks = rec.get("decks") or {}
+            decks[episode_id] = {
+                int(owner): [int(card_id) for card_id in cards]
+                for owner, cards in raw_decks.items()
+                if cards
+            }
+    return decks
 
 
 def _load_selected(path: Path):
@@ -79,7 +97,7 @@ def _pad_token_frames(frames: list[dict]) -> dict[str, np.ndarray]:
         }
     max_len = max(len(f["token_type"]) for f in frames)
     max_edges = max(1, max(len(f["edges"]) for f in frames))
-    content = np.zeros((n, max_len, 256), dtype=np.float32)
+    content = np.zeros((n, max_len, CONTENT_DIM), dtype=np.float32)
     token_type = np.zeros((n, max_len), dtype=np.int64)
     role = np.zeros((n, max_len), dtype=np.int64)
     mask = np.zeros((n, max_len), dtype=bool)
@@ -123,12 +141,24 @@ def _history_snapshots(
     selected_seats: list[int],
     decision_keys: set[tuple[int, int]],
     legacy_no_round: bool,
+    cache: CardCache | None = None,
+    decklists: dict[int, list[int]] | None = None,
 ) -> dict[tuple[int, int], dict]:
     """Snapshot each selected seat's public history at decision observations."""
     if not decision_keys or not selected_seats:
         return {}
     trackers = {
-        seat: PublicHistoryTracker(seat=seat, record_actions=True)
+        seat: PublicHistoryTracker(
+            seat=seat,
+            record_actions=True,
+            supporter_ids=(cache.supporter_ids if cache is not None else set()),
+        )
+        for seat in selected_seats
+    }
+    deck_trackers = {
+        seat: DeckInfoTracker(
+            my_deck=(decklists or {}).get(seat)
+        )
         for seat in selected_seats
     }
     snapshots: dict[tuple[int, int], dict] = {}
@@ -150,10 +180,13 @@ def _history_snapshots(
                 if obs_round != int(round_id):
                     continue
             trackers[seat].update(observation)
+            deck_trackers[seat].update(observation)
         for seat in selected_seats:
             key = (t, seat)
             if key in decision_keys:
-                snapshots[key] = trackers[seat].summary()
+                snapshot = trackers[seat].summary()
+                snapshot.update(deck_trackers[seat].summary())
+                snapshots[key] = snapshot
     return snapshots
 
 
@@ -163,6 +196,7 @@ def _materialize_episode(
     category: str,
     selected_seats: list[int],
     cache: CardCache,
+    decklists: dict[int, list[int]] | None = None,
 ) -> tuple[dict[str, np.ndarray], dict, list[dict]]:
     steps = replay.get("steps") or []
     rounds = rounds_in_steps(steps)
@@ -214,6 +248,7 @@ def _materialize_episode(
         "history_member_edges": 0,
         "generator_truncated_frames": 0,
         "generator_caps": Counter(),
+        "tracker_pools": Counter(),
     }
 
     for round_id in rounds:
@@ -234,6 +269,8 @@ def _materialize_episode(
             selected_seats,
             decision_keys,
             legacy_no_round,
+            cache,
+            decklists,
         )
         for decision_index, (obs_step, seat, obs, action) in enumerate(oracle.decisions):
             if seat not in selected_seats:
@@ -391,6 +428,8 @@ def _materialize_episode(
                     history_stats_agg[key][name] += int(value)
             for name, value in (hstats.get("generator_caps") or {}).items():
                 history_stats_agg["generator_caps"][name] += int(value)
+            for name, value in (hstats.get("tracker_pools") or {}).items():
+                history_stats_agg["tracker_pools"][name] += int(value)
             history_stats_agg["history_member_edges"] += int(
                 hstats.get("history_member_edges", 0)
             )
@@ -462,6 +501,7 @@ def _materialize_episode(
         "history_member_edges": history_stats_agg["history_member_edges"],
         "generator_truncated_frames": history_stats_agg["generator_truncated_frames"],
         "generator_caps": dict(history_stats_agg["generator_caps"]),
+        "tracker_pools": dict(history_stats_agg["tracker_pools"]),
     }
     info = {
         "episode_id": episode_id,
@@ -496,6 +536,10 @@ def main() -> None:
         "--selected-meta", default="data/replay_inventory/selected_episodes_meta.jsonl"
     )
     ap.add_argument("--cache", default="data/card_cache/cache.npz")
+    ap.add_argument(
+        "--decklists",
+        default="data/replay_inventory/deck_lists_selected.jsonl",
+    )
     ap.add_argument("--episodes-per-category", type=int, default=1)
     ap.add_argument("--categories", default="")
     args = ap.parse_args()
@@ -505,6 +549,7 @@ def main() -> None:
     cache = CardCache.load(args.cache)
     manifest = _load_manifest(Path(args.manifest))
     selected = _load_selected(Path(args.selected_meta))
+    decklists = _load_decklists(Path(args.decklists))
     wanted = set(filter(None, (x.strip() for x in args.categories.split(","))))
 
     by_category: dict[str, list[dict]] = defaultdict(list)
@@ -546,7 +591,12 @@ def main() -> None:
                     ]
                     replay = json.loads(path.read_text(encoding="utf-8"))
                     arrays, info, meta_rows = _materialize_episode(
-                        replay, episode_id, category, selected_seats, cache
+                        replay,
+                        episode_id,
+                        category,
+                        selected_seats,
+                        cache,
+                        decklists.get(episode_id) or {},
                     )
                     out_path = out_dir / f"episode_{episode_id}.npz"
                     np.savez_compressed(out_path, **arrays)
@@ -591,6 +641,7 @@ def main() -> None:
         "history_member_edges": 0,
         "generator_truncated_frames": 0,
         "generator_caps": Counter(),
+        "tracker_pools": Counter(),
     }
     for episode_info in manifest_out["episodes"]:
         hs = episode_info.get("history_stats") or {}
@@ -610,6 +661,8 @@ def main() -> None:
                 history_totals[key][name] += int(value)
         for name, value in (hs.get("generator_caps") or {}).items():
             history_totals["generator_caps"][name] += int(value)
+        for name, value in (hs.get("tracker_pools") or {}).items():
+            history_totals["tracker_pools"][name] += int(value)
     manifest_out["history_stats"] = {
         **{
             key: history_totals[key]
@@ -628,6 +681,7 @@ def main() -> None:
         "tokens_after": dict(history_totals["tokens_after"]),
         "tokens_dropped": dict(history_totals["tokens_dropped"]),
         "generator_caps": dict(history_totals["generator_caps"]),
+        "tracker_pools": dict(history_totals["tracker_pools"]),
     }
     manifest_out["failures"] = failures
     (out_dir / "manifest.json").write_text(

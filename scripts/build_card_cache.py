@@ -25,6 +25,7 @@ ROOT = Path(__file__).resolve().parents[1]
 if str(ROOT) not in sys.path:
     sys.path.insert(0, str(ROOT))
 
+from bcdataset.card_tables import build_scalar_arrays  # noqa: E402
 from cardcache.features import (  # noqa: E402
     CARD_RELATION_TYPES,
     EFFECT_TYPE_LIST,
@@ -306,6 +307,13 @@ def main() -> None:
         "skill_vecs": np.asarray(skill_vecs, dtype=np.float32),
         "card_skill_vecs": np.asarray(card_skill_vecs, dtype=np.float32),
     }
+    npz.update(
+        build_scalar_arrays(
+            np.asarray(card_ids, dtype=np.int64),
+            np.asarray(attack_ids, dtype=np.int64),
+            args.engine_data_dir,
+        )
+    )
     np.savez_compressed(out_dir / "cache.npz", **npz)
     metadata = {
         "schema": "cat-pv.cardcache.v0",

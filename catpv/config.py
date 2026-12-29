@@ -36,8 +36,8 @@ class ModelConfig:
     pre_belief_layers: int = 6
 
     # token input
-    input_dim: int = 256
-    num_token_types: int = 11  # ROOT..STOP + BELIEF + HISTORY_*
+    input_dim: int = 320
+    num_token_types: int = 14  # ROOT..STOP + BELIEF + HISTORY_* + tracker pools
     num_roles: int = 32
 
     # relation graph
@@ -72,9 +72,10 @@ class ModelConfig:
             raise ValueError(f"unknown prediction heads: {sorted(unknown)}")
         if self.injection != "off" and not self.prediction_heads:
             raise ValueError("belief injection requires at least one prediction head")
-        if self.num_token_types < 11:
+        if self.num_token_types < 14:
             raise ValueError(
-                "num_token_types must cover ROOT..STOP, BELIEF, and HISTORY_*"
+                "num_token_types must cover ROOT..STOP, BELIEF, HISTORY_*, "
+                "and tracker pools"
             )
         if self.max_prefix_len <= 0:
             raise ValueError("max_prefix_len must be positive")

@@ -49,6 +49,8 @@ from typing import Any, Mapping
 # Engine log / area constants (cg.api)
 # ---------------------------------------------------------------------------
 
+TURN_START = 2
+TURN_END = 3
 MOVE_CARD = 6
 MOVE_CARD_REVERSE = 7
 SWITCH = 8
@@ -75,6 +77,17 @@ LOOKING = 12
 DECK_BOTTOM = 14
 
 DECK_AREAS = {DECK, DECK_BOTTOM}
+
+_ACTION_HISTORY_TYPES = {
+    SWITCH,
+    CHANGE,
+    PLAY,
+    ATTACH,
+    EVOLVE,
+    DEVOLVE,
+    MOVE_ATTACHED,
+    ATTACK,
+}
 
 _ACTION_KINDS = {
     PLAY: "play",
@@ -217,11 +230,13 @@ class PublicHistoryTracker:
         max_events: int = 128,
         max_public_hand: int = 64,
         record_actions: bool = False,
+        supporter_ids: set[int] | None = None,
     ):
         self.seat = seat
         self.max_events = int(max_events)
         self.max_public_hand = int(max_public_hand)
         self.record_actions = bool(record_actions)
+        self.supporter_ids = set(supporter_ids or ())
         self._new_state()
 
     # ------------------------------------------------------------------
@@ -241,6 +256,10 @@ class PublicHistoryTracker:
         self.public_to_hand: list[dict[str, Any]] = []
         self.events: deque[HistoryEvent] = deque(maxlen=self.max_events)
         self.played_counts: Counter[int] = Counter()
+        self.action_history: deque[dict[str, Any]] = deque(maxlen=8)
+        self.last_attacks: list[tuple[int, int | None]] = [(0, None), (0, None)]
+        self.supporter_now: list[int] = [0, 0]
+        self.supporter_prev: list[int] = [0, 0]
         self._hand_order: dict[int, int] = {}
         self._hand_seq = 0
         self._last_sig: Any = None
@@ -264,6 +283,10 @@ class PublicHistoryTracker:
         self.public_to_hand.clear()
         self.played_counts.clear()
         self.events.clear()
+        self.action_history.clear()
+        self.last_attacks = [(0, None), (0, None)]
+        self.supporter_now = [0, 0]
+        self.supporter_prev = [0, 0]
 
     # ------------------------------------------------------------------
     # small state helpers
@@ -742,6 +765,32 @@ class PublicHistoryTracker:
                 owner = "opp" if pidx == self.opp else "self"
                 self._record_deck_return(log, owner)
 
+            if log_type == TURN_END and pidx in (0, 1):
+                self.supporter_prev[pidx] = self.supporter_now[pidx]
+                self.supporter_now[pidx] = 0
+            elif (
+                log_type == PLAY
+                and pidx in (0, 1)
+                and card_id in self.supporter_ids
+            ):
+                self.supporter_now[pidx] = card_id
+
+            if pidx in (self.you, self.opp):
+                if log_type == ATTACK:
+                    attack_id = _as_int(log.get("attackId"))
+                    if attack_id is not None:
+                        self.last_attacks[pidx] = (attack_id, serial)
+                if log_type in _ACTION_HISTORY_TYPES:
+                    self.action_history.append(
+                        {
+                            "turn": self.turn,
+                            "actor": "self" if pidx == self.you else "opp",
+                            "type": log_type,
+                            "card_id": card_id,
+                            "attack_id": _as_int(log.get("attackId")),
+                        }
+                    )
+
             if pidx != self.opp:
                 continue
 
@@ -916,5 +965,12 @@ class PublicHistoryTracker:
                 for entry in self.public_to_hand
             ],
             "played_counts": dict(self.played_counts),
+            "action_history": list(self.action_history),
+            "last_attacks": [
+                {"attack_id": attack_id, "serial": serial}
+                for attack_id, serial in self.last_attacks
+            ],
+            "supporter_now": list(self.supporter_now),
+            "supporter_prev": list(self.supporter_prev),
             "events": [asdict(event) for event in self.events],
         }

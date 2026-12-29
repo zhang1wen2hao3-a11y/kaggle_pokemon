@@ -25,6 +25,9 @@ class TokenType(IntEnum):
     HISTORY_CARD = 8
     HISTORY_GROUP = 9
     HISTORY_EVENT = 10
+    MY_UNSEEN = 11
+    MY_PRIZE_KNOWN = 12
+    OPP_REVEALED = 13
 
 
 @dataclass

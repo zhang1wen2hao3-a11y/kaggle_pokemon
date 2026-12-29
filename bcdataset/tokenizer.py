@@ -17,8 +17,8 @@ from catpv.batch import TokenType
 from catpv.config import DEFAULT_RELATION_TYPES
 
 CACHE_DIM = 64
-DYNAMIC_DIM = 64
-CONTENT_DIM = 4 * CACHE_DIM  # card, source, effect, dynamic
+DYNAMIC_DIM = 128
+CONTENT_DIM = 3 * CACHE_DIM + DYNAMIC_DIM  # card, source, effect, dynamic
 
 # Area values from cg.api
 DECK, HAND, DISCARD, ACTIVE, BENCH, PRIZE, STADIUM, ENERGY_AREA, TOOL_AREA = (
@@ -33,6 +33,7 @@ DECK, HAND, DISCARD, ACTIVE, BENCH, PRIZE, STADIUM, ENERGY_AREA, TOOL_AREA = (
     9,
 )
 LOOKING = 12
+LOG_ATTACK = 15
 
 # OptionType values from cg.api
 (
@@ -70,6 +71,7 @@ D_TURN_ACTION = 1
 D_ROUND = 2
 D_YOUR_INDEX = 3
 D_FIRST_PLAYER = 4
+D_I_AM_FIRST = D_FIRST_PLAYER
 D_MY_PRIZES = 5
 D_OPP_PRIZES = 6
 D_MY_DECK = 7
@@ -146,16 +148,52 @@ D_HISTORY_EVENT_KIND = 61
 D_HISTORY_FLAG = 62
 D_HISTORY_TRUSTED = 63
 
+# Extended root/combat/tracker features (64..127).
+D_FIRST_DECIDED = 64
+D_ACTOR_SEAT = 65
+D_PARITY = 66
+D_LAST_ATTACK_MY = 67
+D_LAST_ATTACK_OPP = 68
+D_SUPPORTER_MY = 69
+D_SUPPORTER_OPP = 70
+D_HIST_MY_ATTACK = 71
+D_HIST_OPP_ATTACK = 72
+D_HIST_MY_LAST_TYPE = 73
+D_HIST_OPP_LAST_TYPE = 74
+D_HIST_LAST_ACTOR = 75
+D_HIST_TURN_GAP = 76
+D_TOP_KNOWN = 77
+D_TOP_IS_ATTACK = 78
+D_TOP_AFFORDABLE = 79
+D_TOP_SET_THIS_TURN = 80
+D_MY_PRIZES_KNOWN = 81
+D_MY_UNSEEN_COUNT = 82
+D_OPP_REVEALED_COUNT = 83
+D_MY_PRIZE_KNOWN_COUNT = 84
+D_HP_FRAC = 85
+D_WEAK_HIT = 86
+D_RES_HIT = 87
+D_RETREAT_OK = 88
+D_ENERGY_TYPE_BASE = 89  # 89..100, 12 energy types
+D_ATTACK_BASE = 101  # 101..112, top-4 * (affordable, damage, deficit)
+D_TRACKER_COUNT = 113
+
 MAX_HISTORY_KNOWN_CARDS = 16
 MAX_HISTORY_GROUPS = 8
 MAX_HISTORY_GROUP_CANDIDATES = 4
 MAX_HISTORY_EVENTS = 8
+MAX_MY_UNSEEN_CARDS = 24
+MAX_MY_PRIZE_CARDS = 6
+MAX_OPP_REVEALED_CARDS = 16
 
 _HISTORY_TOKEN_NAMES = {
     int(TokenType.HISTORY_SUMMARY): "summary",
     int(TokenType.HISTORY_CARD): "card",
     int(TokenType.HISTORY_GROUP): "group",
     int(TokenType.HISTORY_EVENT): "event",
+    int(TokenType.MY_UNSEEN): "my_unseen",
+    int(TokenType.MY_PRIZE_KNOWN): "my_prize",
+    int(TokenType.OPP_REVEALED): "opp_revealed",
 }
 
 
@@ -167,10 +205,31 @@ class CardCache:
     card_skill_vecs: np.ndarray
     attack_ids: np.ndarray
     attack_vecs: np.ndarray
+    card_energy_types: np.ndarray | None = None
+    card_weakness: np.ndarray | None = None
+    card_resistance: np.ndarray | None = None
+    card_retreat: np.ndarray | None = None
+    card_is_supporter: np.ndarray | None = None
+    card_top_attack_ids: np.ndarray | None = None
+    attack_costs: np.ndarray | None = None
+    attack_damage: np.ndarray | None = None
 
     @classmethod
     def load(cls, path: str) -> "CardCache":
         data = np.load(path)
+        optional = {
+            name: (data[name] if name in data.files else None)
+            for name in (
+                "card_energy_types",
+                "card_weakness",
+                "card_resistance",
+                "card_retreat",
+                "card_is_supporter",
+                "card_top_attack_ids",
+                "attack_costs",
+                "attack_damage",
+            )
+        }
         return cls(
             card_ids=data["card_ids"],
             card_vecs=data["card_vecs"],
@@ -178,6 +237,7 @@ class CardCache:
             card_skill_vecs=data["card_skill_vecs"],
             attack_ids=data["attack_ids"],
             attack_vecs=data["attack_vecs"],
+            **optional,
         )
 
     def __post_init__(self) -> None:
@@ -196,7 +256,77 @@ class CardCache:
             int(aid): self.attack_vecs[i]
             for i, aid in enumerate(self.attack_ids)
         }
+        self._card_index = {
+            int(cid): i for i, cid in enumerate(self.card_ids)
+        }
+        self._attack_index = {
+            int(aid): i for i, aid in enumerate(self.attack_ids)
+        }
         self.zero = np.zeros(CACHE_DIM, dtype=np.float32)
+        self.zero_cost = np.zeros(12, dtype=np.int32)
+
+    def _card_scalar(self, array: np.ndarray | None, card_id: Any, default: int) -> int:
+        if array is None:
+            return default
+        try:
+            index = self._card_index.get(int(card_id or 0))
+            if index is None or index >= len(array):
+                return default
+            return int(array[index])
+        except (TypeError, ValueError):
+            return default
+
+    def card_energy_type(self, card_id: Any) -> int:
+        return self._card_scalar(self.card_energy_types, card_id, -1)
+
+    def weakness(self, card_id: Any) -> int:
+        return self._card_scalar(self.card_weakness, card_id, -1)
+
+    def resistance(self, card_id: Any) -> int:
+        return self._card_scalar(self.card_resistance, card_id, -1)
+
+    def retreat_cost(self, card_id: Any) -> int:
+        return self._card_scalar(self.card_retreat, card_id, 0)
+
+    def is_supporter(self, card_id: Any) -> bool:
+        return self._card_scalar(self.card_is_supporter, card_id, 0) > 0
+
+    def top_attack_ids(self, card_id: Any) -> list[int]:
+        if self.card_top_attack_ids is None:
+            return []
+        try:
+            index = self._card_index.get(int(card_id or 0))
+            if index is None or index >= len(self.card_top_attack_ids):
+                return []
+            return [
+                int(aid)
+                for aid in self.card_top_attack_ids[index]
+                if int(aid) > 0
+            ]
+        except (TypeError, ValueError):
+            return []
+
+    def attack_cost(self, attack_id: Any) -> np.ndarray:
+        if self.attack_costs is None:
+            return self.zero_cost
+        try:
+            index = self._attack_index.get(int(attack_id or 0))
+            if index is None or index >= len(self.attack_costs):
+                return self.zero_cost
+            return self.attack_costs[index]
+        except (TypeError, ValueError):
+            return self.zero_cost
+
+    def attack_damage_value(self, attack_id: Any) -> float:
+        if self.attack_damage is None:
+            return 0.0
+        try:
+            index = self._attack_index.get(int(attack_id or 0))
+            if index is None or index >= len(self.attack_damage):
+                return 0.0
+            return float(self.attack_damage[index])
+        except (TypeError, ValueError):
+            return 0.0
 
     def card(self, card_id: Any) -> np.ndarray:
         try:
@@ -222,6 +352,24 @@ class CardCache:
         except (TypeError, ValueError):
             return self.zero
 
+    @property
+    def supporter_ids(self) -> set[int]:
+        if self.card_is_supporter is None:
+            return set()
+        return {
+            int(cid)
+            for cid, flag in zip(self.card_ids, self.card_is_supporter)
+            if int(flag)
+        }
+
+    @property
+    def has_combat_tables(self) -> bool:
+        return (
+            self.card_energy_types is not None
+            and self.card_top_attack_ids is not None
+            and self.attack_costs is not None
+        )
+
 
 def _dynamic() -> np.ndarray:
     return np.zeros(DYNAMIC_DIM, dtype=np.float32)
@@ -245,16 +393,211 @@ def _content(
     return vector
 
 
+def _energy_deficit(cache: CardCache, attack_id: int, counts: np.ndarray, total: int) -> int:
+    cost = cache.attack_cost(attack_id)
+    used = 0
+    typed_missing = 0
+    for t in range(1, 12):
+        need = int(cost[t])
+        have = int(counts[t])
+        used += min(need, have)
+        typed_missing += max(0, need - have)
+    tr_need = max(0, int(cost[5]) - int(counts[5])) + max(
+        0, int(cost[7]) - int(counts[7])
+    )
+    tr_used = min(int(counts[11]), tr_need)
+    typed_missing -= tr_used
+    used += tr_used
+    wild_used = min(int(counts[10]), typed_missing)
+    typed_missing -= wild_used
+    used += wild_used
+    colorless_missing = max(0, int(cost[0]) - (total - used))
+    return typed_missing + colorless_missing
+
+
+def _add_pokemon_combat_features(
+    dynamic: np.ndarray,
+    *,
+    cur: Mapping[str, Any],
+    owner: int,
+    pokemon: Mapping[str, Any],
+    cache: CardCache,
+) -> None:
+    if not cache.has_combat_tables:
+        return
+    card_id = int(pokemon.get("id") or 0)
+    hp = float(pokemon.get("hp") or 0)
+    max_hp = float(pokemon.get("maxHp") or 0)
+    dynamic[D_HP_FRAC] = hp / max_hp if max_hp else 0.0
+    energy_counts = np.zeros(12, dtype=np.int32)
+    energies = pokemon.get("energies") or []
+    for energy in energies:
+        try:
+            e = int(energy)
+        except (TypeError, ValueError):
+            continue
+        if 0 <= e < 12:
+            energy_counts[e] += 1
+    total_energy = int(energy_counts.sum())
+    for t in range(12):
+        dynamic[D_ENERGY_TYPE_BASE + t] = float(energy_counts[t]) / 3.0
+    for k, attack_id in enumerate(cache.top_attack_ids(card_id)[:4]):
+        deficit = _energy_deficit(cache, attack_id, energy_counts, total_energy)
+        dynamic[D_ATTACK_BASE + 3 * k] = float(deficit == 0)
+        dynamic[D_ATTACK_BASE + 3 * k + 1] = cache.attack_damage_value(attack_id) / 300.0
+        dynamic[D_ATTACK_BASE + 3 * k + 2] = min(deficit, 3) / 3.0
+    my_type = cache.card_energy_type(card_id)
+    players = cur.get("players") or []
+    opp_owner = 1 - owner
+    opp_active = None
+    if opp_owner < len(players):
+        active = (players[opp_owner] or {}).get("active") or []
+        opp_active = active[0] if active else None
+    if opp_active and my_type >= 0:
+        opp_id = int(opp_active.get("id") or 0)
+        dynamic[D_WEAK_HIT] = float(cache.weakness(opp_id) == my_type)
+        dynamic[D_RES_HIT] = float(cache.resistance(opp_id) == my_type)
+    dynamic[D_RETREAT_OK] = float(total_energy >= cache.retreat_cost(card_id))
+
+
+def _active_pokemon(cur: Mapping[str, Any], owner: int) -> Mapping[str, Any] | None:
+    players = cur.get("players") or []
+    if owner < 0 or owner >= len(players):
+        return None
+    active = (players[owner] or {}).get("active") or []
+    if not active or not isinstance(active[0], Mapping):
+        return None
+    return active[0]
+
+
+def _add_history_root_features(
+    dynamic: np.ndarray,
+    *,
+    cur: Mapping[str, Any],
+    history: Mapping[str, Any] | None,
+    cache: CardCache,
+    me: int,
+) -> None:
+    if not isinstance(history, Mapping):
+        return
+    opp = 1 - me
+    last_attacks = history.get("last_attacks") or []
+    if len(last_attacks) >= 2:
+        for owner, slot in ((me, D_LAST_ATTACK_MY), (opp, D_LAST_ATTACK_OPP)):
+            entry = last_attacks[owner]
+            if not isinstance(entry, Mapping):
+                continue
+            active = _active_pokemon(cur, owner)
+            active_serial = None if active is None else _history_int(active.get("serial"), -1)
+            if active_serial != _history_int(entry.get("serial"), -1):
+                continue
+            attack_id = _history_int(entry.get("attack_id"))
+            if attack_id:
+                dynamic[slot] = attack_id / 2000.0
+    supporter_now = history.get("supporter_now") or []
+    supporter_prev = history.get("supporter_prev") or []
+    if len(supporter_now) >= 2 and len(supporter_prev) >= 2:
+        dynamic[D_SUPPORTER_MY] = _history_int(supporter_now[me]) / 1431.0
+        dynamic[D_SUPPORTER_OPP] = _history_int(supporter_prev[opp]) / 1431.0
+
+    action_history = history.get("action_history") or []
+    if action_history:
+        my_attacks = sum(
+            1
+            for event in action_history
+            if event.get("actor") == "self" and event.get("type") == LOG_ATTACK
+        )
+        opp_attacks = sum(
+            1
+            for event in action_history
+            if event.get("actor") == "opp" and event.get("type") == LOG_ATTACK
+        )
+        dynamic[D_HIST_MY_ATTACK] = my_attacks / 3.0
+        dynamic[D_HIST_OPP_ATTACK] = opp_attacks / 3.0
+        for actor, slot in (
+            ("self", D_HIST_MY_LAST_TYPE),
+            ("opp", D_HIST_OPP_LAST_TYPE),
+        ):
+            last_type = None
+            for event in reversed(action_history):
+                if event.get("actor") == actor:
+                    last_type = event.get("type")
+                    break
+            if last_type is not None:
+                dynamic[slot] = float(last_type) / 16.0
+        dynamic[D_HIST_LAST_ACTOR] = (
+            1.0 if action_history[-1].get("actor") == "self" else 0.0
+        )
+        last_turn = action_history[-1].get("turn")
+        if last_turn is not None and cur.get("turn") is not None:
+            dynamic[D_HIST_TURN_GAP] = max(
+                0, int(cur.get("turn") or 0) - int(last_turn)
+            ) / 10.0
+
+    top_ids = history.get("top_ids") or []
+    if top_ids:
+        top_id = _history_int(top_ids[0])
+        dynamic[D_TOP_KNOWN] = 1.0
+        active = _active_pokemon(cur, me)
+        if active is not None:
+            energies = active.get("energies") or []
+            energy_counts = np.zeros(12, dtype=np.int32)
+            for energy in energies:
+                e = _history_int(energy)
+                if 0 <= e < 12:
+                    energy_counts[e] += 1
+            total = int(energy_counts.sum())
+            attack_ids = cache.top_attack_ids(top_id)
+            if attack_ids:
+                dynamic[D_TOP_IS_ATTACK] = 1.0
+                if any(
+                    _energy_deficit(cache, attack_id, energy_counts, total) == 0
+                    for attack_id in attack_ids
+                ):
+                    dynamic[D_TOP_AFFORDABLE] = 1.0
+        dynamic[D_TOP_SET_THIS_TURN] = float(
+            history.get("top_turn") == cur.get("turn")
+        )
+
+    my_prize_known = history.get("my_prize_known")
+    if isinstance(my_prize_known, Mapping):
+        dynamic[D_MY_PRIZES_KNOWN] = 1.0
+        dynamic[D_MY_PRIZE_KNOWN_COUNT] = (
+            sum(_history_int(v) for v in my_prize_known.values()) / 6.0
+        )
+    my_unseen = history.get("my_unseen")
+    if isinstance(my_unseen, Mapping):
+        dynamic[D_MY_UNSEEN_COUNT] = (
+            sum(_history_int(v) for v in my_unseen.values()) / 60.0
+        )
+    opp_revealed = history.get("opp_revealed")
+    if isinstance(opp_revealed, Mapping):
+        dynamic[D_OPP_REVEALED_COUNT] = (
+            sum(_history_int(v) for v in opp_revealed.values()) / 60.0
+        )
+
+
 def _add_root_features(dynamic: np.ndarray, cur: Mapping[str, Any], sel: Mapping[str, Any]) -> None:
     players = cur.get("players") or [{}, {}]
     me = int(cur.get("yourIndex") or 0)
     mine = players[me] if len(players) > me else {}
     opp = players[1 - me] if len(players) > 1 - me else {}
-    dynamic[D_TURN] = float(cur.get("turn") or 0) / 30.0
+    turn_value = int(cur.get("turn") or 0)
+    first_value = cur.get("firstPlayer")
+    try:
+        first = int(first_value) if first_value is not None else -1
+    except (TypeError, ValueError):
+        first = -1
+    dynamic[D_TURN] = float(turn_value) / 30.0
     dynamic[D_TURN_ACTION] = float(cur.get("turnActionCount") or 0) / 20.0
     dynamic[D_ROUND] = float(cur.get("round") or 0) / 20.0
     dynamic[D_YOUR_INDEX] = float(me)
-    dynamic[D_FIRST_PLAYER] = float(bool(cur.get("firstPlayer")))
+    # D_FIRST_PLAYER is retained as the legacy slot name, but now means
+    # "am I the first player"; undecided (-1) is not first.
+    dynamic[D_FIRST_PLAYER] = float(first != -1 and first == me)
+    dynamic[D_FIRST_DECIDED] = float(first != -1)
+    dynamic[D_ACTOR_SEAT] = 0.0 if first == -1 else float(first != me)
+    dynamic[D_PARITY] = float(turn_value % 2)
     dynamic[D_MY_PRIZES] = len(mine.get("prize") or []) / 6.0
     dynamic[D_OPP_PRIZES] = len(opp.get("prize") or []) / 6.0
     dynamic[D_MY_DECK] = float(mine.get("deckCount") or 0) / 60.0
@@ -643,6 +986,59 @@ _HISTORY_EVENT_KIND = {
 }
 
 
+def _add_deck_info_tokens(
+    tokens: list[dict[str, Any]],
+    history: Mapping[str, Any] | None,
+    cache: CardCache,
+) -> dict[str, int]:
+    if not isinstance(history, Mapping):
+        return {
+            "my_unseen_before": 0,
+            "my_unseen_kept": 0,
+            "my_unseen_dropped": 0,
+            "my_prize_before": 0,
+            "my_prize_kept": 0,
+            "my_prize_dropped": 0,
+            "opp_revealed_before": 0,
+            "opp_revealed_kept": 0,
+            "opp_revealed_dropped": 0,
+        }
+    specs = (
+        ("my_unseen", TokenType.MY_UNSEEN, MAX_MY_UNSEEN_CARDS, ROLE_MINE, 4),
+        ("my_prize_known", TokenType.MY_PRIZE_KNOWN, MAX_MY_PRIZE_CARDS, ROLE_MINE, 3),
+        ("opp_revealed", TokenType.OPP_REVEALED, MAX_OPP_REVEALED_CARDS, ROLE_OPP, 4),
+    )
+    stats: dict[str, int] = {}
+    for key, token_type, limit, role, priority in specs:
+        raw = history.get(key)
+        items: list[tuple[int, int]] = []
+        if isinstance(raw, Mapping):
+            for card_id, count in raw.items():
+                items.append((_history_int(card_id), _history_int(count)))
+        items = [(cid, count) for cid, count in items if cid > 0 and count > 0]
+        items.sort(key=lambda item: item[0])
+        kept = items[:limit]
+        prefix = {
+            "my_unseen": "my_unseen",
+            "my_prize_known": "my_prize",
+            "opp_revealed": "opp_revealed",
+        }[key]
+        stats[f"{prefix}_before"] = len(items)
+        stats[f"{prefix}_kept"] = len(kept)
+        stats[f"{prefix}_dropped"] = len(items) - len(kept)
+        for card_id, count in kept:
+            dynamic = _dynamic()
+            dynamic[D_TRACKER_COUNT] = min(float(count), 10.0) / 10.0
+            _add_state_token(
+                tokens,
+                token_type=token_type,
+                role=role,
+                content=_content(cache.card(card_id), dynamic=dynamic),
+                priority=priority,
+            )
+    return stats
+
+
 def _add_history_tokens(
     tokens: list[dict[str, Any]],
     history: Mapping[str, Any] | None,
@@ -860,6 +1256,13 @@ def tokenize_decision(
     # ROOT
     root_dynamic = _dynamic()
     _add_root_features(root_dynamic, cur, sel)
+    _add_history_root_features(
+        root_dynamic,
+        cur=cur,
+        history=history,
+        cache=cache,
+        me=me,
+    )
     _add_state_token(
         tokens,
         token_type=TokenType.ROOT,
@@ -906,6 +1309,13 @@ def tokenize_decision(
                     slot=slot,
                     pokemon=pokemon,
                     active=active,
+                )
+                _add_pokemon_combat_features(
+                    dynamic,
+                    cur=cur,
+                    owner=owner,
+                    pokemon=pokemon,
+                    cache=cache,
                 )
                 handle = (owner, zone, slot)
                 _add_state_token(
@@ -1039,6 +1449,7 @@ def tokenize_decision(
         )
 
     generator_stats = _add_history_tokens(tokens, history, cache)
+    tracker_pool_stats = _add_deck_info_tokens(tokens, history, cache)
 
     history_tokens_before = Counter(
         t["type"] for t in tokens if t["type"] in _HISTORY_TOKEN_NAMES
@@ -1169,6 +1580,7 @@ def tokenize_decision(
         "history_tokens_after": sum(after_by.values()),
         "history_tokens_dropped": sum(dropped_by.values()),
         "history_member_edges": history_member_edges,
+        "tracker_pools": tracker_pool_stats,
         "generator_caps": generator_stats,
         "generator_truncated": any(
             generator_stats.get(key, 0)

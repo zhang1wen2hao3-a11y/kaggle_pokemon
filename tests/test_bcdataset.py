@@ -4,7 +4,7 @@ import numpy as np
 
 from bcdataset.replay import iter_zero_pick_decisions
 from bcdataset.rounds import round_winners
-from bcdataset.tokenizer import CardCache, tokenize_decision
+from bcdataset.tokenizer import CONTENT_DIM, CardCache, tokenize_decision
 
 
 def zero_cache():
@@ -60,7 +60,10 @@ class TokenizerTests(unittest.TestCase):
             },
         }
         out = tokenize_decision(obs, zero_cache(), 0)
-        self.assertEqual(out["content"].shape, (out["token_type"].shape[0], 256))
+        self.assertEqual(
+            out["content"].shape,
+            (out["token_type"].shape[0], CONTENT_DIM),
+        )
         self.assertEqual(out["option_positions"].shape, (2,))
         self.assertEqual(int(out["option_mask"].sum()), 3)
         self.assertEqual(int(out["token_type"][out["stop_index"]]), 5)

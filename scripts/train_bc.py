@@ -31,7 +31,7 @@ from catpv.config import ALL_PREDICTION_HEADS  # noqa: E402
 COUNT_HEADS = ("opp_hand_counts", "opp_deck_counts", "opp_prize_counts")
 LABEL_WIDTH = 1432
 MAX_PICKS = 64
-CONTENT_DIM = 256
+from bcdataset.tokenizer import CONTENT_DIM  # noqa: E402
 
 
 def _parse_heads(value: str) -> tuple[str, ...]:

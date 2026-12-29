@@ -102,6 +102,8 @@ Engine 的日志并非从一局开始持续累计，并且存在非前缀重叠�
 
 ## 6. 已接入 Tokenizer / 模型输入
 
+新增的 `MY_UNSEEN` / `MY_PRIZE_KNOWN` / `OPP_REVEALED` token 来自 `bcdataset/deck_info.py`（decklist + 公开日志 tracker）；它们与 `HISTORY_*` 一起进入同一个 memory，并受 `MAX_STATE_TOKENS=192` 约束。
+
 `PublicHistoryTracker.summary()` 现在由 `bcdataset/tokenizer.py` 编码为四类非 option state token：
 
 - `HISTORY_SUMMARY`（7）

@@ -20,6 +20,8 @@ PublicHistoryTracker 已接入训练输入后的结构（橙色为新增 history
 
 可编辑源文件：[docs/assets/model_history_architecture.svg](docs/assets/model_history_architecture.svg)
 
+> 结构图仍表达模型主干与 history token 路径；P0 特征补齐后当前输入为 `input_dim=320`、`num_token_types=14`，新增的 tracker pools / 动作历史等见正文。
+
 **一句话**：把卡牌 DSL 节点图经 CardProgram Transformer 压成语义缓存；对局时把状态、附着、上下文和“每个合法选项一个 token”拼成一个序列，用全局自注意力 + 类型化关系消息传递的 Joint Encoder 联合编码；策略头是“指向选项 token 的自回归多选解码器 + STOP”，价值头从 ROOT 读出；另加一组隐藏信息/意图预测头，其输出可压成 belief token 回喂 encoder。
 
 ### 1. 设计假设与边界
@@ -149,6 +151,9 @@ CARD Ting-Lu {hp: 140, stage: BASIC, type: FIGHTING}
 | `HISTORY_CARD` | 已知对手手牌或 uncertain group 的候选牌 | `CardVec` + known/candidate 标记 | candidate 经 `history_member` 指向所属 group |
 | `HISTORY_GROUP` | 一个 uncertain hand group | min_remaining / max_remaining / candidate count | 被其候选牌以 `history_member` 指向 |
 | `HISTORY_EVENT` | 最近的公开事件（牌库返回、动作历史等） | card/attack 指针 + from/to/owner/kind | 无 |
+| `MY_UNSEEN` | 我方牌库/奖赏池中尚未见到的牌（按牌 id 计数） | `CardVec` + count | 无 |
+| `MY_PRIZE_KNOWN` | 已确定的自己奖赏卡多重集 | `CardVec` + count | 无 |
+| `OPP_REVEALED` | 公开揭示过的对手牌库/牌 | `CardVec` + count | 无 |
 
 要点：
 
@@ -356,10 +361,10 @@ class JointModel(nn.Module):
 
 | preset | d | heads | enc layers | dec layers | ffn | 目标/说明 |
 |---|---:|---:|---:|---:|---:|---|
-| `probe_4m` | 144 | 4 | 6 | 2 | 576 | 实测 4.23M，BC 容量下限探针 |
-| `prototype_16m` | 256 | 8 | 10 | 3 | 1024 | **第一版原型**，实测 15.22M（目标 ~16M） |
-| `probe_32m` | 384 | 8 | 10 | 3 | 1536 | 实测 32.27M，看 BC 是否还有容量收益 |
-| `ref_large` | 512 | 8 | 10 | 3 | 2048 | 实测 56.02M；对齐图中 / 14th 的参考大档结构，不在第一版训练 |
+| `probe_4m` | 144 | 4 | 6 | 2 | 576 | 实测 4.24M，BC 容量下限探针 |
+| `prototype_16m` | 256 | 8 | 10 | 3 | 1024 | **第一版原型**，实测 15.24M（目标 ~16M） |
+| `probe_32m` | 384 | 8 | 10 | 3 | 1536 | 实测 32.29M，看 BC 是否还有容量收益 |
+| `ref_large` | 512 | 8 | 10 | 3 | 2048 | 实测 56.06M；对齐图中 / 14th 的参考大档结构，不在第一版训练 |
 
 > 图中的 “117M configuration” 是上游参考标注；本工程不把 117M 当作硬性数字。以上实测值包含 trunk、action decoder、value head、prediction heads 与 belief adapter；离线 card cache 不计入运行模型参数。
 
@@ -373,6 +378,8 @@ model:
   enc_layers: 10
   dec_layers: 3
   pre_belief_layers: 6
+  input_dim: 320
+  num_token_types: 14
   max_state_tokens: 192
   max_option_tokens: 64          # 合法选项；STOP 单独 1 个
   card_node_dim: 128
@@ -454,7 +461,7 @@ python3 -m cardgen parse-cards \
 - `cardcache/`：节点特征（256 维）、CardProgram Transformer、静态 cache 构建。
 - `scripts/build_card_cache.py`：离线训练小型 CardProgram Transformer（首版用 masked node-feature reconstruction 做自监督预训练），输出 `data/card_cache/{model.pt,cache.npz,metadata.json}`。
 - cache 字段：`card_vecs / attack_vecs / skill_vecs / card_effect_vecs / card_skill_vecs`，每项 64 维；卡牌 1,431、engine attack 1,755、engine skill 478 全部映射成功。
-- `bcdataset/tokenizer.py`：obs → 256 维 token content（CardVec64 + SourceVec64 + EffectVec64 + dynamic64）、typed tokens、option mask、关系边。
+- `bcdataset/tokenizer.py`：obs + tracker → 320 维 token content（CardVec64 + SourceVec64 + EffectVec64 + dynamic128）、typed tokens、option mask、关系边；包含回合/先后手、能量类型、招式可支付性、weakness/resistance、retreat、tracker 池与动作历史等特征。
 - `bcdataset/labels.py`：预测头隐标签抽取（对手手牌、奖赏/牌库、下一动作类型、下一回合实际 KO 代理）；`bcdataset/rounds.py` 处理 BO3 round 切分与 round 级结果。
 - `bcdataset/history.py`：`PublicHistoryTracker`，把公开日志压缩成对手已知手牌、不确定候选组、牌库返回和可选动作历史，供 BC 输入特征使用。
 - 小切片产物：`data/bc_materialize/slice_v0/`；说明见 [docs/bc_materialization_slice_2026-12-28.md](docs/bc_materialization_slice_2026-12-28.md)。
@@ -497,7 +504,7 @@ min_count / max_count [B]       # 可选：host 选择数量约束
 - `stopgrad` 在 adapter 输入处断开 policy/value 到 heads 的梯度；
 - `greedy_decode` 支持 no-repeat 选择直到 STOP，并可在采样/解码时按 `min_count` / `max_count` 屏蔽 STOP 或超额 option；
 - `BeliefAdapter.gate` 的初值由 `ModelConfig.belief_gate_init` 控制（默认 0.0）。gate=0 时 joint 模式的 policy→head 梯度在第一个 step 为 0（gate 自身会先收到梯度）；如果要第一 step 就打开该路径，把 `belief_gate_init` 设为非零。
-- 参数计数（`vocab_size=1432`，卡 ID 1..1431；`num_option_types=17`）：`probe_4m` 4,229,590；`prototype_16m` 15,223,850；`probe_32m` 32,265,002；`ref_large` 56,023,594。
+- 参数计数（`vocab_size=1432`，卡 ID 1..1431；`num_option_types=17`）：`probe_4m` 4,239,238；`prototype_16m` 15,241,002；`probe_32m` 32,290,730；`ref_large` 56,057,898。
 
 测试命令（使用带 torch 的环境）：
 
@@ -505,7 +512,7 @@ min_count / max_count [B]       # 可选：host 选择数量约束
 /home/zhang/venvs/ptcg-torch214/bin/python3.10 -m unittest discover -s tests -v
 ```
 
-当前 64 个测试通过。全量帧物化尚未执行（只做了小切片）。
+当前 69 个测试通过。全量帧物化尚未执行（只做了小切片）。
 
 ## BC smoke test（小切片）
 

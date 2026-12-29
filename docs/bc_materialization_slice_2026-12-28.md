@@ -21,16 +21,17 @@
 
 ## 输入张量
 
-每个 token 的 `content[256]` 固定分槽：
+每个 token 的 `content[320]` 固定分槽：
 
 ```text
-[CardVec 64][SourceVec 64][EffectVec 64][dynamic 64]
+[CardVec 64][SourceVec 64][EffectVec 64][dynamic 128]
 ```
 
 - `CardVec`：卡牌节点缓存；
 - `SourceVec`：attack / ability 节点；
 - `EffectVec`：卡牌级效果聚合；attack 选项自身不单独引用首次 effect 节点；
-- dynamic：回合/计数/区域/HP/状态/选项字段等 64 维；ROOT 还编码当前回合的 `supporterPlayed`、`stadiumPlayed`、`energyAttached`、`retreated`、`turnActionCount`。
+- dynamic：回合/计数/区域/HP/状态/选项字段等 128 维；ROOT 还编码 `I_AM_FIRST`、`FIRST_DECIDED`、`ACTOR_SEAT`、`PARITY`、`last_attack`、supporter、action history、牌库顶/奖赏/未见池摘要。
+- 宝可梦实体还编码 12 种能量计数、top-4 招式 [affordable, damage, cost deficit]、weakness/resistance、retreat affordability、HP fraction。
 - 状态/上下文 token 上限 192（含 ROOT 与 HISTORY tokens）；合法选项 token 上限 64；最后 1 个 STOP。
 - `PublicHistoryTracker` 的 `summary()` 被编码为 `HISTORY_SUMMARY` / `HISTORY_CARD` / `HISTORY_GROUP` / `HISTORY_EVENT` 四类非 option state token；history caps 为 known cards 16、groups 8、candidates/group 4、events 8。
 - `option_mask` 只覆盖合法选项和 STOP。
