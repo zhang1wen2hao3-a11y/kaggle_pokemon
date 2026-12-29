@@ -13,6 +13,7 @@ DEFAULT_RELATION_TYPES = (
     "effect_target",
     "modifier",
     "other",
+    "history_member",
 )
 
 COUNT_HEADS = (
@@ -36,7 +37,7 @@ class ModelConfig:
 
     # token input
     input_dim: int = 256
-    num_token_types: int = 7  # ROOT..STOP + internal BELIEF
+    num_token_types: int = 11  # ROOT..STOP + BELIEF + HISTORY_*
     num_roles: int = 32
 
     # relation graph
@@ -71,8 +72,10 @@ class ModelConfig:
             raise ValueError(f"unknown prediction heads: {sorted(unknown)}")
         if self.injection != "off" and not self.prediction_heads:
             raise ValueError("belief injection requires at least one prediction head")
-        if self.num_token_types < 7:
-            raise ValueError("num_token_types must cover ROOT..STOP plus BELIEF")
+        if self.num_token_types < 11:
+            raise ValueError(
+                "num_token_types must cover ROOT..STOP, BELIEF, and HISTORY_*"
+            )
         if self.max_prefix_len <= 0:
             raise ValueError("max_prefix_len must be positive")
 

@@ -55,7 +55,7 @@ LOOKING = 12
     OT_SPECIAL,
 ) = range(17)
 
-MAX_STATE_TOKENS = 160
+MAX_STATE_TOKENS = 192
 MAX_OPTIONS = 64
 
 ROLE_NEUTRAL = 0
@@ -121,6 +121,27 @@ D_ENERGY_INDEX = 30
 D_TOOL_INDEX = 31
 D_ATTACK_ID = 32
 D_CARD_ID_PRESENT = 33
+
+# History-tracker features (free dynamic slots 47..49 and 52..63).
+D_HISTORY_KIND = 47
+D_HISTORY_HAND_COUNT = 48
+D_HISTORY_KNOWN_COUNT = 49
+D_HISTORY_UNKNOWN_COUNT = 52
+D_HISTORY_MIN = 53
+D_HISTORY_MAX = 54
+D_HISTORY_COUNT = 55
+D_HISTORY_DECK_RETURNS = 56
+D_HISTORY_ACTION_COUNT = 57
+D_HISTORY_EVENT_FROM = 58
+D_HISTORY_EVENT_TO = 59
+D_HISTORY_EVENT_OWNER = 60
+D_HISTORY_EVENT_KIND = 61
+D_HISTORY_FLAG = 62
+
+MAX_HISTORY_KNOWN_CARDS = 16
+MAX_HISTORY_GROUPS = 8
+MAX_HISTORY_GROUP_CANDIDATES = 4
+MAX_HISTORY_EVENTS = 8
 
 
 @dataclass
@@ -573,8 +594,181 @@ def _add_collapsed_cards(
         )
 
 
+def _history_int(value: Any, default: int = 0) -> int:
+    try:
+        if value is None:
+            return default
+        return int(value)
+    except (TypeError, ValueError):
+        return default
+
+
+_HISTORY_EVENT_KIND = {
+    "returned_to_deck": 1,
+    "returned_to_deck_blind": 2,
+    "hand_invalidated": 3,
+    "hand_count_conflict": 4,
+    "public_to_hand": 5,
+    "hand_left": 6,
+    "hand_uncertain_created": 7,
+    "hand_uncertain_resolved": 8,
+    "hand_uncertain_dropped": 9,
+    "play": 10,
+    "attach": 11,
+    "evolve": 12,
+    "devolve": 13,
+    "move_attached": 14,
+    "attack": 15,
+    "switch": 16,
+    "change": 17,
+}
+
+
+def _add_history_tokens(
+    tokens: list[dict[str, Any]],
+    history: Mapping[str, Any] | None,
+    cache: CardCache,
+) -> None:
+    """Encode a PublicHistoryTracker snapshot as additional state tokens.
+
+    The snapshot is produced outside the tokenizer from public observations.
+    History tokens are ordinary non-option tokens, so they participate in the
+    JointEncoder and the pooled state used by the prediction heads.
+    """
+    if not isinstance(history, Mapping):
+        return
+
+    known = history.get("known_hand") or []
+    groups = history.get("uncertain_hand") or []
+    events = history.get("events") or []
+    hand_count_raw = history.get("opp_hand_count")
+    hand_count = _history_int(hand_count_raw, 0) if hand_count_raw is not None else 0
+    known_count = len(known)
+    unknown_count = max(0, hand_count - known_count) if hand_count_raw is not None else 0
+    min_sum = sum(_history_int(group.get("min_remaining")) for group in groups)
+    max_sum = sum(_history_int(group.get("max_remaining")) for group in groups)
+    deck_returns = sum(
+        1
+        for event in events
+        if isinstance(event, Mapping)
+        and event.get("kind") in ("returned_to_deck", "returned_to_deck_blind")
+    )
+    played_counts = history.get("played_counts") or {}
+    action_count = (
+        sum(_history_int(value) for value in played_counts.values())
+        if isinstance(played_counts, Mapping)
+        else 0
+    )
+
+    summary_dynamic = _dynamic()
+    summary_dynamic[D_HISTORY_KIND] = 0.0
+    summary_dynamic[D_HISTORY_HAND_COUNT] = hand_count / 20.0
+    summary_dynamic[D_HISTORY_KNOWN_COUNT] = known_count / 20.0
+    summary_dynamic[D_HISTORY_UNKNOWN_COUNT] = unknown_count / 20.0
+    summary_dynamic[D_HISTORY_MIN] = min_sum / 20.0
+    summary_dynamic[D_HISTORY_MAX] = max_sum / 20.0
+    summary_dynamic[D_HISTORY_COUNT] = len(groups) / 8.0
+    summary_dynamic[D_HISTORY_DECK_RETURNS] = deck_returns / 16.0
+    summary_dynamic[D_HISTORY_ACTION_COUNT] = action_count / 32.0
+    _add_state_token(
+        tokens,
+        token_type=TokenType.HISTORY_SUMMARY,
+        role=ROLE_OPP,
+        content=_content(dynamic=summary_dynamic),
+        priority=1,
+    )
+
+    for item in known[:MAX_HISTORY_KNOWN_CARDS]:
+        if not isinstance(item, Mapping):
+            continue
+        card_id = _history_int(item.get("card_id"))
+        dynamic = _dynamic()
+        dynamic[D_HISTORY_KIND] = 1.0
+        dynamic[D_HISTORY_FLAG] = 1.0
+        _add_state_token(
+            tokens,
+            token_type=TokenType.HISTORY_CARD,
+            role=ROLE_OPP,
+            content=_content(cache.card(card_id), dynamic=dynamic),
+            priority=3,
+        )
+
+    for group_index, group in enumerate(groups[:MAX_HISTORY_GROUPS]):
+        if not isinstance(group, Mapping):
+            continue
+        candidates = group.get("candidates") or []
+        group_handle = (-1, 0, group_index)
+        group_dynamic = _dynamic()
+        group_dynamic[D_HISTORY_KIND] = 3.0
+        group_dynamic[D_HISTORY_MIN] = _history_int(group.get("min_remaining")) / 20.0
+        group_dynamic[D_HISTORY_MAX] = _history_int(group.get("max_remaining")) / 20.0
+        group_dynamic[D_HISTORY_COUNT] = len(candidates) / 8.0
+        _add_state_token(
+            tokens,
+            token_type=TokenType.HISTORY_GROUP,
+            role=ROLE_OPP,
+            content=_content(dynamic=group_dynamic),
+            priority=4,
+            handle=group_handle,
+        )
+        for candidate in candidates[:MAX_HISTORY_GROUP_CANDIDATES]:
+            if not isinstance(candidate, Mapping):
+                continue
+            card_id = _history_int(candidate.get("card_id"))
+            candidate_dynamic = _dynamic()
+            candidate_dynamic[D_HISTORY_KIND] = 2.0
+            _add_state_token(
+                tokens,
+                token_type=TokenType.HISTORY_CARD,
+                role=ROLE_OPP,
+                content=_content(cache.card(card_id), dynamic=candidate_dynamic),
+                priority=4,
+                host_handle=group_handle,
+                relation="history_member",
+            )
+
+    filtered_events = [
+        event
+        for event in events
+        if isinstance(event, Mapping)
+        and event.get("kind") in _HISTORY_EVENT_KIND
+    ]
+    for event in filtered_events[-MAX_HISTORY_EVENTS:]:
+        owner = event.get("owner")
+        role = ROLE_MINE if owner == "self" else ROLE_OPP
+        card_id = _history_int(event.get("card_id"))
+        attack_id = _history_int(event.get("attack_id"))
+        event_dynamic = _dynamic()
+        event_dynamic[D_HISTORY_KIND] = 4.0
+        event_dynamic[D_HISTORY_EVENT_FROM] = (
+            _history_int(event.get("from_area")) / 15.0
+        )
+        event_dynamic[D_HISTORY_EVENT_TO] = (
+            _history_int(event.get("to_area")) / 15.0
+        )
+        event_dynamic[D_HISTORY_EVENT_OWNER] = 0.0 if owner == "self" else 1.0
+        event_dynamic[D_HISTORY_EVENT_KIND] = (
+            _HISTORY_EVENT_KIND.get(event.get("kind"), 0) / 20.0
+        )
+        _add_state_token(
+            tokens,
+            token_type=TokenType.HISTORY_EVENT,
+            role=role,
+            content=_content(
+                card=cache.card(card_id),
+                source=cache.attack(attack_id) if attack_id else None,
+                effect=cache.effect(card_id) if card_id else None,
+                dynamic=event_dynamic,
+            ),
+            priority=6,
+        )
+
+
 def tokenize_decision(
-    obs: Mapping[str, Any], cache: CardCache, seat: int
+    obs: Mapping[str, Any],
+    cache: CardCache,
+    seat: int,
+    history: Mapping[str, Any] | None = None,
 ) -> dict[str, Any]:
     cur = obs.get("current") or {}
     sel = obs.get("select") or {}
@@ -763,7 +957,9 @@ def tokenize_decision(
             priority=7,
         )
 
-    # Keep the highest-priority state tokens under the 160-token cap.
+    _add_history_tokens(tokens, history, cache)
+
+    # Keep the highest-priority state tokens under the token cap.
     tokens.sort(key=lambda t: t["priority"])
     if len(tokens) > MAX_STATE_TOKENS:
         tokens = tokens[:MAX_STATE_TOKENS]

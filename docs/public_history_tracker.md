@@ -92,3 +92,16 @@ Engine 的日志并非从一局开始持续累计，并且存在非前缀重叠�
 - `known_hand` / `uncertain_hand` 属于当前状态，不做截断；
 - `_hand_order` 只保留当前 `known_hand`；
 - `events` 由 `max_events` 限制。
+
+## 6. 已接入 Tokenizer / 模型输入
+
+`PublicHistoryTracker.summary()` 现在由 `bcdataset/tokenizer.py` 编码为四类非 option state token：
+
+- `HISTORY_SUMMARY`（7）
+- `HISTORY_CARD`（8）
+- `HISTORY_GROUP`（9）
+- `HISTORY_EVENT`（10）
+
+uncertain group 的候选牌通过 `history_member` 边指向 group。history token 使用空闲 dynamic slots 47–49、52–62，并受 `MAX_STATE_TOKENS=192` 的总状态预算约束。模型主干不需要改：history token 参与 JointEncoder self-attention，并进入 prediction heads 使用的 pooled state。
+
+适配后的结构图见 `docs/assets/model_history_architecture.png`（源文件 `.svg`）。

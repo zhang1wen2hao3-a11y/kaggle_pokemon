@@ -12,6 +12,14 @@
 
 可编辑源文件：[docs/assets/model_architecture.svg](docs/assets/model_architecture.svg)
 
+> 上图为 baseline v0（未含 PublicHistoryTracker）；当前代码以下面的适配后结构图为准。
+
+PublicHistoryTracker 已接入训练输入后的结构（橙色为新增 history 路径；visualize 仍只作训练标签，不进入 forward）：
+
+![CAT-PV + PublicHistoryTracker 适配后的模型结构](docs/assets/model_history_architecture.png)
+
+可编辑源文件：[docs/assets/model_history_architecture.svg](docs/assets/model_history_architecture.svg)
+
 **一句话**：把卡牌 DSL 节点图经 CardProgram Transformer 压成语义缓存；对局时把状态、附着、上下文和“每个合法选项一个 token”拼成一个序列，用全局自注意力 + 类型化关系消息传递的 Joint Encoder 联合编码；策略头是“指向选项 token 的自回归多选解码器 + STOP”，价值头从 ROOT 读出；另加一组隐藏信息/意图预测头，其输出可压成 belief token 回喂 encoder。
 
 ### 1. 设计假设与边界
@@ -134,9 +142,13 @@ CARD Ting-Lu {hp: 140, stage: BASIC, type: FIGHTING}
 | `ROOT` | 整个局面的全局根（1 个） | 回合/阶段/计数/奖赏与牌库数/选择统计等 | 被所有 token 关注；是 value 的读出 |
 | `E` | 一个实体（场上宝可梦、手牌、弃牌、被查看的牌） | `CardVec` + HP/伤害/区域/归属/状态/招式条件等动态字段 | 宿主/附着、进化链、指向目标 |
 | `T` | 一个附着物（能量、工具、进化前身） | `CardVec` + 附着类型/数量等 | 到 host 的 `attachment` 边；可作为搜索目标 |
-| `CTX` | 上下文项（选择根、效果帧、牌库条目、修饰器、回合事实、已知手牌） | 类型相关字段 + `CardVec` / `EffectVec` 指针 | `effect-frame → target/condition`、`modifier → entity` 等 |
+| `CTX` | 上下文项（选择根、效果帧、牌库条目、修饰器、回合事实） | 类型相关字段 + `CardVec` / `EffectVec` 指针 | `effect-frame → target/condition`、`modifier → entity` 等 |
 | `OPTION` | **一个合法选项**（A / B / C …） | `option_type` + `CardVec`/`SourceVec`/`EffectVec` 指针 + 目标指针 + 数量字段 | 指向选项所涉及的卡牌、来源、效果和目标 |
 | `STOP` | 终止符（1 个，独立于合法选项） | 可学习的 type embedding | 由 action decoder 与合法选项一起打分 |
+| `HISTORY_SUMMARY` | PublicHistoryTracker 的全局摘要（1 个） | hand/known/unknown、group min/max、deck return、action count | 无；是 history block 的读出锚点 |
+| `HISTORY_CARD` | 已知对手手牌或 uncertain group 的候选牌 | `CardVec` + known/candidate 标记 | candidate 经 `history_member` 指向所属 group |
+| `HISTORY_GROUP` | 一个 uncertain hand group | min_remaining / max_remaining / candidate count | 被其候选牌以 `history_member` 指向 |
+| `HISTORY_EVENT` | 最近的公开事件（牌库返回、动作历史等） | card/attack 指针 + from/to/owner/kind | 无 |
 
 要点：
 
@@ -144,13 +156,13 @@ CARD Ting-Lu {hp: 140, stage: BASIC, type: FIGHTING}
 - `STOP` 是单独的 1 个 token，不占合法选项 token 的额度。
 - 重复牌可按“卡牌 ID + 计数”折叠；等价选项可以在数据编码层按等价类合并，再映射回原选项索引（不改变 token schema，v0 先预留）。
 - 联合输入序列不设绝对位置编码（是一个带类型/关系的集合）。选择顺序只存在于 action decoder 的 `selected prefix` 中。
-- 容量先按：**状态/上下文 ≤ 160（含 ROOT）+ 合法选项 ≤ 64 + STOP 1 → 总上限 225**；实际通常 80–140。所有上限写在配置里。
+- 容量先按：**状态/上下文 ≤ 192（含 ROOT 与 HISTORY tokens）+ 合法选项 ≤ 64 + STOP 1 → 总上限 257**；当前 slice_v0 实测 max_len=122。所有上限写在配置里。
 - 所有 token 经同一个线性投影进入 encoder；padding 统一用 mask。
 
 典型序列：
 
 ```text
-[ROOT] [E ...] [T ...] [CTX ...] [A] [B] [C] ... [STOP]
+[ROOT] [E ...] [T ...] [CTX ...] [HISTORY ...] [A] [B] [C] ... [STOP]
 ```
 
 #### 2.3 输入侧明确不做的事
@@ -344,10 +356,10 @@ class JointModel(nn.Module):
 
 | preset | d | heads | enc layers | dec layers | ffn | 目标/说明 |
 |---|---:|---:|---:|---:|---:|---|
-| `probe_4m` | 144 | 4 | 6 | 2 | 576 | 实测 4.11M，BC 容量下限探针 |
-| `prototype_16m` | 256 | 8 | 10 | 3 | 1024 | **第一版原型**，实测 15.10M（目标 ~16M） |
-| `probe_32m` | 384 | 8 | 10 | 3 | 1536 | 实测 32.14M，看 BC 是否还有容量收益 |
-| `ref_large` | 512 | 8 | 10 | 3 | 2048 | 实测 55.90M；对齐图中 / 14th 的参考大档结构，不在第一版训练 |
+| `probe_4m` | 144 | 4 | 6 | 2 | 576 | 实测 4.23M，BC 容量下限探针 |
+| `prototype_16m` | 256 | 8 | 10 | 3 | 1024 | **第一版原型**，实测 15.22M（目标 ~16M） |
+| `probe_32m` | 384 | 8 | 10 | 3 | 1536 | 实测 32.27M，看 BC 是否还有容量收益 |
+| `ref_large` | 512 | 8 | 10 | 3 | 2048 | 实测 56.02M；对齐图中 / 14th 的参考大档结构，不在第一版训练 |
 
 > 图中的 “117M configuration” 是上游参考标注；本工程不把 117M 当作硬性数字。以上实测值包含 trunk、action decoder、value head、prediction heads 与 belief adapter；离线 card cache 不计入运行模型参数。
 
@@ -361,10 +373,10 @@ model:
   enc_layers: 10
   dec_layers: 3
   pre_belief_layers: 6
-  max_state_tokens: 160
+  max_state_tokens: 192
   max_option_tokens: 64          # 合法选项；STOP 单独 1 个
   card_node_dim: 128
-  relation_types: [host, attachment, pre_evolution, option_source, option_target, effect_target, modifier, other]
+  relation_types: [host, attachment, pre_evolution, option_source, option_target, effect_target, modifier, other, history_member]
   prediction:
     enabled: true
     injection: off               # off | stopgrad | joint
@@ -387,7 +399,7 @@ model:
 
 我先按下面的默认值写进配置；如果和你的理解不一致，优先改这些：
 
-1. **Token 上限**：状态/上下文 ≤ 160 + 合法选项 ≤ 64 + STOP 1，总上限 225。
+1. **Token 上限**：状态/上下文 ≤ 192 + 合法选项 ≤ 64 + STOP 1，总上限 257。
 2. **原型尺寸**：`d=256 / 8 heads / 10 enc 层 / 3 dec 层 / ffn=1024`，前 6 层后注入 belief；预测头 5 个。
 3. **静态 cache**：第一版冻结作为输入查表，不在训练 step 里重跑 CardProgram Transformer；card encoder 的联合训练/缓存刷新留接口，不放进第一版原型。
 4. **预测头**：先做对手手牌/牌库/奖赏 + 下一动作类型 + 威胁；`injection` 默认 `off`，`aux_detach` 默认 `true`（先只训练 head、不反哺 encoder），先拿干净 BC 基线，再按 `off → stopgrad → joint` 和 `aux_detach false` 做消融。
@@ -485,7 +497,7 @@ min_count / max_count [B]       # 可选：host 选择数量约束
 - `stopgrad` 在 adapter 输入处断开 policy/value 到 heads 的梯度；
 - `greedy_decode` 支持 no-repeat 选择直到 STOP，并可在采样/解码时按 `min_count` / `max_count` 屏蔽 STOP 或超额 option；
 - `BeliefAdapter.gate` 的初值由 `ModelConfig.belief_gate_init` 控制（默认 0.0）。gate=0 时 joint 模式的 policy→head 梯度在第一个 step 为 0（gate 自身会先收到梯度）；如果要第一 step 就打开该路径，把 `belief_gate_init` 设为非零。
-- 参数计数（`vocab_size=1432`，卡 ID 1..1431；`num_option_types=17`）：`probe_4m` 4,228,150；`prototype_16m` 15,220,266；`probe_32m` 32,259,626；`ref_large` 56,016,426。
+- 参数计数（`vocab_size=1432`，卡 ID 1..1431；`num_option_types=17`）：`probe_4m` 4,229,590；`prototype_16m` 15,223,850；`probe_32m` 32,265,002；`ref_large` 56,023,594。
 
 测试命令（使用带 torch 的环境）：
 
@@ -493,7 +505,7 @@ min_count / max_count [B]       # 可选：host 选择数量约束
 /home/zhang/venvs/ptcg-torch214/bin/python3.10 -m unittest discover -s tests -v
 ```
 
-当前 47 个测试通过。尚未实现：训练循环与损失函数；全量帧物化尚未执行（只做了小切片）。
+当前 49 个测试通过。全量帧物化尚未执行（只做了小切片）。
 
 ## BC smoke test（小切片）
 

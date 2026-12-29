@@ -31,13 +31,15 @@
 - `SourceVec`：attack / ability 节点；
 - `EffectVec`：卡牌级效果聚合；attack 选项自身不单独引用首次 effect 节点；
 - dynamic：回合/计数/区域/HP/状态/选项字段等 64 维。
-- 状态/上下文 token 上限 160；合法选项 token 上限 64；最后 1 个 STOP。
+- 状态/上下文 token 上限 192（含 ROOT 与 HISTORY tokens）；合法选项 token 上限 64；最后 1 个 STOP。
+- `PublicHistoryTracker` 的 `summary()` 被编码为 `HISTORY_SUMMARY` / `HISTORY_CARD` / `HISTORY_GROUP` / `HISTORY_EVENT` 四类非 option state token；history caps 为 known cards 16、groups 8、candidates/group 4、events 8。
 - `option_mask` 只覆盖合法选项和 STOP。
-- 关系边目前实现 `attachment`、`pre_evolution`、`option_target`；边类型使用 `catpv.config.DEFAULT_RELATION_TYPES`。
+- 关系边实现了 `attachment`、`pre_evolution`、`option_target`、`history_member`；边类型使用 `catpv.config.DEFAULT_RELATION_TYPES`。
+- history token 只由当前 seat 的公开 `obs.current` / `obs.select` / `obs.logs` 顺序生成；`visualize` 只用于标签。
 - `option_target` 通过 handle/别名覆盖 active、bench、hand、stadium、discard、deck、looking、prize 槽位；奖赏槽位用 card id 0 的 ENTITY token 表示。
 - ENERGY/TOOL_CARD/ENERGY_CARD option 的 CardVec 取被附着的具体能量/工具卡，而不是宿主宝可梦。
 
-`TokenBatch` 已实际喂进 `CatPVModel` 验证：logits `[1,1,L]`，value `[1]`，5 个预测头形状正确；第一帧 `L=108`。
+`TokenBatch` 已实际喂进 `CatPVModel` 验证：logits `[1,1,L]`，value `[1]`，5 个预测头形状正确；当前 slice_v0 实测 max_len=122。
 
 ## 标签
 

@@ -21,6 +21,10 @@ class TokenType(IntEnum):
     OPTION = 4
     STOP = 5
     BELIEF = 6  # internal, appended between encoder halves
+    HISTORY_SUMMARY = 7
+    HISTORY_CARD = 8
+    HISTORY_GROUP = 9
+    HISTORY_EVENT = 10
 
 
 @dataclass

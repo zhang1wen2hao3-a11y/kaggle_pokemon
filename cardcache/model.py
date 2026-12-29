@@ -42,7 +42,7 @@ class CardProgramTransformer(nn.Module):
             dec_layers=1,
             pre_belief_layers=1,
             input_dim=feature_dim,
-            num_token_types=7,
+            num_token_types=11,
             num_roles=32,
             relation_types=relation_types,
             prediction_heads=(),

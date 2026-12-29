@@ -31,6 +31,7 @@ ROOT = Path(__file__).resolve().parents[1]
 if str(ROOT) not in sys.path:
     sys.path.insert(0, str(ROOT))
 
+from bcdataset.history import PublicHistoryTracker  # noqa: E402
 from bcdataset.labels import EpisodeLabels  # noqa: E402
 from bcdataset.rounds import match_winner, round_winners, rounds_in_steps  # noqa: E402
 from bcdataset.tokenizer import CardCache, tokenize_decision  # noqa: E402
@@ -116,6 +117,46 @@ def _pad_token_frames(frames: list[dict]) -> dict[str, np.ndarray]:
     }
 
 
+def _history_snapshots(
+    steps: list,
+    round_id: int,
+    selected_seats: list[int],
+    decision_keys: set[tuple[int, int]],
+    legacy_no_round: bool,
+) -> dict[tuple[int, int], dict]:
+    """Snapshot each selected seat's public history at decision observations."""
+    if not decision_keys or not selected_seats:
+        return {}
+    trackers = {
+        seat: PublicHistoryTracker(seat=seat, record_actions=True)
+        for seat in selected_seats
+    }
+    snapshots: dict[tuple[int, int], dict] = {}
+    max_step = max(step for step, _ in decision_keys)
+    for t in range(min(max_step, len(steps) - 1) + 1):
+        step = steps[t] or []
+        for seat in selected_seats:
+            if seat >= len(step):
+                continue
+            observation = (step[seat] or {}).get("observation") or {}
+            cur = observation.get("current")
+            if cur is None:
+                continue
+            if not legacy_no_round:
+                try:
+                    obs_round = int(cur.get("round"))
+                except (TypeError, ValueError):
+                    continue
+                if obs_round != int(round_id):
+                    continue
+            trackers[seat].update(observation)
+        for seat in selected_seats:
+            key = (t, seat)
+            if key in decision_keys:
+                snapshots[key] = trackers[seat].summary()
+    return snapshots
+
+
 def _materialize_episode(
     replay: dict,
     episode_id: int,
@@ -171,10 +212,27 @@ def _materialize_episode(
             round_winner=None if legacy_no_round else winners.get(round_id),
             include_zero_picks=True,
         )
+        decision_keys = {
+            (obs_step, seat)
+            for obs_step, seat, _obs, _action in oracle.decisions
+            if seat in selected_seats
+        }
+        history_by_key = _history_snapshots(
+            steps,
+            round_id,
+            selected_seats,
+            decision_keys,
+            legacy_no_round,
+        )
         for decision_index, (obs_step, seat, obs, action) in enumerate(oracle.decisions):
             if seat not in selected_seats:
                 continue
-            tokenized = tokenize_decision(obs, cache, seat)
+            tokenized = tokenize_decision(
+                obs,
+                cache,
+                seat,
+                history=history_by_key.get((obs_step, seat)),
+            )
             option_positions = tokenized["option_positions"]
             if len(action) > MAX_PICKS:
                 skipped.append(

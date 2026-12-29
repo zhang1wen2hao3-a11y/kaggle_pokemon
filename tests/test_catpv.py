@@ -207,5 +207,14 @@ class CatPVGradientTest(unittest.TestCase):
             self.assertEqual(has_head_grad, injection == "joint")
 
 
+    def test_history_token_type_is_supported(self):
+        cfg = tiny_config()
+        batch = make_batch(cfg)
+        batch.token_type[:, 3] = int(TokenType.HISTORY_SUMMARY)
+        out = CatPVModel(cfg)(batch)
+        self.assertTrue(torch.isfinite(out["preds"]["opp_hand_counts"]).all())
+
+
+
 if __name__ == "__main__":
     unittest.main()
