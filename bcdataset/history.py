@@ -13,6 +13,25 @@ The tracker consumes only the acting player's observations (``obs``), never
 The implementation follows the ``PublicHistoryTracker`` pseudocode used by the
 BC auxiliary-materialization design.  It is intentionally independent of the
 tokenizer; the materializer can snapshot ``summary()`` before each decision.
+
+Implementation notes that extend the original pseudocode:
+
+* ``max_remaining`` is allowed to grow back when the available hand capacity
+  grows (hidden draws / freed hand slots).  Previous capacity is tracked in
+  ``_group_caps``; a permanently decreasing max would make upper bounds
+  unsound after handCount rises again.  This is a conservative relaxation: it
+  does not yet distinguish groups that can only return via deck from groups
+  whose cards left to e.g. DISCARD.
+* Blind exits are processed sequentially.  Every ``MOVE_CARD_REVERSE`` from
+  HAND reduces all uncertain groups that exist at that point, so groups created
+  earlier in the same batch by ``_invalidate_card_kind`` or another reverse are
+  covered too.
+* Log-batch dedup handles exact batches, prefix extensions, and suffix/prefix
+  overlaps of rolling windows.  Non-prefix overlap cannot be distinguished from
+  legitimate repeated events without engine event ids/cursors and remains a
+  known limitation.
+* ``max_public_hand <= 0`` means unlimited retention for ``public_to_hand``.
+  Current ``known_hand`` / ``uncertain_hand`` state is never truncated.
 """
 
 from __future__ import annotations
@@ -354,7 +373,8 @@ class PublicHistoryTracker:
             "from_area": from_area,
         }
         self.public_to_hand.append(entry)
-        if len(self.public_to_hand) > self.max_public_hand:
+        # A non-positive max_public_hand means "unlimited".
+        if self.max_public_hand > 0 and len(self.public_to_hand) > self.max_public_hand:
             del self.public_to_hand[: -self.max_public_hand]
         self._emit(
             "public_to_hand",
@@ -485,7 +505,9 @@ class PublicHistoryTracker:
                 if previous_cap is not None and cap > previous_cap:
                     # New hidden draws / freed slots can bring uncertain cards
                     # back into hand.  The old max is not a permanent upper
-                    # bound once the hand has more room again.
+                    # bound once the hand has more room again.  A future
+                    # refinement can restrict this growth to groups whose cards
+                    # can re-enter hand via deck/prize without a public log.
                     base_max = min(
                         len(group.candidates),
                         base_max + (cap - previous_cap),
@@ -581,20 +603,6 @@ class PublicHistoryTracker:
             if h is not None:
                 self.hand_count = h
 
-        blind_exits_total = sum(
-            1
-            for log in logs_to_process
-            if _as_int(log.get("type")) == MOVE_CARD_REVERSE
-            and _as_int(log.get("playerIndex")) == self.opp
-            and _as_int(log.get("fromArea")) == HAND
-        )
-        for group in self.uncertain_hand:
-            group.min_remaining = max(
-                0, group.min_remaining - blind_exits_total
-            )
-            self._clamp_group(group)
-
-        blind_seen_before = 0
         for log in logs_to_process:
             log_type = _as_int(log.get("type"))
             if log_type is None:
@@ -604,15 +612,6 @@ class PublicHistoryTracker:
             to_area = _as_int(log.get("toArea"))
             card_id = _as_int(log.get("cardId"))
             serial = _as_int(log.get("serial"))
-
-            exits_from_here = 0
-            if (
-                log_type == MOVE_CARD_REVERSE
-                and pidx == self.opp
-                and from_area == HAND
-            ):
-                exits_from_here = blind_exits_total - blind_seen_before
-                blind_seen_before += 1
 
             if (
                 log_type in (MOVE_CARD, MOVE_CARD_REVERSE)
@@ -656,33 +655,39 @@ class PublicHistoryTracker:
                             card_id, from_area, to_area
                         )
             elif log_type == MOVE_CARD_REVERSE:
-                if from_area == HAND and self.known_hand:
-                    cards = dict(self.known_hand)
-                    k = len(cards)
-                    self.known_hand.clear()
-                    self._hand_order.clear()
-                    self._emit(
-                        "hand_invalidated",
-                        owner="opp",
-                        cleared=k,
-                        from_area=from_area,
-                        to_area=to_area,
-                    )
-                    exits = exits_from_here or 1
-                    min_r = max(0, k - exits)
-                    max_r = (
-                        k
-                        if self.hand_count is None
-                        else min(k, self.hand_count)
-                    )
-                    self._create_uncertain_group(
-                        cards,
-                        min_remaining=min_r,
-                        max_remaining=max_r,
-                        hand_count=self.hand_count,
-                        from_area=from_area,
-                        to_area=to_area,
-                    )
+                if from_area == HAND:
+                    # This blind exit can hit any group that exists at this
+                    # point, including groups created earlier in the same batch
+                    # by _invalidate_card_kind or another reverse log.
+                    for group in self.uncertain_hand:
+                        group.min_remaining = max(0, group.min_remaining - 1)
+                        self._clamp_group(group)
+                    if self.known_hand:
+                        cards = dict(self.known_hand)
+                        k = len(cards)
+                        self.known_hand.clear()
+                        self._hand_order.clear()
+                        self._emit(
+                            "hand_invalidated",
+                            owner="opp",
+                            cleared=k,
+                            from_area=from_area,
+                            to_area=to_area,
+                        )
+                        min_r = max(0, k - 1)
+                        max_r = (
+                            k
+                            if self.hand_count is None
+                            else min(k, self.hand_count)
+                        )
+                        self._create_uncertain_group(
+                            cards,
+                            min_remaining=min_r,
+                            max_remaining=max_r,
+                            hand_count=self.hand_count,
+                            from_area=from_area,
+                            to_area=to_area,
+                        )
             elif log_type in (PLAY, ATTACH, EVOLVE):
                 action = _ACTION_KINDS[log_type]
                 if self._pop_known_hand(serial):

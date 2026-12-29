@@ -1,6 +1,7 @@
 import unittest
 
 from bcdataset.history import (
+    ATTACK,
     DECK,
     DISCARD,
     HAND,
@@ -225,6 +226,144 @@ class HistoryTrackerTests(unittest.TestCase):
         self.assertEqual(events[0]["kind"], "returned_to_deck")
         self.assertEqual(events[0]["owner"], "opp")
 
+
+    def test_invalidate_kind_group_is_reduced_by_later_reverse(self):
+        tracker = PublicHistoryTracker(seat=0)
+        tracker.update(
+            make_obs(
+                [move_to_hand(10, card_id=5), move_to_hand(11, card_id=5)],
+                hand_count=3,
+            )
+        )
+        log_invalidate = {
+            "type": MOVE_CARD,
+            "playerIndex": 1,
+            "cardId": 5,
+            "fromArea": HAND,
+            "toArea": DISCARD,
+        }
+        log_reverse = {
+            "type": MOVE_CARD_REVERSE,
+            "playerIndex": 1,
+            "fromArea": HAND,
+            "toArea": DISCARD,
+        }
+        tracker.update(make_obs([log_invalidate, log_reverse], hand_count=1))
+        summary = tracker.summary()
+        self.assertEqual(summary["known_hand"], [])
+        self.assertEqual(len(summary["uncertain_hand"]), 1)
+        group = summary["uncertain_hand"][0]
+        self.assertEqual((group["min_remaining"], group["max_remaining"]), (0, 1))
+
+    def test_two_reverse_logs_reduce_existing_group(self):
+        tracker = PublicHistoryTracker(seat=0)
+        tracker.update(
+            make_obs([move_to_hand(1), move_to_hand(2)], hand_count=2)
+        )
+        reverse = {
+            "type": MOVE_CARD_REVERSE,
+            "playerIndex": 1,
+            "fromArea": HAND,
+            "toArea": DISCARD,
+        }
+        tracker.update(make_obs([reverse, reverse], hand_count=1))
+        group = tracker.summary()["uncertain_hand"][0]
+        self.assertEqual((group["min_remaining"], group["max_remaining"]), (0, 1))
+
+    def test_record_actions_played_counts_and_events(self):
+        tracker = PublicHistoryTracker(seat=0, record_actions=True)
+        tracker.update(make_obs([move_to_hand(10, card_id=5)], hand_count=1))
+        tracker.update(
+            make_obs(
+                [
+                    {
+                        "type": PLAY,
+                        "playerIndex": 1,
+                        "cardId": 5,
+                        "serial": 10,
+                    }
+                ],
+                hand_count=0,
+            )
+        )
+        tracker.update(
+            make_obs(
+                [
+                    {
+                        "type": ATTACK,
+                        "playerIndex": 1,
+                        "cardId": 5,
+                        "serial": 10,
+                        "attackId": 123,
+                    }
+                ],
+                hand_count=0,
+            )
+        )
+        summary = tracker.summary()
+        self.assertEqual(summary["played_counts"], {5: 1})
+        kinds = [event["kind"] for event in summary["events"]]
+        self.assertIn("play", kinds)
+        self.assertIn("attack", kinds)
+
+    def test_self_and_blind_deck_return_events(self):
+        tracker = PublicHistoryTracker(seat=0)
+        logs = [
+            {
+                "type": MOVE_CARD,
+                "playerIndex": 0,
+                "cardId": 5,
+                "serial": 10,
+                "fromArea": HAND,
+                "toArea": DECK,
+            },
+            {
+                "type": MOVE_CARD_REVERSE,
+                "playerIndex": 1,
+                "fromArea": HAND,
+                "toArea": DECK,
+            },
+        ]
+        tracker.update(make_obs(logs, hand_count=1))
+        events = tracker.summary()["events"]
+        self.assertTrue(
+            any(
+                event["kind"] == "returned_to_deck" and event["owner"] == "self"
+                for event in events
+            )
+        )
+        self.assertTrue(
+            any(
+                event["kind"] == "returned_to_deck_blind"
+                and event["owner"] == "opp"
+                for event in events
+            )
+        )
+
+    def test_multiple_groups_hand_count_roundtrip(self):
+        tracker = PublicHistoryTracker(seat=0)
+        tracker.opp = 1
+        tracker.hand_count = 1
+        tracker._create_uncertain_group({1: 10, 2: 20}, 1, 1, 1)
+        tracker._create_uncertain_group({3: 30, 4: 40}, 1, 1, 1)
+        cur = lambda h: {"players": [{"handCount": 0}, {"handCount": h}]}
+        tracker._enforce_hand_count(cur(1))
+        self.assertTrue(all((g.min_remaining, g.max_remaining) == (0, 1) for g in tracker.uncertain_hand))
+        tracker._enforce_hand_count(cur(3))
+        self.assertTrue(all(g.min_remaining <= g.max_remaining for g in tracker.uncertain_hand))
+        self.assertTrue(all(g.max_remaining == 2 for g in tracker.uncertain_hand))
+        tracker._enforce_hand_count(cur(0))
+        self.assertEqual(tracker.uncertain_hand, [])
+
+    def test_max_public_hand_zero_means_unlimited(self):
+        tracker = PublicHistoryTracker(seat=0, max_public_hand=0)
+        tracker.update(
+            make_obs(
+                [move_to_hand(1), move_to_hand(2), move_to_hand(3)],
+                hand_count=3,
+            )
+        )
+        self.assertEqual(len(tracker.summary()["public_to_hand"]), 3)
 
 if __name__ == "__main__":
     unittest.main()
